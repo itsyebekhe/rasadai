@@ -1,5 +1,23 @@
 [
   {
+    "id": "a51b0b9a14",
+    "title_fa": "تهدید آمریکا به «پاسخ ویرانگر» و هدف قرار دادن شبکه نفتی ایران",
+    "title_en": "US threatens Iran with 'devastating response' as it targets oil network",
+    "summary": [
+      "وزیر خزانه‌داری آمریکا پیش‌بینی کرد که فروپاشی اقتصادی، تهران را مجبور به دادن امتیاز خواهد کرد.",
+      "مقامات ایرانی در پاسخ، وزیر خزانه‌داری آمریکا را به دلیل زندگی در «مخفیگاه» مورد تمسخر قرار دادند."
+    ],
+    "impact": "تشدید فشارهای اقتصادی بر شبکه صادرات نفت ایران و تصعید مواجهات کلامی میان تهران و واشنگتن.",
+    "tag": "تحریم",
+    "urgency": 8,
+    "sentiment": -0.7,
+    "source": "Euronews",
+    "url": "https://www.msn.com/en-xl/news/other/us-threatens-iran-with-devastating-response-as-it-targets-oil-network/ar-AA2j7pWu",
+    "clean_url": "https://www.msn.com/en-xl/news/other/us-threatens-iran-with-devastating-response-as-it-targets-oil-network/ar-AA2j7pWu",
+    "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j7ssS.img?w=768&amp;h=432&amp;m=6",
+    "timestamp": 1796744823.0
+  },
+  {
     "id": "75420f377e",
     "title_fa": "ضرب‌العجل ژانویه؛ طرح ترامپ برای دستیابی به توافق صلح در اوکراین",
     "title_en": "Why January matters so much to Trump",
@@ -53,6 +71,24 @@
     "timestamp": 1796688498.0
   },
   {
+    "id": "07fb1299f1",
+    "title_fa": "سقوط تاریخی ریال و تمسخر افت ارزش ارز ایران توسط وزیر خزانه‌داری آمریکا",
+    "title_en": "War and Khamenei's death test Iran's nuclear taboo",
+    "summary": [
+      "قیمت دلار و رمزارز تتر از مرز روانی ۳ میلیون ریال (۳۰۰ هزار تومان) عبور کرد و نوسانات شدیدی را ثبت کرد.",
+      "اسکات بسنت، وزیر خزانه‌داری آمریکا، با انتشار نمودار سقوط ریال، وضعیت اقتصادی ایران را به تمسخر گرفت که این مسئله انتقادات داخلی و هشدار درباره ناآرامی‌های اجتماعی را تشدید کرده است."
+    ],
+    "impact": "تعمیق بحران اقتصادی، جهش تورم و افزایش خطر شکل‌گیری ناآرامی‌های اجتماعی در ایران.",
+    "tag": "ارز و اقتصاد",
+    "urgency": 7,
+    "sentiment": -0.8,
+    "source": "europesays",
+    "url": "https://www.europesays.com/3428327/",
+    "clean_url": "https://www.europesays.com/3428327",
+    "image": "https://www.europesays.com/wp-content/uploads/2026/12/1796705234.webp",
+    "timestamp": 1796688000.0
+  },
+  {
     "id": "f342483e59",
     "title_fa": "ادعای ترامپ درباره بی‌نیازی از مواجهه با ایران همزمان با هشدار دفاعی عراقچی",
     "title_en": "Iran war live: Trump says US 'doesn't need to deal with' Tehran anymore",
@@ -69,6 +105,24 @@
     "clean_url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26341372878178-1796695919_3111e0-1796695962.jpg?resize=1200%2C630&quality=80",
     "timestamp": 1796688000.0
+  },
+  {
+    "id": "60c41738e9",
+    "title_fa": "حمایت آیزنکوت از حمله نظامی مشترک آمریکا و اسرائیل به ایران",
+    "title_en": "Would Eisenkot take Israel back to war with Iran?",
+    "summary": [
+      "گادی آیزنکوت، نخست‌وزیر مکلف اسرائیل، بر هدف مشترک خود با بنیامین نتانیاهو برای جلوگیری از دستیابی ایران به سلاح هسته‌ای تأکید کرد.",
+      "حزب یاشار اعلام کرد آیزنکوت از اقدام نظامی مشترک با آمریکا حمایت کرده و این موضوع را با دونالد ترامپ و نتانیاهو در میان گذاشته است."
+    ],
+    "impact": "افزایش احتمال اقدام نظامی هماهنگ میان واشنگتن و تل‌آویو علیه برنامه هسته‌ای ایران.",
+    "tag": "نظامی",
+    "urgency": 8,
+    "sentiment": -0.6,
+    "source": "Iran International",
+    "url": "https://www.iranintl.com/en/202612077065",
+    "clean_url": "https://www.iranintl.com/en/202612077065",
+    "image": "https://i.iranintl.com/images/rdk9umy0/production/1672d8ec3e8b71a8bc822e02b7d4afb0e33b2753-919x609.png?rect=10,103,900,506&w=576&h=324&q=90&fit=max&auto=format",
+    "timestamp": 1796683080.0
   },
   {
     "id": "afa8fe3486",
@@ -5324,59 +5378,5 @@
     "clean_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd1BjTGRmMGRRNmNZZnFiZEc1eV9WNU1oTzR1TXh6NDZ5aTFZMkhWN1ZVb1lwOFFybjE5V3dIbDAxbjRCQ2wzV3NBU1BGTE42U0xXMkFRMGItdjk4RHdLVUhUcl95MkdtVllUU2xCN3lZYk1oQk03MUxYcmxnZVNteWgwLWJ6NUItSGFvY1A3TzZHYTZqelRfcWh5eUQzUVllYUkteEhOREhiaHFETWVfVNIBtgFBVV95cUxOemFJRWtRTGk0YVVad3pyc0tYRExXN2QtdlZQdUN6dTJXM2J2UTZwNWZYRUczemtyaHpTRkQxb092YThXR3ZrOUprUHRzbE41VGtyQWl3SU1TT3JTcHctSlVvVk43WkZsM3JxRHZVWG5qZWNpN2hkMjFHVndLbnQySTFwWHVsSE5YbTBvdTlLRkNtSGo2Mm95ajl2a1c1Wm9BMjg1T0Nobms5cG1ydWM3TUxHRXYzZw",
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1795387404.0
-  },
-  {
-    "id": "61c164bb4a",
-    "title_fa": "هشدار اطلاعات ارتش اسرائیل: حمله به ایران می‌تواند جنگ چندجبهه‌ای به‌راه اندازد",
-    "title_en": "IDF Intelligence Warns Israeli Strike On Iran Could Trigger Multifront War - Report",
-    "summary": [
-      "اطلاعات ارتش اسرائیل (IDF) درباره پیامدهای حمله احتمالی به ایران هشدار داده است.",
-      "بر اساس این گزارش، هرگونه اقدام نظامی علیه ایران ممکن است منجربه شعله‌ور شدن جنگی فراگیر در چند جبهه شود."
-    ],
-    "impact": "افزایش احتمال درگیری منطقه‌ای گسترده و ایجاد بازدارندگی درون‌ساختاری در تصمیم‌گیری‌های نظامی اسرائیل.",
-    "tag": "نظامی",
-    "urgency": 9,
-    "sentiment": -0.7,
-    "source": "i24NEWS",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaHpYa3pLV29nQVgwY1dJWVZNY0JjTm9hbXQyak9TMUR0c2R3SDNaWlpBbWF5NURYLXRYZGc1d0Z6Nk5hOGhKNjBPNVRzbU1rMmw5aGUzSkpBYWQ0b1FJYnNNY2RLWnBERlhld3NiVFU5eWJNSW5GZnRjVHlFNDhtU0haSHIyRXpoOFlxSW1pWmJOczk3eVNjckJXem9ibTlzZmR1M1dGTDJaRlBIb0Jhc000dEZhSmxxNldlTkdnVE9DRkEyejQtNWNwd0E?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "clean_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaHpYa3pLV29nQVgwY1dJWVZNY0JjTm9hbXQyak9TMUR0c2R3SDNaWlpBbWF5NURYLXRYZGc1d0Z6Nk5hOGhKNjBPNVRzbU1rMmw5aGUzSkpBYWQ0b1FJYnNNY2RLWnBERlhld3NiVFU5eWJNSW5GZnRjVHlFNDhtU0haSHIyRXpoOFlxSW1pWmJOczk3eVNjckJXem9ibTlzZmR1M1dGTDJaRlBIb0Jhc000dEZhSmxxNldlTkdnVE9DRkEyejQtNWNwd0E",
-    "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795385826.0
-  },
-  {
-    "id": "f3c6ca0bf0",
-    "title_fa": "هشدار صریح ارتش اسرائیل به نتانیاهو در مورد پیامدهای حمله به ایران",
-    "title_en": "IDF said to warn Netanyahu an Israeli attack on Iran could spark multi-front war",
-    "summary": [
-      "ارتش اسرائیل به بنیامین نتانیاهو ابلاغ کرده که حمله به ایران می‌تواند به یک جنگ چندجبهه‌ای منجر شود.",
-      "این گزارش نشان‌دهنده شکاف و هشدار جدی نهادهای امنیتی به کابینه سیاسی اسرائیل است."
-    ],
-    "impact": "افزایش فشارهای داخلی بر نتانیاهو برای پرهیز از ورود به تقابل مستقیم نظامی با تهران.",
-    "tag": "نظامی",
-    "urgency": 9,
-    "sentiment": -0.7,
-    "source": "The Times of Israel",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWm9JUTF6SkM5cW1FT1BkWXBRZVVsbWVyb01xSFZLRWVKUFZpbmptLU1GSUlBVzFwUDd1VWVGM1ltU0d0dVpTMURPdjNPMHlEdHYyRHhtTGlyQ1BfMW1KdVJKYkpKTldBbFUzNUVyN0M5NWR5bElMcDZCZWpQWmxUSjVOTzlJUDBOQXI5MThLZ3FpUkd5OEN6T2ZkMTlFc2RPdzB6M3o2d044UVpEYUV0U9IBtgFBVV95cUxPODVDM2RTZktJbmNoeWhWalE0R01TNlJDcDFLT3VKVkloZ19GMzRwZXYyVm5CQ2h4S0ZON09vRjdTU193M1Z0Q2xJVFpVdndKbUJRT3lHeC04TEE5RWRsMy1FVVNuWDIyLWJzVEJNN3A3N2d2M0Z2TVVLUlRYM3A0NTAyRE5Zck9PYVpDVlZiNGpaTE8zSjlmOElTQTdDdEg4VVhfR2dEdXo2NXJqUEtRRTRjeHlxdw?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "clean_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWm9JUTF6SkM5cW1FT1BkWXBRZVVsbWVyb01xSFZLRWVKUFZpbmptLU1GSUlBVzFwUDd1VWVGM1ltU0d0dVpTMURPdjNPMHlEdHYyRHhtTGlyQ1BfMW1KdVJKYkpKTldBbFUzNUVyN0M5NWR5bElMcDZCZWpQWmxUSjVOTzlJUDBOQXI5MThLZ3FpUkd5OEN6T2ZkMTlFc2RPdzB6M3o2d044UVpEYUV0U9IBtgFBVV95cUxPODVDM2RTZktJbmNoeWhWalE0R01TNlJDcDFLT3VKVkloZ19GMzRwZXYyVm5CQ2h4S0ZON09vRjdTU193M1Z0Q2xJVFpVdndKbUJRT3lHeC04TEE5RWRsMy1FVVNuWDIyLWJzVEJNN3A3N2d2M0Z2TVVLUlRYM3A0NTAyRE5Zck9PYVpDVlZiNGpaTE8zSjlmOElTQTdDdEg4VVhfR2dEdXo2NXJqUEtRRTRjeHlxdw",
-    "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795384166.0
-  },
-  {
-    "id": "c899f8fc1a",
-    "title_fa": "شتاب ترامپ برای صلح در اوکراین و تعویق تصمیم‌گیری درباره برنامه هسته‌ای ایران",
-    "title_en": "Trump pushes swift Ukraine settlement, delays Iran nuclear decision",
-    "summary": [
-      "اتخاذ دو جدول زمانی متفاوت از سوی ترامپ برای اوکراین و ایران پس از نشست ۳ جانبه با چین و روسیه.",
-      "تمرکز واشنگتن بر پایان سریع جنگ اوکراین هم‌زمان با به تأخیر انداختن تصمیم نهایی در مورد پرونده هسته‌ای تهران."
-    ],
-    "impact": "تغییر اولویت‌های سیاست خارجی آمریکا و موکول شدن تعیین‌تکلیف پرونده هسته‌ای ایران به آینده.",
-    "tag": "دیپلماسی",
-    "urgency": 5,
-    "sentiment": -0.1,
-    "source": "The Chosun Ilbo on MSN",
-    "url": "https://www.msn.com/en-xl/news/other/trump-pushes-swift-ukraine-settlement-delays-iran-nuclear-decision/ar-AA2hYjn0",
-    "clean_url": "https://www.msn.com/en-xl/news/other/trump-pushes-swift-ukraine-settlement-delays-iran-nuclear-decision/ar-AA2hYjn0",
-    "image": "http://www.bing.com/th?id=ONUT.Vgvf3rNsgRxcdDZMPBMAig&pid=News",
-    "timestamp": 1795382738.0
   }
 ]
