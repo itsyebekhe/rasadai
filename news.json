@@ -1,5 +1,167 @@
 [
   {
+    "id": "1ff5001e4e",
+    "title_fa": "انتقاد از تغییر مواضع و رفتارهای سیاسی بیل ماهر",
+    "title_en": "How Bill Maher Lost It",
+    "summary": [
+      "نویسنده با یادآوری جذابیت‌های گذشته بیل ماهر، از ابراز علاقه قبلی خود به او ابراز شرمساری کرد.",
+      "اشاره به انتقادات تند و مداوم گذشته ماهر علیه جرج بوش در خصوص جنگ عراق، شکنجه و شنود غیرقانونی."
+    ],
+    "impact": "تضعیف پایگاه اجتماعی و اعتبار رسانه‌ای تحلیل‌گران قدیمی معترض به سیاست‌های جنگ‌طلبانه آمریکا.",
+    "tag": "رسانه",
+    "urgency": 3,
+    "sentiment": -0.4,
+    "source": "Current Affairs",
+    "url": "https://www.currentaffairs.org/news/how-bill-maher-lost-it",
+    "clean_url": "https://www.currentaffairs.org/news/how-bill-maher-lost-it",
+    "image": "https://www.bing.com/th?id=ONUT.4fJ-VLDGRofyQ9rFRFD-DA",
+    "timestamp": 1797286081.3989654
+  },
+  {
+    "id": "e99552055a",
+    "title_fa": "تحلیل ایان برمر از دوران پسانتانیاهو؛ رویکرد کم‌تنش‌تر آیزنکوت نسبت به ایران",
+    "title_en": "What could change under Israel’s new prime minister? | Ian Bremmer's Quick Take",
+    "summary": [
+      "آیزنکوت پس از ۱۹ سال حکمرانی نتانیاهو با چالش حفظ ائتلاف سیاسی گسترده و شکاف‌های عمیق داخلی و منطقه‌ای روبرو است.",
+      "احتمال تغییر سیاست‌های اسرائیل شامل رویکرد کم‌تنش‌تر با ایران، افزایش کمک‌های بشردوستانه به غزه و پایان حمایت از شهرک‌سازی‌ها وجود دارد.",
+      "ایان برمر تاکید می‌کند که راهکار دو دولتی به دلیل عدم حمایت افکار عمومی اسرائیل همچنان بعید است."
+    ],
+    "impact": "کاهش احتمالی تنش‌های منطقه‌ای و بازنگری در روابط خارجی و کمک‌های بشردوستانه اسرائیل.",
+    "tag": "دیپلماسی",
+    "urgency": 5,
+    "sentiment": 0.1,
+    "source": "Yahoo",
+    "url": "https://www.yahoo.com/news/videos/could-change-under-israel-prime-212020239.html",
+    "clean_url": "https://www.yahoo.com/news/videos/could-change-under-israel-prime-212020239.html",
+    "image": "https://s.yimg.com/lo/mysterio/api/8bbe4cd87d0ad260efeec108a1766307fde6a3be9a140520c0dcfaf8a8bb957a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgzero_551%2Fbac7e358362ef5eacd600b88bd37b416",
+    "timestamp": 1797286081.398936
+  },
+  {
+    "id": "cb116bc47d",
+    "title_fa": "میراث بحرانی نتانیاهو؛ توقف شهرک‌سازی‌ها روی میز دولت جدید اسرائیل",
+    "title_en": "Eisenkot should freeze West Bank settlements now to prepare for a future Palestinian state",
+    "summary": [
+      "بنیامین نتانیاهو یک «وضعیت اضطراری واقعی» را برای دولت جدید گادی آیزنکوت به جای گذاشته است.",
+      "فشارها بر دولت جدید برای انجماد فوری شهرک‌سازی‌ها در کرانه باختری جهت زمینه‌سازی دولت آتی فلسطین افزایش یافته است."
+    ],
+    "impact": "تشدید شکاف‌های سیاسی داخلی در اسرائیل و چالش آیزنکوت در مدیریت میراث نتانیاهو.",
+    "tag": "سیاسی",
+    "urgency": 5,
+    "sentiment": -0.3,
+    "source": "The Forward on MSN",
+    "url": "https://www.msn.com/en-us/news/other/eisenkot-should-freeze-west-bank-settlements-now-to-prepare-for-a-future-palestinian-state/ar-AA2jx4Sl?ocid=BingNewsVerp",
+    "clean_url": "https://www.msn.com/en-us/news/other/eisenkot-should-freeze-west-bank-settlements-now-to-prepare-for-a-future-palestinian-state/ar-AA2jx4Sl",
+    "image": "https://www.bing.com/th?id=ONUT.1WqI96RaIeXT_R-QZ46uIQ",
+    "timestamp": 1797286081.3989065
+  },
+  {
+    "id": "d838bf32bf",
+    "title_fa": "ادعای اوپک در توانایی مدیریت بحران‌های ناشی از تنش در ایران و یمن",
+    "title_en": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
+    "summary": [
+      "هیثم الغیص دبیرکل اوپک اعلام کرد این سازمان توانایی مواجهه با بی‌ثباتی‌های حاصل از منازعات ایران و یمن را دارد."
+    ],
+    "impact": "تلاش برای کنترل التهاب در بازار جهانی نفت و کاهش اثرات روانی درگیری‌های خاورمیانه بر قیمت انرژی.",
+    "tag": "انرژی",
+    "urgency": 6,
+    "sentiment": 0.1,
+    "source": "Al Jazeera",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ2pScWsxcFhYVTR4NGN6WGhEODM1N0tlVG5SR1poV3RMYkN2cmEycGdfeVljMWUtRzJNdUJxQjRUdHlsSEJtSUlnY3JXaEEtcmx3YXdzcjNVZTVDU192VmVPX2J0dVhCWTVVNkt4OWhNcEJLN19GdXN4OHRPbWd6QmJYTGIxWjFkVnl0ZS1QV2pPVV9BUzhZVmMwUUpaV1o3TFBEaUJFNHZGbzNXSDFYaFpDONIBuAFBVV95cUxQc3pVcWJCakIyNDFScjBoRUFHbXlMdTlwS3BMeXhaU0xBY29ycTdpMEhtVElUNm1PTWc0UFlreThIQ1dNbDhldThqZXZKZ3FCMEZzcDJ1T2xVQUMzd0FzREpxUkhwOXFaZ3RkM1MzLUVlbS1iZVd1VkhLLThMaXV3eHNGdUdZZV9FbFlBVXVNc3BEbHBKMlgzaGs2ZENYOXBUVUprZ1Rnc3FrUGRDUEVDbVc2OFJCeUpQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "clean_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ2pScWsxcFhYVTR4NGN6WGhEODM1N0tlVG5SR1poV3RMYkN2cmEycGdfeVljMWUtRzJNdUJxQjRUdHlsSEJtSUlnY3JXaEEtcmx3YXdzcjNVZTVDU192VmVPX2J0dVhCWTVVNkt4OWhNcEJLN19GdXN4OHRPbWd6QmJYTGIxWjFkVnl0ZS1QV2pPVV9BUzhZVmMwUUpaV1o3TFBEaUJFNHZGbzNXSDFYaFpDONIBuAFBVV95cUxQc3pVcWJCakIyNDFScjBoRUFHbXlMdTlwS3BMeXhaU0xBY29ycTdpMEhtVElUNm1PTWc0UFlreThIQ1dNbDhldThqZXZKZ3FCMEZzcDJ1T2xVQUMzd0FzREpxUkhwOXFaZ3RkM1MzLUVlbS1iZVd1VkhLLThMaXV3eHNGdUdZZV9FbFlBVXVNc3BEbHBKMlgzaGs2ZENYOXBUVUprZ1Rnc3FrUGRDUEVDbVc2OFJCeUpQ",
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1797275360.0
+  },
+  {
+    "id": "74f8190cfa",
+    "title_fa": "هشدار ترامپ درباره احتمال ازسرگیری حملات به ایران و سازش منطقه‌ای",
+    "title_en": "Trump Says US May Resume Offensive Against Iran, Sees Greater Chance of Saudi-Israel Normalization Under Eisenkot",
+    "summary": [
+      "دونالد ترامپ اعلام کرد آمریکا ممکن است هجوم و اقدامات تهاجمی علیه ایران را از سر بگیرد.",
+      "ترامپ از احتمال بالای عادی‌سازی روابط عربستان و اسرائیل در دوران آیزنکوت سخن گفت."
+    ],
+    "impact": "افزایش شدید ریسک مواجهه مستقیم نظامی آمریکا با ایران و تغییر موازنه امنیتی منطقه.",
+    "tag": "نظامی",
+    "urgency": 9,
+    "sentiment": -0.7,
+    "source": "Algemeiner.com",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeWtHdEZBNlM3eGoxNFVrUmsyZUFHYnNWM3R4aE51ZllEODA2SV95QlRQYW5zVHExNUcyem1WWmJpTlY2RmdLQVhWRzNXREJuVTNvbXUxV3FNc0lITWhiNVBmSEM1SGFtQlNFb2ZQaWN1X1JJVjJfQlVPVkJjSkF5WU5NNUgtclpfMFRPRmUzVGszNEd1d2FyX004UGNJd09McEdsSmFHcEtudVZ4T0pfLUF4X0VZc0xnR3FlVm1zQzBXSzR4SjZMbjBndDlJeFk?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "clean_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeWtHdEZBNlM3eGoxNFVrUmsyZUFHYnNWM3R4aE51ZllEODA2SV95QlRQYW5zVHExNUcyem1WWmJpTlY2RmdLQVhWRzNXREJuVTNvbXUxV3FNc0lITWhiNVBmSEM1SGFtQlNFb2ZQaWN1X1JJVjJfQlVPVkJjSkF5WU5NNUgtclpfMFRPRmUzVGszNEd1d2FyX004UGNJd09McEdsSmFHcEtudVZ4T0pfLUF4X0VZc0xnR3FlVm1zQzBXSzR4SjZMbjBndDlJeFk",
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1797275220.0
+  },
+  {
+    "id": "513814743f",
+    "title_fa": "مواضع بی‌پرده کرنکاشو درباره تأثیر جنگ ایران بر انتخابات آمریکا",
+    "title_en": "Crenshaw: ‘I don’t care’ what Vance says on Iran war effect on midterms",
+    "summary": [
+      "دن کرنکاشو در واکنشی تند اعلام کرد اهمیتی به اظهارات جی‌دی ونس درباره اثرات جنگ ایران بر انتخابات میان‌دوره‌ای نمی‌دهد."
+    ],
+    "impact": "تشدید اختلافات درونی نمایندگان آمریکایی بر سر فرستادن سیگنال‌های جنگی یا دیپلماتیک به ایران.",
+    "tag": "سیاسی",
+    "urgency": 5,
+    "sentiment": -0.3,
+    "source": "The Hill",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTzdTdDYxRHY3Z1JBeTdGcHc2V1llQ0Rpa0pXa0hLRDRyVUVYUmMxUG84UlNSRlFJdjFIbjA0T2RDOFJtdnVyMXhlaVhTbC1KMVBPS2JPRjdIeXd3czRSYzQ0UWt1RnBfV0VvejdNeUVIRWRjX3RDM0E5MVBsUlVYaU1R0gGHAUFVX3lxTE5SeU16cTZFVlc2c1N0U2IzU0V2Ull1eWZ6Z1pKbGZxYWRJYVU1SHY4VUpmU2JoeTBrYVQyVENxZ3FWbVpWVFg0c1BGSTJ4TmQxRVVFVkd4X2tMaWtrWm9KREQ4eFRLb0lUV2x5TEV6c2dmVFRiVWdTVDFkYjUtZS1SR19SS3VGUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "clean_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTzdTdDYxRHY3Z1JBeTdGcHc2V1llQ0Rpa0pXa0hLRDRyVUVYUmMxUG84UlNSRlFJdjFIbjA0T2RDOFJtdnVyMXhlaVhTbC1KMVBPS2JPRjdIeXd3czRSYzQ0UWt1RnBfV0VvejdNeUVIRWRjX3RDM0E5MVBsUlVYaU1R0gGHAUFVX3lxTE5SeU16cTZFVlc2c1N0U2IzU0V2Ull1eWZ6Z1pKbGZxYWRJYVU1SHY4VUpmU2JoeTBrYVQyVENxZ3FWbVpWVFg0c1BGSTJ4TmQxRVVFVkd4X2tMaWtrWm9KREQ4eFRLb0lUV2x5TEV6c2dmVFRiVWdTVDFkYjUtZS1SR19SS3VGUQ",
+    "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1797274920.0
+  },
+  {
+    "id": "1753d4e13f",
+    "title_fa": "گزارش ارتش کویت از حملات پهپادی جدید در منطقه",
+    "title_en": "Iran live updates: Kuwait's army reports fresh drone attacks",
+    "summary": [
+      "ارتش کویت از وقوع حملات پهپادی جدید در حوزه منطقه خبر داده است.",
+      "مقامات نظامی کویت هنوز مبدأ پرتاب و هدف این پهپادها را اعلام نکرده‌اند."
+    ],
+    "impact": "افزایش ناامنی هوایی و تشدید تنش‌های نظامی در حوزه خلیج فارس.",
+    "tag": "نظامی",
+    "urgency": 7,
+    "sentiment": -0.6,
+    "source": "ABC News on MSN",
+    "url": "https://www.msn.com/en-us/news/other/iran-live-updates-kuwaits-army-reports-fresh-drone-attacks/ar-AA2jvRT2",
+    "clean_url": "https://www.msn.com/en-us/news/other/iran-live-updates-kuwaits-army-reports-fresh-drone-attacks/ar-AA2jvRT2",
+    "image": "http://www.bing.com/th?id=ONUT.4BaKbfvByvIWEXnc2JTXdQ&pid=News",
+    "timestamp": 1797244600.0
+  },
+  {
+    "id": "0a57ffeee5",
+    "title_fa": "چرخش در استراتژی تل‌آویو؛ چراغ سبز آیزنکوت به دیپلماسی در قبال ایران",
+    "title_en": "How Eisenkot Could Break With Netanyahu on Israel's Approach to Iran",
+    "summary": [
+      "نخست‌وزیر جدید اسرائیل همچنان بر تعهد خود برای جلوگیری از دستیابی ایران به سلاح هسته‌ای تاکید دارد.",
+      "به گفته تحلیل‌گران، آیزنکوت برخلاف رویکرد تک‌بعدی نتانیاهو، گشودگی خود را نسبت به مسیرهای دیپلماتیک کنار زور نشان داده است."
+    ],
+    "impact": "احتمال گشوده شدن کانال‌های دیپلماتیک و کاهش رویکرد تقابلی مستقیم تل‌آویو علیه تهران.",
+    "tag": "دیپلماسی",
+    "urgency": 5,
+    "sentiment": 0.2,
+    "source": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
+    "clean_url": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
+    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14int-israel-eisenkot-iran-mtzg/14int-israel-eisenkot-iran-mtzg-articleLarge.jpg?quality=75&auto=avif&disable=upscale",
+    "timestamp": 1797243840.0
+  },
+  {
+    "id": "f671f81d91",
+    "title_fa": "هشدار صریح ایران: «اگر نفت ما صادر نشود، هیچ کس در منطقه نفت صادر نخواهد کرد»",
+    "title_en": "Iran escalates hostilities and rhetoric",
+    "summary": [
+      "مقامات ارشد ایران شرایط «نه جنگ، نه صلح» را غیرقابل قبول دانسته و بر پذیرش کامل شروط خود توسط آمریکا تاکید کردند.",
+      "وزارت امور خارجه ایران طی بیانیه‌ای اعلام کرد هرگونه محدودیت بر صادرات نفت معادل حمله به نظام است.",
+      "ایران تهدید کرد در صورت ممانعت از صادرات نفتش، مانع صادرات نفت کل منطقه خواهد شد و حامیان محاصره را هدف قرار می‌دهد."
+    ],
+    "impact": "تهدید مستقیم امنیت انرژی جهان و احتمال درگیری نظامی در صورت انسداد صادرات نفت.",
+    "tag": "تحریم",
+    "urgency": 9,
+    "sentiment": -0.8,
+    "source": "Jewish News Syndicate",
+    "url": "https://www.jns.org/analysis/iran-escalates-hostilities-and-rhetoric",
+    "clean_url": "https://www.jns.org/analysis/iran-escalates-hostilities-and-rhetoric",
+    "image": "http://www.bing.com/th?id=ONUT.TPO5kYTD99ri6B9oeOWAsw&pid=News",
+    "timestamp": 1797222120.0
+  },
+  {
     "id": "20de397aaa",
     "title_fa": "ادعای ایران مبنی بر انهدام مرکز ارتباطات پهپادی آمریکا در کویت به گزارش آناتولی",
     "title_en": "Iran says it destroyed US drone communications center at Kuwaiti air base",
@@ -5207,163 +5369,5 @@
     "clean_url": "https://www.iranintl.com/en/202611280836",
     "image": "https://i.iranintl.com/images/rdk9umy0/production/c2d044c923ad8c0cc67bd81e0d79bd604a628b8c-960x1162.jpg?rect=116,141,710,710&w=200&h=200&q=90&fit=crop&auto=format",
     "timestamp": 1795857900.0
-  },
-  {
-    "id": "dc967af405",
-    "title_fa": "تنش در تنگه هرمز؛ ادعای محاصره توسط ترامپ و تقابل نیروی دریایی ایران",
-    "title_en": "Hormuz Hide-And-Seek: US And Iran Both Say They Hold The Strait",
-    "summary": [
-      "فرمانده نیروی دریایی ایران از آغاز عملیات شکستن محاصره آمریکا و فعال بودن بنادر خبر داد.",
-      "ترامپ مدعی شد هیچ کشتی ایرانی از تنگه عبور نکرده و ارتش آمریکا در مرزها آماده‌باش است."
-    ],
-    "impact": "افزایش احتمال درگیری مستقیم نظامی و بالا رفتن شدید خطر نبرد دریایی در خلیج فارس.",
-    "tag": "نظامی",
-    "urgency": 10,
-    "sentiment": -0.8,
-    "source": "Outlook India",
-    "url": "https://www.outlookindia.com/international/iran-navy-chief-shahram-irani-breaking-us-blockade-strait-of-hormuz-donald-trump-ship-army-ground-force-iran-war",
-    "clean_url": "https://www.outlookindia.com/international/iran-navy-chief-shahram-irani-breaking-us-blockade-strait-of-hormuz-donald-trump-ship-army-ground-force-iran-war",
-    "image": "http://www.bing.com/th?id=ONUT.xF6d4pkodPfAVPIBBNbxQA&pid=News",
-    "timestamp": 1795850640.0
-  },
-  {
-    "id": "59b0af7830",
-    "title_fa": "ادعای سوءاستفاده پوتین از جرد کوشنر در پرونده جنگ اوکراین",
-    "title_en": "The staggering interview that showed how easily Putin is exploiting Trump’s son-in-law",
-    "summary": [
-      "دونالد ترامپ سرنوشت اوکراین و آینده اروپا را به توانایی‌های دامادش جرد کوشنر گره زده است.",
-      "بر اساس گزارش‌ها، ولادیمیر پوتین به‌راحتی در حال بهره‌برداری دیپلماتیک از ضعف‌های جرد کوشنر است."
-    ],
-    "impact": "تضعیف موقعیت دیپلماتیک اروپا و اوکراین در برابر روسیه در سناریوی بازگشت ترامپ.",
-    "tag": "دیپلماسی",
-    "urgency": 5,
-    "sentiment": -0.6,
-    "source": "inews.co.uk on MSN",
-    "url": "https://www.msn.com/en-in/news/other/the-staggering-interview-that-showed-how-easily-putin-is-exploiting-trump-s-son-in-law/ar-AA2ipBa3?ocid=BingNewsVerp",
-    "clean_url": "https://www.msn.com/en-in/news/other/the-staggering-interview-that-showed-how-easily-putin-is-exploiting-trump-s-son-in-law/ar-AA2ipBa3",
-    "image": "https://www.bing.com/th?id=ONUT.4kLh1P0iTnafnqOE7ePqNw",
-    "timestamp": 1795848941.7343638
-  },
-  {
-    "id": "24f43b4d47",
-    "title_fa": "سایه «جنگ خاموش» بر اقتصاد ایران تحت محاصره آمریکا",
-    "title_en": "A ‘Silent War’ Grips Iran as Its Economy Strains Under U.S. Blockade",
-    "summary": [
-      "وال‌استریت ژورنال گزارش داد که ایران تحت فشارهای شدید ناشی از محاصره اقتصادی ایالات متحده درگیر یک «جنگ خاموش» شده است."
-    ],
-    "impact": "تنگ‌تر شدن حلقه فشار اقتصادی و تشدید بحران‌های معیشتی و ارزی در داخل ایران.",
-    "tag": "تحریم",
-    "urgency": 7,
-    "sentiment": -0.7,
-    "source": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQUZoNE5qVlVJSWdVTHRMY1R0bFBac204aUVreDhOR3NtUE4yWjBESlJMUHZoLVo0NjdrTW1kUXF5RUxDQWJfRnhrdkJpSTF5VUduMWVDaU9aVjg3N3dCTW96TDUtQV9SRE9TSEN1Um9LTm0teG9MV2hrQkhEM0RDYnhCVVgzNHhpcEJ1cnc5azMzTm10am04MTZoS2wtc19RSTNSRW5sMlBGdWhaYWNlVmhn?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "clean_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQUZoNE5qVlVJSWdVTHRMY1R0bFBac204aUVreDhOR3NtUE4yWjBESlJMUHZoLVo0NjdrTW1kUXF5RUxDQWJfRnhrdkJpSTF5VUduMWVDaU9aVjg3N3dCTW96TDUtQV9SRE9TSEN1Um9LTm0teG9MV2hrQkhEM0RDYnhCVVgzNHhpcEJ1cnc5azMzTm10am04MTZoS2wtc19RSTNSRW5sMlBGdWhaYWNlVmhn",
-    "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795845675.0
-  },
-  {
-    "id": "0e739cd3eb",
-    "title_fa": "کشته‌شدن ۲ اتبـاع ایتالیا در حمله پهپادی کویت و رد اتهامات توسط تهران",
-    "title_en": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
-    "summary": [
-      "کشته‌شدن دو کارمند ایتالیایی یک شرکت دفاعی اروپایی در جریان حمله پهپادی به یک پایگاه نظامی در کویت",
-      "تکذیب رسمی ایران و پرچم دروغین خواندن عملیات جهت کشاندن کشورهای اروپایی به درگیری مستقیم",
-      "هشدار کارشناسان در خصوص احتمال تیره‌تر شدن روابط دیپلماتیک ایران و اتحادیه اروپا"
-    ],
-    "impact": "احتمال کشیده شدن پای اتحادیه اروپا به تنش‌های نظامی منطقه و پیامدهای سنگین دیپلماتیک برای ایران.",
-    "tag": "نظامی / دیپلماسی",
-    "urgency": 8,
-    "sentiment": -0.7,
-    "source": "Yahoo",
-    "url": "https://www.yahoo.com/news/world/articles/iran-points-europe-war-role-134253483.html",
-    "clean_url": "https://www.yahoo.com/news/world/articles/iran-points-europe-war-role-134253483.html",
-    "image": "http://www.bing.com/th?id=ONUT.kVVrhntDokvunOQM579QiA&pid=News",
-    "timestamp": 1795844520.0
-  },
-  {
-    "id": "da6647902d",
-    "title_fa": "قمار ترامپ و تهران بر سر زمان در پی تعمیق بن‌بست جنگ",
-    "title_en": "Trump and Tehran Gamble on Time as Iran War Stalemate Deepens",
-    "summary": [
-      "ترامپ و تهران در سایه تعمیق بن‌بست جنگ ایران، در حال قمار بر سر زمان هستند."
-    ],
-    "impact": "تداوم بلاتکلیفی ژئوپلیتیکی و تعمیق بن‌بست میان دو کشور.",
-    "tag": "دیپلماسی",
-    "urgency": 5,
-    "sentiment": -0.3,
-    "source": "EnergyNow.com",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR0hmbExuQW5ZSVlvczNYeGRHbnNibXlFMWh4LU82RktaQXk1VHMwYzZyRE4xdGVPMDhqaXlSSnRoVHdpcjQ0WGRrVmZpQWhzV1psUm5RcnZTM3k3dlBoazI4eTdQZktMWU5yUGhRNzdBMm82ek5WekZKWHFfeHZZdW9oRkFMaWlmajZjOGw2Sm1uVDhfTXJF?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "clean_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR0hmbExuQW5ZSVlvczNYeGRHbnNibXlFMWh4LU82RktaQXk1VHMwYzZyRE4xdGVPMDhqaXlSSnRoVHdpcjQ0WGRrVmZpQWhzV1psUm5RcnZTM3k3dlBoazI4eTdQZktMWU5yUGhRNzdBMm82ek5WekZKWHFfeHZZdW9oRkFMaWlmajZjOGw2Sm1uVDhfTXJF",
-    "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795842543.0
-  },
-  {
-    "id": "84fe081aea",
-    "title_fa": "انتشار گزارش به‌روزرسانی تحولات ایران توسط موسسه مطالعات جنگ",
-    "title_en": "Iran Update, November 27, 2026",
-    "summary": [
-      "موسسه مطالعه جنگ (ISW) گزارش جدید خود درباره تحولات میدانی و نظامی ایران را در تاریخ ۲۷ نوامبر ۲۰۲۶ منتشر کرد."
-    ],
-    "impact": "ارائه ارزیابی‌های تحلیلی و رصد تحرکات نظامی ایران در سطح بین‌المللی.",
-    "tag": "نظامی",
-    "urgency": 4,
-    "sentiment": 0.0,
-    "source": "Institute for the Study of War",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZWp4TXJLZ1puOXhGOU8zUTNhX3dSZXhRMTQ0SzI3aTJjRUV5cFJ1RVJkQVJsUHVhSTh3OExHeEdLSGl6NFZLa1RiNDdrTDU2SkhrdUtJQUxmcm5WLWVwMS1feVIxdE9DMmFDMmpSM05tc2tIa2J4dy1uazJjUjRPNVBXRk50QQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "clean_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZWp4TXJLZ1puOXhGOU8zUTNhX3dSZXhRMTQ0SzI3aTJjRUV5cFJ1RVJkQVJsUHVhSTh3OExHeEdLSGl6NFZLa1RiNDdrTDU2SkhrdUtJQUxmcm5WLWVwMS1feVIxdE9DMmFDMmpSM05tc2tIa2J4dy1uazJjUjRPNVBXRk50QQ",
-    "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795841541.0
-  },
-  {
-    "id": "fe65c2c883",
-    "title_fa": "تهدید ترامپ به حمله به تاسیسات هسته‌ای ایران در صورت تجدید درگیری‌ها",
-    "title_en": "Trump named the Iranian nuclear facility that the United States will strike if hostilities resume",
-    "summary": [
-      "دونالد ترامپ نام تاسیسات هسته‌ای ایران را که آمریکا در صورت ازسرگیری خصومت‌ها به آن حمله خواهد کرد، مشخص کرد."
-    ],
-    "impact": "افزایش شدید احتمال درگیری مستقیم نظامی و بالارفتن سطح تنش‌های هسته‌ای.",
-    "tag": "نظامی",
-    "urgency": 9,
-    "sentiment": -0.8,
-    "source": "Українські Національні Новини (УНН)",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbVo1aUdUaVFDN0JKUUxDSWZ4WEpVVUhaRkFyTlZDOE8xSzZiS2I4WVV1QWlhMERNSFNQZUNndVVCUVNjZlJZdTNrMC1udmhHUnA5U1FaYzI1VHhaZ1JlMlBHcEptRlhtNEFqZGVXY0tiYnBuWVNjZjZtZWFxQkZHamFTa0ItVnVxeXRRb2ROTVQyX0w0VTlOdm5ueldXa25yazFlcWNhc2dtWjJUUzlDTzNYdXc5dG9wc3dqV9IBuwFBVV95cUxON1djWXU0YzdNN1kxaUJyOGdmNjNSTk1RVVVCMURncngwQjNPd3BMT2w2d1ppMEl2YjZzNlhtbi0zRHB5bnR2eWFIZ2VTTWlRMGlNb3ZPa05fSkxnT0o2b2IzYVJBSzc0TEpVbWw2VlBaNFp3bTlHcDhUaU9hSENfek9BRUVGdFgzSmJEcnQ5d1Rsdjdfb1FsVndrdWZyT1JEa090cXFUVWE3LUFhbE5LTkx0czR5WWgwc2dj?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "clean_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbVo1aUdUaVFDN0JKUUxDSWZ4WEpVVUhaRkFyTlZDOE8xSzZiS2I4WVV1QWlhMERNSFNQZUNndVVCUVNjZlJZdTNrMC1udmhHUnA5U1FaYzI1VHhaZ1JlMlBHcEptRlhtNEFqZGVXY0tiYnBuWVNjZjZtZWFxQkZHamFTa0ItVnVxeXRRb2ROTVQyX0w0VTlOdm5ueldXa25yazFlcWNhc2dtWjJUUzlDTzNYdXc5dG9wc3dqV9IBuwFBVV95cUxON1djWXU0YzdNN1kxaUJyOGdmNjNSTk1RVVVCMURncngwQjNPd3BMT2w2d1ppMEl2YjZzNlhtbi0zRHB5bnR2eWFIZ2VTTWlRMGlNb3ZPa05fSkxnT0o2b2IzYVJBSzc0TEpVbWw2VlBaNFp3bTlHcDhUaU9hSENfek9BRUVGdFgzSmJEcnQ5d1Rsdjdfb1FsVndrdWZyT1JEa090cXFUVWE3LUFhbE5LTkx0czR5WWgwc2dj",
-    "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795841405.0
-  },
-  {
-    "id": "6405b9b0a4",
-    "title_fa": "اعلام آمادگی اسرائیل برای حمله مستقل و بدون حمایت آمریکا به ایران",
-    "title_en": "Israel 'ready' to strike Iran without US backing",
-    "summary": [
-      "اسرائیل اعلام کرد برای حمله به مواضع ایران حتی بدون دریافت حمایت و پشتوانه ایالات متحده آمادگی کامل دارد."
-    ],
-    "impact": "تشدید فوری و حداکثری خطر رویارویی مستقیم و یک‌جانبه نظامی در منطقه.",
-    "tag": "نظامی",
-    "urgency": 10,
-    "sentiment": -0.9,
-    "source": "chinadailyhk",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwZUpJTWNRRG9scklxcElfdGlFX1BfMTBsTzVkdHZBUXRMUXhWZDNzbUs1S0dYdzEtTl8wLXpUTVNxZXptQlRrQVpQWF9xWDFQT1RlVTBFU3Y?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "clean_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwZUpJTWNRRG9scklxcElfdGlFX1BfMTBsTzVkdHZBUXRMUXhWZDNzbUs1S0dYdzEtTl8wLXpUTVNxZXptQlRrQVpQWF9xWDFQT1RlVTBFU3Y",
-    "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795838649.0
-  },
-  {
-    "id": "9d7951fc7f",
-    "title_fa": "خط‌ونشان فرماندهان سپاه برای شکستن محاصره آمریکا در تنگه هرمز",
-    "title_en": "Senior IRGC officials vow to break US blockade on Strait of Hormuz, claim Iran's ports are 'open'",
-    "summary": [
-      "وعده مقامات ارشد سپاه پاسداران برای شکستن محاصره دریایی آمریکا در تنگه هرمز",
-      "ادعای سپاه مبنی بر باز بودن و فعال بودن تمام بنادر ایران"
-    ],
-    "impact": "افزایش رویارویی و احتمال درگیری نظامی مستقیم در تنگه هرمز در پاسخ به اقدام آمریکا.",
-    "tag": "نظامی-امنیتی",
-    "urgency": 8,
-    "sentiment": -0.6,
-    "source": "The Jerusalem Post",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxLU1CUTdXdndZZllNbjFmYUJIbjI5dTkxYnVUeTZpSVEwQ0JQVkNDQ3FJdzh4N0JtbnJ1aWI0Q3RFcDdDTkUtN05wclJSNFBVZlRnSmZGNHh1TTVFa3MwOEEyMURzdkdHY1E?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "clean_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxLU1CUTdXdndZZllNbjFmYUJIbjI5dTkxYnVUeTZpSVEwQ0JQVkNDQ3FJdzh4N0JtbnJ1aWI0Q3RFcDdDTkUtN05wclJSNFBVZlRnSmZGNHh1TTVFa3MwOEEyMURzdkdHY1E",
-    "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1795819332.0
   }
 ]
