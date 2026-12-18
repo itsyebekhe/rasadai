@@ -1,5 +1,59 @@
 [
   {
+    "id": "5e824e912d",
+    "title_fa": "حضور نیکلاس مادورو در دادگاه فدرال منهتن",
+    "title_en": "The Farce Against Nicolás Maduro Has Entered the Courtroom",
+    "summary": [
+      "به گزارش نشریه ژاکوبن، نیکلاس مادورو و همسرش سیلیا فلورس در دادگاه فدرال نیویورک حاضر شدند.",
+      "این حضور پس از اقدام نظامی ایالات متحده در بمباران کاراکاس در ۳ ژانویه ۲۰۲۶ صورت گرفته است."
+    ],
+    "impact": "تشدید پیامدهای بین‌المللی و حقوقی ناشی از عملیات نظامی آمریکا در ونزوئلا.",
+    "tag": "بین‌الملل / قضایی",
+    "urgency": 7,
+    "sentiment": -0.6,
+    "source": "Jacobin",
+    "url": "https://jacobin.com/2026/12/maduro-flores-trial-trump-imperialism",
+    "clean_url": "https://jacobin.com/2026/12/maduro-flores-trial-trump-imperialism",
+    "image": "https://www.bing.com/th?id=ONUT.3ALKRaSHLs_yaGnj2qQj5w",
+    "timestamp": 1797628328.3340378
+  },
+  {
+    "id": "b9b3987e56",
+    "title_fa": "تحریم‌های تازه آمریکا علیه شبکه تجارت نفت و پتروشیمی ایران",
+    "title_en": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade",
+    "summary": [
+      "به گزارش خبرگزاری رویترز، ایالات متحده تحریم‌های جدیدی در رابطه با ایران اعمال کرده است.",
+      "این تحریم‌ها مشخصاً تجارت نفت و محصولات پتروشیمی ایران را هدف قرار داده است."
+    ],
+    "impact": "تنگ‌تر شدن محدودیت‌های صادرات انرژی و منابع ارزی تهران.",
+    "tag": "تحریم",
+    "urgency": 8,
+    "sentiment": -0.5,
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbmJPTjIxWmU2dDI3VzJOV2JURGM1TzZmdWJJVnZPZ1NMWWwxaGYzZm9sb3dDbHNHdTZHTWhhbXpYZmpFVHRMN0lsMXZxTWNRYUQ5NTYwNjdnSlNlOVo0cHBFMjNrNkt5bnQxZDZIbl9JUzFwSjE5NU1lWkJaSWJ1VE9sdmZ1aGZYVUtJNUFHaElrenFITDE1Y0VaeWE3UlBWb0F4Uncta2FXSkQ3RlNDYjdSRTl2MV9ScEQ1WVg2eVJSQ1R3ZjMwUA?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "clean_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbmJPTjIxWmU2dDI3VzJOV2JURGM1TzZmdWJJVnZPZ1NMWWwxaGYzZm9sb3dDbHNHdTZHTWhhbXpYZmpFVHRMN0lsMXZxTWNRYUQ5NTYwNjdnSlNlOVo0cHBFMjNrNkt5bnQxZDZIbl9JUzFwSjE5NU1lWkJaSWJ1VE9sdmZ1aGZYVUtJNUFHaElrenFITDE1Y0VaeWE3UlBWb0F4Uncta2FXSkQ3RlNDYjdSRTl2MV9ScEQ1WVg2eVJSQ1R3ZjMwUA",
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1797617509.0
+  },
+  {
+    "id": "f5a343bf1c",
+    "title_fa": "مذاکرات غیرمستقیم ایران و آمریکا در عمان با حضور فرمانده سنتکام",
+    "title_en": "Oman mediates indirect U.S.-Iran talks over Tehran's nuclear program",
+    "summary": [
+      "به گزارش اسپکتروم نیوز، مذاکرات غیرمستقیم تهران و واشنگتن پیرامون برنامه هسته‌ای با میانجی‌گری مسقط برگزار شد.",
+      "حضور دریادار برد کوپر، فرمانده سنتکام، همزمان با استقرار ناو هواپیمابر آبراهام لینکلن و تهدیدهای مکرر دونالد ترامپ مبنی بر استفاده از گزینه نظامی برای دستیابی به توافق انجام شد."
+    ],
+    "impact": "ارسال سیگنال تهدید نظامی از سوی واشنگتن هم‌زمان با کانال دیپلماتیک مسقط.",
+    "tag": "دیپلماسی / نظامی",
+    "urgency": 6,
+    "sentiment": -0.3,
+    "source": "Spectrum News",
+    "url": "https://spectrumlocalnews.com/us/snplus/international/2026/02/06/us-iran-indirect-nuclear-negotiations",
+    "clean_url": "https://spectrumlocalnews.com/us/snplus/international/2026/02/06/us-iran-indirect-nuclear-negotiations",
+    "image": "https://s7d2.scene7.com/is/image/TWCNews/Iran_AP_26037413366112_NAT_020826?wid=1250&hei=703&$wide-bg$",
+    "timestamp": 1797612540.0
+  },
+  {
     "id": "c38ca10ab1",
     "title_fa": "پیام آیزنکوت به نخست‌وزیر هند: پیشگیری از ایران اتمی، اولویت اصلی اسرائیل است",
     "title_en": "Eisenkot Tells Modi Preventing A Nuclear-armed Iran Is Israel's Top Priority",
@@ -70,6 +124,24 @@
     "timestamp": 1797602882.0
   },
   {
+    "id": "19819b146f",
+    "title_fa": "کاهش ۱۰.۸ درصدی اقتصاد ایران به گزارش مرکز آمار",
+    "title_en": "Iran just got hit with a new problem: its own statistics agency says the economy shrank 10.8 percent",
+    "summary": [
+      "به گزارش نشنال سکیوریتی ژورنال، مرکز آمار ایران از انقباض ۱۰.۸ درصدی اقتصاد این کشور از مارس تا سپتامبر خبر داده است.",
+      "بر اساس این گزارش، حملات مشترک آمریکا و اسرائیل به همراه محاصره دریایی و سقوط تاریخی ارزش پول ملی، بحران‌های اقتصادی را تشدید کرده است."
+    ],
+    "impact": "افزایش فشارهای شدید مالی و کاهش بی‌سابقه ارزش ریال در پی محاصره و عملیات‌های نظامی.",
+    "tag": "اقتصادی",
+    "urgency": 7,
+    "sentiment": -0.8,
+    "source": "National Security Journal on MSN",
+    "url": "https://www.msn.com/en-us/news/other/iran-just-got-hit-with-a-new-problem-its-own-statistics-agency-says-the-economy-shrank-108-percent/ar-AA2jSDiD",
+    "clean_url": "https://www.msn.com/en-us/news/other/iran-just-got-hit-with-a-new-problem-its-own-statistics-agency-says-the-economy-shrank-108-percent/ar-AA2jSDiD",
+    "image": "http://www.bing.com/th?id=ONUT.2R49qsD9tLUBv8IaH4NV5A&pid=News",
+    "timestamp": 1797596504.0
+  },
+  {
     "id": "9b58bcd440",
     "title_fa": "تیراندازی مرگبار به نمازگزاران جمعه در حاجی‌آباد خراسان جنوبی؛ ۲ کشته و ۱۱ مجروح",
     "title_en": "Gunman kills two, injures 11 after Friday prayers in eastern Iran",
@@ -105,6 +177,24 @@
     "clean_url": "https://www.dailyherald.com/2026/12/18/raffel-american-and-israeli-voters-show-the-ballot-stronger-than-the-bullet",
     "image": "https://www.bing.com/th?id=ONUT.2argK7cNp2ujp01ereu0xA",
     "timestamp": 1797593189.942184
+  },
+  {
+    "id": "a6f19f0004",
+    "title_fa": "حمله به هشت نفتکش در خلیج فارس",
+    "title_en": "Iran hits eight oil tankers in biggest assault since war began",
+    "summary": [
+      "به گزارش ایندیپندنت، حملات پهپادی و پرتابه‌ای به هشت نفتکش، بزرگ‌ترین حمله روزانه به کشتیرانی از زمان آغاز جنگ به شمار می‌رود.",
+      "این حملات در حوزه خلیج فارس هم‌زمان با حمله مشکوک منتسب به حوثی‌ها در نزدیکی جیبوتی رخ داده است."
+    ],
+    "impact": "افزایش ریسک دریانوردی تجاری و بالا رفتن تنش‌ها در آبراه‌های صادرات نفت.",
+    "tag": "نظامی",
+    "urgency": 10,
+    "sentiment": -0.9,
+    "source": "The Independent on MSN",
+    "url": "https://www.msn.com/en-nz/news/other/iran-hits-eight-oil-tankers-in-biggest-assault-since-war-began/ar-AA2jSnYr",
+    "clean_url": "https://www.msn.com/en-nz/news/other/iran-hits-eight-oil-tankers-in-biggest-assault-since-war-began/ar-AA2jSnYr",
+    "image": "http://www.bing.com/th?id=ONUT.k7-Pxz0DMNEVBm7vsFsV9A&pid=News",
+    "timestamp": 1797586514.0
   },
   {
     "id": "d097b6cd22",
@@ -5280,91 +5370,5 @@
     "clean_url": "https://www.radiofarda.com/a/mp-says-he-and-israel-s-eisenkot-are-on-same-wavelength-over-iran/33909394.html",
     "image": "http://www.bing.com/th?id=ONUT.DvITv8AP1klLihLKMk16Ng&pid=News",
     "timestamp": 1796116440.0
-  },
-  {
-    "id": "707fcfb8c2",
-    "title_fa": "واکنش کنایه‌آمیز بسنت به رکوردشکنی دلار ۳ میلیون ریالی",
-    "title_en": "Bessent Congratulates IRGC As Iran's Rial Hits 3 Million To The Dollar",
-    "summary": [
-      "اسکات بسنت، وزیر خزانه‌داری آمریکا، عبور قیمت هر دلار از مرز ۳ میلیون ریال را به سپاه پاسداران تبریک گفت."
-    ],
-    "impact": "بازتاب گسترده بین‌المللی فروپاشی ارزش پول ملی ایران و تشدید جنگ روانی-اقتصادی واشنگتن.",
-    "tag": "ارز و اقتصاد",
-    "urgency": 6,
-    "sentiment": -0.7,
-    "source": "Kurdistan24",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWTVkYjR4dEFlZ1RudVJsOXNKLTI1MnVhamJzUFhlMldMUDVRN0F3VE9pWVMtWkNVZTJlejh1dXl6Uk5TOXV4d0g3OTY4VDI3QS12S2R5cVRoVk9Bb0dTYkdrb2lmc05iU1B2UXFnODdDV3ZnVjFXc1lsNC1SNnc4MVRWR1F5QXAwa3dvdWUzTzRvdnpDeWFjdFlwaGRBOFFuc0x1WlZFR1NmQ2hoa3FlUnF2WQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "clean_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWTVkYjR4dEFlZ1RudVJsOXNKLTI1MnVhamJzUFhlMldMUDVRN0F3VE9pWVMtWkNVZTJlejh1dXl6Uk5TOXV4d0g3OTY4VDI3QS12S2R5cVRoVk9Bb0dTYkdrb2lmc05iU1B2UXFnODdDV3ZnVjFXc1lsNC1SNnc4MVRWR1F5QXAwa3dvdWUzTzRvdnpDeWFjdFlwaGRBOFFuc0x1WlZFR1NmQ2hoa3FlUnF2WQ",
-    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796101865.0
-  },
-  {
-    "id": "909be73814",
-    "title_fa": "چالش نتانیاهو در جلب حمایت برای حملات جدید علیه ایران",
-    "title_en": "Netanyahu struggles to secure backing for renewed Iran strikes",
-    "summary": [
-      "بنیامین نتانیاهو، نخست‌وزیر اسرائیل، برای کسب پشتیبانی و موافقت لازم جهت اجرای موج جدید حملات علیه ایران با دشواری مواجه شده است."
-    ],
-    "impact": "احتمال کند شدن یا به تعویق افتادن برنامه‌ریزی‌های نظامی اسرائیل برای اقدام مستقیم علیه مواضع ایران.",
-    "tag": "نظامی",
-    "urgency": 8,
-    "sentiment": -0.4,
-    "source": "Iran International",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SZkx2ZVRWWlFXazJsZkd6cl9sR0FFSGNyQ0JRX0Nhb1JGdERCeHlhcGZUdFRacDhTVElfekNKTTF3T3ZyWE5wQnZ2TmhhalhhV3c?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "clean_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SZkx2ZVRWWlFXazJsZkd6cl9sR0FFSGNyQ0JRX0Nhb1JGdERCeHlhcGZUdFRacDhTVElfekNKTTF3T3ZyWE5wQnZ2TmhhalhhV3c",
-    "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796100394.0
-  },
-  {
-    "id": "d24c2588fe",
-    "title_fa": "بررسی ابعاد موضع چین در قبال جنگ ایران",
-    "title_en": "China and the Iran War",
-    "summary": [
-      "نشریه چین لیدership مونیتور به بررسی موضع و نقش پکن در قبال بحران و جنگ مرتبط با ایران پرداخته است."
-    ],
-    "impact": "ارزیابی نقش ژئوپلیتیک چین در منازعات منطقه.",
-    "tag": "دیپلماسی",
-    "urgency": 4,
-    "sentiment": 0.0,
-    "source": "China Leadership Monitor",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2ckdIOWVmTWZ4Sm16VU5MUEZKcV8zcmhnY0s3NjAwVlk2V0tFUzhxc3NTc1gwYmNtMGtXcmFtTFRBSU1iblBSZUF0MEVCejRXNXRRdGh1UGYzcmFZaEJjMVNzUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "clean_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2ckdIOWVmTWZ4Sm16VU5MUEZKcV8zcmhnY0s3NjAwVlk2V0tFUzhxc3NTc1gwYmNtMGtXcmFtTFRBSU1iblBSZUF0MEVCejRXNXRRdGh1UGYzcmFZaEJjMVNzUQ",
-    "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796096577.0
-  },
-  {
-    "id": "e4c28fc322",
-    "title_fa": "درخواست ترامپ از اسرائیل برای تعویق حمله به ایران در پی هشدارهای اقتصادی تهران",
-    "title_en": "Trump urges Israel to delay Iran strikes as Tehran warns of economic retaliation",
-    "summary": [
-      "دونالد ترامپ از اسرائیل خواسته است حملات برنامه‌ریزی‌شده خود ضد ایران را به تأخیر بیندازد.",
-      "این درخواست در حالی مطرح شده که تهران نسبت به تلافی و پاسخ شدید اقتصادی در صورت وقوع هرگونه حمله هشدار داده است."
-    ],
-    "impact": "ایجاد وقفه محاسباتی در تصمیم‌گیری‌های نظامی تل‌آویو با ورود ترامپ و افزایش ریسک‌های تلافی‌جویانه.",
-    "tag": "دیپلماسی و نظامی",
-    "urgency": 8,
-    "sentiment": -0.5,
-    "source": "wtvcfox",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWDdHWVRxaHp4bjBuVmhOZ0JURFBvX1FOR250aTRDOWVuMGp4UU5wSWdlRVFVeUVfSDAxdnRPQzJNVlNwbWtUMWliNkZ2bXIwXzVBVDByQlJvQmU4LVpIMnlMQWFwVDlwVzhMaEx6S01VYU9XZ2NuTmFIRUNmaFEwaTQ4ejFfdlg5UzJSZHEwU1dLRFZXUHQ1RThKWDVzWklRby01NnMwRnlBQ05WRnJ2MkZkXzNxR1dWdXJYMTQ1ZDVqTkNhSTNYZDNQLW9lQl9Q?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "clean_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWDdHWVRxaHp4bjBuVmhOZ0JURFBvX1FOR250aTRDOWVuMGp4UU5wSWdlRVFVeUVfSDAxdnRPQzJNVlNwbWtUMWliNkZ2bXIwXzVBVDByQlJvQmU4LVpIMnlMQWFwVDlwVzhMaEx6S01VYU9XZ2NuTmFIRUNmaFEwaTQ4ejFfdlg5UzJSZHEwU1dLRFZXUHQ1RThKWDVzWklRby01NnMwRnlBQ05WRnJ2MkZkXzNxR1dWdXJYMTQ1ZDVqTkNhSTNYZDNQLW9lQl9Q",
-    "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796092760.0
-  },
-  {
-    "id": "aeccb69623",
-    "title_fa": "فشار نتانیاهو برای حملات مجدد به ایران علی‌رغم مخالفت ترامپ",
-    "title_en": "Netanyahu pushes for renewed strikes on Iran despite Trump’s opposition: Report",
-    "summary": [
-      "بر اساس گزارش آنادولو، نتانیاهو با وجود مخالفت دونالد ترامپ، همچنان برای انجام حملات جدید علیه ایران فشار می‌آورد."
-    ],
-    "impact": "افزایش ریسک درگیری مستقیم نظامی و بروز شکاف تاکتیکی میان واشنگتن و تل‌آویو.",
-    "tag": "نظامی",
-    "urgency": 10,
-    "sentiment": -0.8,
-    "source": "Anadolu Ajansı",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMEg0RVJ0TWRXTWJUZU9ZNGU0UUJ3TFpTamp4RndTTU1rTlQ4WXFZaHlMX3AwX3VBUUlsamJMR1hHblZNUUpraGJneFp0XzRZcWZSRm5DSGdpUl8wU1RwMnowYVdaUTQ1M01scXNweGdFS3kwODNaal9mUm1jUWdUYWJxVUliSTdINnB3Z3NkTkZKRkd4ckZZVHBfY0FScTdaRDlLZ1AtajFXaG4ycFZFR2xmSU5VNk9OV2xSNmYydUY?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "clean_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMEg0RVJ0TWRXTWJUZU9ZNGU0UUJ3TFpTamp4RndTTU1rTlQ4WXFZaHlMX3AwX3VBUUlsamJMR1hHblZNUUpraGJneFp0XzRZcWZSRm5DSGdpUl8wU1RwMnowYVdaUTQ1M01scXNweGdFS3kwODNaal9mUm1jUWdUYWJxVUliSTdINnB3Z3NkTkZKRkd4ckZZVHBfY0FScTdaRDlLZ1AtajFXaG4ycFZFR2xmSU5VNk9OV2xSNmYydUY",
-    "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796092591.0
   }
 ]
