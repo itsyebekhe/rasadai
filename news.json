@@ -268,6 +268,26 @@
     "timestamp": 1797580307.0
   },
   {
+    "id": "69a06d462a",
+    "title_fa": "موافقت با معافیت وجدانی یک افسر نیروی هوایی آمریکا در ارتباط با جنگ با ایران",
+    "title_en": "Air Force Pilot Trainee Is First Approved Iran War Conscientious Objector, Group Says",
+    "summary": [
+      "بر اساس گزارش وب‌سایت میلیتاری به نقل از یک گروه حامی، ستوان دوم الخاندرو مونیز پس از تأیید درخواست معافیت به عنوان «معترض وجدانی» از ارتش آمریکا خارج شده است.",
+      "سخنگوی نیروی هوایی تأیید کرد که مونیز در ۱۴ دسامبر از خدمت فعال جدا شده، در حالی که مرکز «وجدان و جنگ» تاریخ ترخیص رسمی وی را ۱۵ دسامبر اعلام کرد.",
+      "مونیز در گفت‌وگو با شبکه خبری MS NOW تأکید کرد که هزینه‌های جنگ با جسم و ثروت مردم پرداخت می‌شود و مردم خواهان شفافیت و پاسخگویی هستند.",
+      "پنتاگون و نیروی هوایی از تأیید این موضوع که آیا مونیز نخستین عضو نظامی تأییدشده به عنوان معترض وجدانی در این رابطه است، خودداری کردند."
+    ],
+    "impact": "ثبت رسمی ترخیص به دلیل اعتراض وجدانی، بازتاب‌دهنده موضع‌گیری‌های فردی و حقوقی پرسنل نظامی پیرامون درگیری‌های احتمالی است.",
+    "tag": "نظامی",
+    "urgency": 4,
+    "sentiment": -0.1,
+    "source": "Military.com",
+    "url": "https://www.military.com/air-force-pilot-trainee-is-first-approved-iran-war-conscientious-objector-group-says",
+    "clean_url": "https://www.military.com/air-force-pilot-trainee-is-first-approved-iran-war-conscientious-objector-group-says",
+    "image": "http://www.bing.com/th?id=ONUT.4xXinxjhIhulFYVX3BK5FQ&pid=News",
+    "timestamp": 1797580140.0
+  },
+  {
     "id": "aad00a39ba",
     "title_fa": "مسدودسازی تنگه هرمز برای کشتی‌های عازم اسرائیل و درخواست تحریم G20 علیه ایران",
     "title_en": "Iran bars Hormuz for ships calling at Israel as US calls G20 to sanction Iran",
@@ -5351,24 +5371,5 @@
     "clean_url": "https://www.iranintl.com/en/202612013651",
     "image": "https://i.iranintl.com/images/rdk9umy0/production/c2d044c923ad8c0cc67bd81e0d79bd604a628b8c-960x1162.jpg?rect=116,141,710,710&w=200&h=200&q=90&fit=crop&auto=format",
     "timestamp": 1796122680.0
-  },
-  {
-    "id": "78395bbe42",
-    "title_fa": "ترامپ: دیگر به دنبال هیچ توافقی با ایران نیستیم",
-    "title_en": "ترامپ می‌گوید او، نتانیاهو و آیزنکوت در قبال ایران هم‌نظرند",
-    "summary": [
-      "دونالد ترامپ اعلام کرد واشینگتن دیگر نیازی به توافق با ایران نمی‌بیند، زیرا تهران به تعهدات خود پایبند نبوده است.",
-      "رئیس‌جمهور آمریکا خواستار پایان بلندمدت و پایدار جنگ با ایران شد، نه یک وقفه کوتاه‌مدت.",
-      "ترامپ تأکید کرد که به دنبال تغییر حکومت در ایران نیست، اما در صورت وقوع چنین اتفاقی، آن را «خوب» می‌داند."
-    ],
-    "impact": "تغییر موضع رسمی واشینگتن از دیپلماسی به سمت ادامه نبرد برای دستیابی به پایان پایدار جنگ در بلندمدت.",
-    "tag": "دیپلماسی / جنگ",
-    "urgency": 8,
-    "sentiment": -0.7,
-    "source": "رادیو فردا",
-    "url": "https://www.radiofarda.com/a/mp-says-he-and-israel-s-eisenkot-are-on-same-wavelength-over-iran/33909394.html",
-    "clean_url": "https://www.radiofarda.com/a/mp-says-he-and-israel-s-eisenkot-are-on-same-wavelength-over-iran/33909394.html",
-    "image": "http://www.bing.com/th?id=ONUT.DvITv8AP1klLihLKMk16Ng&pid=News",
-    "timestamp": 1796116440.0
   }
 ]
