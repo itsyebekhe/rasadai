@@ -1,5 +1,24 @@
 [
   {
+    "id": "e46af38611",
+    "title_fa": "درخواست ترامپ از کنگره برای تصویب لایحه دفاعی در جهت «تمام کردن کار» با ایران",
+    "title_en": "Trump seeks defense bill to 'finish the job' with Iran",
+    "summary": [
+      "طبق گزارش وبگاه نیوزپوینت، دونالد ترامپ ادبیات خود علیه تهران را تندتر کرده است.",
+      "رئیس‌جمهور آمریکا از کنگره خواست لایحه دفاعی را تصویب کند که امکان «تمام کردن کار» با ایران را فراهم سازد.",
+      "این بیانات هم‌زمان با افزایش تنش‌ها در تنگه هرمز و توجه ویژه بازارهای جهانی انرژی اعلام شده است."
+    ],
+    "impact": "تشدید فشارهای سیاسی واشنگتن بر تهران که می‌تواند بازارهای جهانی انرژی و وضعیت امنیتی خلیج فارس را حساس‌تر کند.",
+    "tag": "نظامی",
+    "urgency": 7,
+    "sentiment": -0.4,
+    "source": "Newspoint",
+    "url": "https://www.msn.com/en-in/news/other/trump-seeks-defense-bill-to-finish-the-job-with-iran/ar-AA2jUSN9",
+    "clean_url": "https://www.msn.com/en-in/news/other/trump-seeks-defense-bill-to-finish-the-job-with-iran/ar-AA2jUSN9",
+    "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jUJ2i.img?w=640&h=480&m=6&x=313&y=103&s=146&d=146",
+    "timestamp": 1797663418.0
+  },
+  {
     "id": "5e824e912d",
     "title_fa": "حضور نیکلاس مادورو در دادگاه فدرال منهتن",
     "title_en": "The Farce Against Nicolás Maduro Has Entered the Courtroom",
@@ -16,6 +35,44 @@
     "clean_url": "https://jacobin.com/2026/12/maduro-flores-trial-trump-imperialism",
     "image": "https://www.bing.com/th?id=ONUT.3ALKRaSHLs_yaGnj2qQj5w",
     "timestamp": 1797628328.3340378
+  },
+  {
+    "id": "d3cea872c6",
+    "title_fa": "گزارش نیوعرب از ضرورت بازتعریف معماری امنیتی خاورمیانه و کاهش وابستگی به آمریکا",
+    "title_en": "A new Middle East security architecture must derisk from the US",
+    "summary": [
+      "بر اساس تحلیل منتشرشده در نشریه نیوعرب، خاورمیانه پس از یک سال درگیری همه‌جانبه آسیب دیده و هیچ‌یک از منازعات بنیادین آن حل‌وفصل نشده است.",
+      "این منبع گزارش می‌دهد که جنگ آمریکا و اسرائیل با ایران به حملات تلافی‌جویانه ایران علیه پایگاه‌های ایالات متحده و زیرساخت‌های انرژی خلیج فارس و بسته شدن تنگه هرمز منتهی شده و وضعیت در بن‌بست نظامی قرار دارد.",
+      "مذاکرات میان واشینگتن و تهران متوقف شده و به نقل از این متن، دونالد ترامپ تصریح کرده که ایالات متحده نیازی به توافق با ایران ندارد.",
+      "به نوشته این رسانه، صلح پایدار منطقه‌ای مستلزم نزدیکی روابط میان ایران و کشورهای شورای همکاری خلیج فارس و همچنین تحقق حق تعیین سرنوشت و تشکیل دولت فلسطینی است."
+    ],
+    "impact": "تداوم بن‌بست نظامی میان طرفین و توقف روند دیپلماتیک هم‌زمان با شکل‌گیری دیدگاه‌هایی پیرامون نیاز منطقه به ساختار امنیتی مستقل از ایالات متحده.",
+    "tag": "نظامی و دیپلماسی منطقه‌ای",
+    "urgency": 10,
+    "sentiment": -0.6,
+    "source": "The New Arab",
+    "url": "https://www.newarab.com/opinion/new-middle-east-security-architecture-must-derisk-us",
+    "clean_url": "https://www.newarab.com/opinion/new-middle-east-security-architecture-must-derisk-us",
+    "image": "https://www.newarab.com/sites/default/files/styles/large_16_9/public/2223065282.jpeg?h=895b0cff&itok=Cef9lNMz",
+    "timestamp": 1797626580.0
+  },
+  {
+    "id": "3ffbaa3bc7",
+    "title_fa": "عراقچی: مذاکره جدی با واشنگتن نداریم و عجله‌ای برای ازسرگیری گفتگوها نیست",
+    "title_en": "Araghchi: No Serious Talks with Washington, No Rush to Resume Them",
+    "summary": [
+      "به گزارش روزنامه الشرق‌الاوسط، عباس عراقچی، وزیر امور خارجه ایران، اعلام کرد کشورش مذاکرات جدی با ایالات متحده ندارد.",
+      "عراقچی با اشاره به تبادل پیام‌ها از طریق واسطه‌ها تأکید کرد که تهران برای ازسرگیری گفتگوها عجله‌ای ندارد و واشنگتن باید مطالبات ایران را تأمین کند."
+    ],
+    "impact": "تداوم توقف مذاکرات مستقیم و تعلیق روند حل‌وفصل اختلافات دیپلماتیک تا برآورده شدن شروط طرفین.",
+    "tag": "دیپلماسی",
+    "urgency": 4,
+    "sentiment": -0.2,
+    "source": "Asharq Alawsat (English)",
+    "url": "https://www.msn.com/en-ae/news/other/araghchi-no-serious-talks-with-washington-no-rush-to-resume-them/ar-AA2jTxrs",
+    "clean_url": "https://www.msn.com/en-ae/news/other/araghchi-no-serious-talks-with-washington-no-rush-to-resume-them/ar-AA2jTxrs",
+    "image": "https://static.srpcdigital.com/styles/1037xauto/public/2026-12/1917110_0.jpeg.webp?VersionId=U.qpeW8.MbdnhHEOHonfHTu3.JmylPvF",
+    "timestamp": 1797624191.0
   },
   {
     "id": "b9b3987e56",
@@ -5315,61 +5372,5 @@
     "clean_url": "https://anewz.tv/region/middle-east/27523/iran-threatens-us-economic-targets-as-3-tankers-explode/news",
     "image": "https://anewz.tv/data/images/2026-12-01/40357_2026-11-20t111157z-1982061155-rc2kroa0z8yc-rtrmadp-3-iran-crisis_gd.JPG?t=1796126672",
     "timestamp": 1796127660.0
-  },
-  {
-    "id": "174b13ab61",
-    "title_fa": "ترامپ: پس از ۹ ماه جنگ، نیازی به توافق صلح با ایران نیست",
-    "title_en": "Trump Says U.S. No Longer Needs Iran Peace Deal After 9 Months Of War",
-    "summary": [
-      "رئیس‌جمهور آمریکا اعلام کرد پس از ۹ ماه نبرد و شکست تلاش‌های میانجی‌گرانه، آمریکا به دنبال توافق صلح با ایران نیست.",
-      "این سخنان نشان‌دهنده بن‌بست کامل در مسیر گفتگوهای دیپلماتیک برای پایان دادن به جنگ ۹ ماهه است."
-    ],
-    "impact": "بسته‌شدن رسمی چشم‌انداز دیپلماسی و احتمال تشدید عملیات‌های نظامی برای سرنوشت جنگ.",
-    "tag": "جنگ",
-    "urgency": 8,
-    "sentiment": -0.7,
-    "source": "Forbes",
-    "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/01/trump-says-us-no-longer-needs-iran-peace-deal-after-9-months-of-war/",
-    "clean_url": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/01/trump-says-us-no-longer-needs-iran-peace-deal-after-9-months-of-war",
-    "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796126100.0
-  },
-  {
-    "id": "a56ececede",
-    "title_fa": "اختلاف‌نظر واشینگتن و تل‌آویو درباره فوریت حمله نظامی به ایران",
-    "title_en": "IRGC says third oil tanker hits naval mine near Strait of Hormuz",
-    "summary": [
-      "گزارش‌ها حاکی از پیشنهاد نتانیاهو برای عملیات اسرائیل بدون مشارکت مستقیم آمریکا اما با حمایت دفاعی واشینگتن است.",
-      "ترامپ اعلام کرده که حملات جدید را تأیید نکرده و اولویت را ارزیابی وضعیت حکومت ایران می‌داند.",
-      "حزب آیزنکوت نیز از موضع ترامپ مبنی بر لزوم دست‌یابی به اجماع گسترده ملی حمایت کرده است."
-    ],
-    "impact": "شکل‌گیری شکاف تاکتیکی میان تل‌آویو و واشینگتن در خصوص زمان‌بندی و اهداف حمله به ایران.",
-    "tag": "نظامی",
-    "urgency": 9,
-    "sentiment": -0.6,
-    "source": "Iran International",
-    "url": "https://www.iranintl.com/en/202612013392",
-    "clean_url": "https://www.iranintl.com/en/202612013392",
-    "image": "https://i.iranintl.com/images/rdk9umy0/production/c2d044c923ad8c0cc67bd81e0d79bd604a628b8c-960x1162.jpg?rect=116,141,710,710&w=200&h=200&q=90&fit=crop&auto=format",
-    "timestamp": 1796123760.0
-  },
-  {
-    "id": "36ee9fbabf",
-    "title_fa": "درخواست نتانیاهو از آمریکا برای تأیید حمله فوری به ایران",
-    "title_en": "Iran says it has arrested 23 people in security operations in southeast",
-    "summary": [
-      "نتانیاهو خواستار چراغ سبز واشینگتن برای اجرای عملیات اسرائیل علیه ایران در همین هفته و دریافت پشتیبانی دفاعی آمریکا شد.",
-      "ترامپ مجوز حملات جدید را صادر نکرده و در فوریت تهدیدات شیمیایی مطرح‌شده از سوی نتانیاهو ابراز تردید کرده است.",
-      "ترامپ تأکید کرد که قبل از حمله به ایران باید مشخص شود چه حکومتی قرار است روی کار باشد."
-    ],
-    "impact": "افزایش شدید احتمال اقدام نظامی یک‌جانبه اسرائیل علیه ایران در میان تردیدهای آمریکا.",
-    "tag": "نظامی",
-    "urgency": 9,
-    "sentiment": -0.6,
-    "source": "Iran International",
-    "url": "https://www.iranintl.com/en/202612013651",
-    "clean_url": "https://www.iranintl.com/en/202612013651",
-    "image": "https://i.iranintl.com/images/rdk9umy0/production/c2d044c923ad8c0cc67bd81e0d79bd604a628b8c-960x1162.jpg?rect=116,141,710,710&w=200&h=200&q=90&fit=crop&auto=format",
-    "timestamp": 1796122680.0
   }
 ]
