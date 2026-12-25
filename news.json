@@ -1,5 +1,147 @@
 [
   {
+    "id": "96253f7f67",
+    "title_fa": "تحلیل شکاف‌های اجتماعی در جامعه اسرائیل با ارجاع به تورات",
+    "title_en": "Speed dating with the past to determine our future",
+    "summary": [
+      "بررسی تنش‌ها و اختلافات فزاینده در درون جامعه اسرائیل.",
+      "بازخوانی آموزه‌های تورات درباره پرهیز از کینه‌توزی، انتقام‌جویی و نفرت از برادر."
+    ],
+    "impact": "تلاش برای ارائه راهکارهای اخلاقی و مذهبی جهت کاهش قطب‌بندی‌های داخلی در اسرائیل.",
+    "tag": "اجتماعی",
+    "urgency": 3,
+    "sentiment": 0.1,
+    "source": "The Jerusalem Post",
+    "url": "https://www.jpost.com/opinion/article-919256",
+    "clean_url": "https://www.jpost.com/opinion/article-919256",
+    "image": "https://www.bing.com/th?id=ONUT.8rjY4-8vK3apwGrE4b-fIQ",
+    "timestamp": 1798242503.833587
+  },
+  {
+    "id": "b3777d4710",
+    "title_fa": "تاکید سفیر ایران بر نقش شبه‌نظامیان در امنیت عراق",
+    "title_en": "Iran says Baghdad’s understandings with militias guarantee Iraq’s security",
+    "summary": [
+      "اظهارات محمدکاظم آل‌صادق مبنی بر اینکه توافق بغداد با گروه‌های مقاومت ضامن استقلال و ثبات عراق است.",
+      "تأکید نخست‌وزیر عراق بر پایان عصر سلاح‌های خارج از کنترل دولت و امضای گواهی فوت آن."
+    ],
+    "impact": "تعمیق شکاف سیاسی میان بغداد و تهران درباره آینده گروه‌های مسلح شبه‌نظامی.",
+    "tag": "دیپلماسی",
+    "urgency": 5,
+    "sentiment": -0.2,
+    "source": "Iran International",
+    "url": "https://www.iranintl.com/en/202612259133",
+    "clean_url": "https://www.iranintl.com/en/202612259133",
+    "image": "https://www.bing.com/th?id=ONUT.I-2aYBj2E2f5966mwOcZAw",
+    "timestamp": 1798242503.8335578
+  },
+  {
+    "id": "35e10e7543",
+    "title_fa": "حملات سنگین ائتلاف سعودی به مواضع و سایت‌های موشکی حوثی‌ها در یمن",
+    "title_en": "Saudi-led coalition releases footage of strikes on Iran-backed Houthi military sites",
+    "summary": [
+      "ائتلاف به رهبری عربستان مواضع ساخت موشک بالستیک و پهپاد حوثی‌ها در تعز و سایر مناطق یمن را بمباران کرد.",
+      "ائتلاف از رهگیری و انهدام یک فروند پهپاد حوثی‌ها که به سمت ریاض در حرکت بود خبر داد."
+    ],
+    "impact": "تنش شدید نظامی میان ائتلاف سعودی و حوثی‌ها و افزایش تهدیدات پهپادی علیه پایتخت عربستان.",
+    "tag": "نظامی",
+    "urgency": 8,
+    "sentiment": -0.8,
+    "source": "Iran International",
+    "url": "https://www.iranintl.com/en/202612250807",
+    "clean_url": "https://www.iranintl.com/en/202612250807",
+    "image": "https://www.bing.com/th?id=ONUT.I-2aYBj2E2f5966mwOcZAw",
+    "timestamp": 1798242503.8333502
+  },
+  {
+    "id": "4f496f192e",
+    "title_fa": "چالش‌های سیاست خارجی ترامپ در سال ۲۰۲۷ با کنگره دموکرات",
+    "title_en": "Que nous réserve Donald Trump pour 2027 sur le plan international ?",
+    "summary": [
+      "پس از مداخله نظامی آمریکا در ونزوئلا، ترامپ با کنگره تحت کنترل دموکرات‌ها روبرو است که می‌تواند از رویکردهای مداخله‌جویانه او بکاهد.",
+      "تحلیلگران بر این باورند که غیرقابل‌پیش‌بینی بودن ترامپ و فضای انتخاباتی ۲۰۲۸ مانع از آرامش کامل در عرصه بین‌المللی می‌شود."
+    ],
+    "impact": "احتمال محدود شدن دست ترامپ در اقدامات ماجراجویانه نظامی به دلیل موازنه قدرت در واشنگتن.",
+    "tag": "سیاست خارجی",
+    "urgency": 5,
+    "sentiment": -0.2,
+    "source": "Le Devoir",
+    "url": "https://www.ledevoir.com/monde/etats-unis/1034888/nous-reserve-donald-trump-2027-plan-international",
+    "clean_url": "https://www.ledevoir.com/monde/etats-unis/1034888/nous-reserve-donald-trump-2027-plan-international",
+    "image": "https://www.bing.com/th?id=ONUT.YLtlxfKBO4EwySeHg-17Zw",
+    "timestamp": 1798242503.8333228
+  },
+  {
+    "id": "552829d866",
+    "title_fa": "محکومیت منطقه‌ای حمله به کویت و موضع‌گیری مقامات ایران درباره راهپیمایی‌ها",
+    "title_en": "Jordan and Muslim World League condemn attacks on Kuwait",
+    "summary": [
+      "اردن و اتحادیه جهان اسلام حمله کتائب حزب‌الله به کویت را نقض حاکمیت این کشور و تهدید استقرار منطقه‌ای دانستند.",
+      "مسعود پزشکیان و احمد وحیدی راهپیمایی‌های شبانه را نشانه اقتدار و نماد امنیت ملی عنوان کردند."
+    ],
+    "impact": "شکل‌گیری موضع واحد عربی ضد گروه‌های نیابتی هم‌زمان با مانور تبلیغاتی داخلی در ایران.",
+    "tag": "دیپلماسی",
+    "urgency": 6,
+    "sentiment": -0.5,
+    "source": "Iran International",
+    "url": "https://www.iranintl.com/en/202612253091",
+    "clean_url": "https://www.iranintl.com/en/202612253091",
+    "image": "https://www.bing.com/th?id=ONUT.I-2aYBj2E2f5966mwOcZAw",
+    "timestamp": 1798242503.8332937
+  },
+  {
+    "id": "1191a518ee",
+    "title_fa": "واکنش تند عربستان و بحرین به حملات پهپادی کتائب حزب‌الله به کویت",
+    "title_en": "Saudi Arabia condemns drone attacks on Kuwait claimed by Iran-backed militia",
+    "summary": [
+      "شبه‌نظامیان کتائب حزب‌الله عراق به پایگاه نظامی آمریکا در کویت حمله پهپادی کردند.",
+      "عربستان و بحرین این حمله را محکوم کرده و کویت از بغداد خواست مانع استفاده شبه‌نظامیان از خاک عراق شود."
+    ],
+    "impact": "شدت گرفتن تنش‌های منطقه‌ای و افزایش فشار دیپلماتیک بر دولت عراق برای مهار گروه‌های نیابتی.",
+    "tag": "نظامی",
+    "urgency": 8,
+    "sentiment": -0.7,
+    "source": "Iran International",
+    "url": "https://www.iranintl.com/en/202612250562",
+    "clean_url": "https://www.iranintl.com/en/202612250562",
+    "image": "https://www.bing.com/th?id=ONUT.I-2aYBj2E2f5966mwOcZAw",
+    "timestamp": 1798242503.8332355
+  },
+  {
+    "id": "fff0ac2924",
+    "title_fa": "تهدید ایران به حمله به زیرساخت‌های هوش مصنوعی آمریکا",
+    "title_en": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+    "summary": [
+      "ایران هشدار داده است که در صورت ازسرگیری جنگ، زیرساخت‌های هوش مصنوعی ایالات متحده را هدف قرار خواهد داد."
+    ],
+    "impact": "ورود تهدیدات تلافی‌جویانه به حوزه جنگ سایبری و حیاتی‌ترین زیرساخت‌های فناوری آمریکا.",
+    "tag": "سایبری",
+    "urgency": 8,
+    "sentiment": -0.6,
+    "source": "Al Jazeera",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS3pSU18zb0c0a0o4cmhia1IzSl9kQmNaZWl6TkttcXh5MnhMUlVqZmlzZThWMEQ0c0tCZFNldFF3VXJTcE1sTV91TWpOOHVMb25oMEFTT0FiZHgyWWpwRlJxX2otNnJNTzI2M2ZXb18zd1dXNUVUd2FTS2QzeUh5b2tITURwZUlGYlZxcGtIc293Q0Z5dVdoVFY2UC11b3ZjbWRKalpqeGowaXN4VHfSAbMBQVVfeXFMUEYzUF9oNEo0VjZITlIzQjN6VHd2WHlyblZPcU52M2NVbUdjcDF0bS16M1ZHbUYzTHlHR2t5Z3o5SGtIQnRkWWEyQXdrNEItSmJBRkdwVHFmNEdpNHNWeHZpYU9feFFPX0JsZi1XNkxrVnhJeG52bFB2NnR2SDdmTjhaUEZUbnN1Tkg1Z3U5NnRZOXZhdTVtOHU5VWRERjE0ZXlnWDNvYlROeWc0dG9uN2JhTTA?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "clean_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS3pSU18zb0c0a0o4cmhia1IzSl9kQmNaZWl6TkttcXh5MnhMUlVqZmlzZThWMEQ0c0tCZFNldFF3VXJTcE1sTV91TWpOOHVMb25oMEFTT0FiZHgyWWpwRlJxX2otNnJNTzI2M2ZXb18zd1dXNUVUd2FTS2QzeUh5b2tITURwZUlGYlZxcGtIc293Q0Z5dVdoVFY2UC11b3ZjbWRKalpqeGowaXN4VHfSAbMBQVVfeXFMUEYzUF9oNEo0VjZITlIzQjN6VHd2WHlyblZPcU52M2NVbUdjcDF0bS16M1ZHbUYzTHlHR2t5Z3o5SGtIQnRkWWEyQXdrNEItSmJBRkdwVHFmNEdpNHNWeHZpYU9feFFPX0JsZi1XNkxrVnhJeG52bFB2NnR2SDdmTjhaUEZUbnN1Tkg1Z3U5NnRZOXZhdTVtOHU5VWRERjE0ZXlnWDNvYlROeWc0dG9uN2JhTTA",
+    "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798237188.0
+  },
+  {
+    "id": "fc4c4f882f",
+    "title_fa": "گزارش رسانه اسرائیلی از تقابل حکومت ایران با شهروندان خود",
+    "title_en": "Iran's other war is being fought against its own citizens",
+    "summary": [
+      "اسرائیل هیوم در گزارشی به بررسی جبهه داخلی درگیری‌ها و تقابل حکومت ایران با شهروندانش پرداخت."
+    ],
+    "impact": "توجه رسانه‌ای به افزایش پتانسیل بی‌ثباتی داخلی در کنار چالش‌های بین‌المللی.",
+    "tag": "سیاسی",
+    "urgency": 5,
+    "sentiment": -0.5,
+    "source": "Israel Hayom",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSlZWazNfanBjX2N1cmxvYkJjMmY3VkM5bklJalpVZXEtM0FqVFlUM2hnUkVQY2p6WDh5Sm16alh0X1hjamMxX1c3aTg4ZldPcXVYSDltaV9WY1RxdmdMWFpOcWhVQjUxOThxQ2lqb0hXaER6NUhqTzk5WjBYa2RyMlh4d3NubUVycFF5cVdHUTlCMHVzbnZBaTkzejU?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "clean_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSlZWazNfanBjX2N1cmxvYkJjMmY3VkM5bklJalpVZXEtM0FqVFlUM2hnUkVQY2p6WDh5Sm16alh0X1hjamMxX1c3aTg4ZldPcXVYSDltaV9WY1RxdmdMWFpOcWhVQjUxOThxQ2lqb0hXaER6NUhqTzk5WjBYa2RyMlh4d3NubUVycFF5cVdHUTlCMHVzbnZBaTkzejU",
+    "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798236923.0
+  },
+  {
     "id": "8bf95d6b4d",
     "title_fa": "آزمون سخت امارات در سال ۲۰۲۶: هراس از تلافی ایران و تلاش برای حفظ مرکزیت اقتصادی",
     "title_en": "2026: the UAE’s stress test of a year",
@@ -125,6 +267,24 @@
     "timestamp": 1798216681.0
   },
   {
+    "id": "579bd30008",
+    "title_fa": "ادعای کارشناسان: کنترل قدرت در ایران توسط سپاه از طریق رهبر دست‌نشانده",
+    "title_en": "IRGC vies for control of Iran through puppet supreme leader, experts say",
+    "summary": [
+      "به گفته کارشناسان، ساختار قدرت در ایران در کنترل شورای شش‌نفره‌ای است که بر مجتبی خامنه‌ای نفوذ دارند.",
+      "غیبت مجتبی خامنه‌ای در انظار عمومی به عنوان نشانه‌ای از اداره کشور توسط سپاه پاسداران ارزیابی شده است."
+    ],
+    "impact": "افزایش گمانه‌زنی‌ها پیرامون تعمیق نفوذ نظامیان بر ساختار جانشینی و تصمیم‌گیری‌های کلان حاکمیت.",
+    "tag": "امنیت ملی",
+    "urgency": 7,
+    "sentiment": -0.6,
+    "source": "New York Post on MSN",
+    "url": "https://www.msn.com/en-us/news/other/irgc-vies-for-control-of-iran-through-puppet-supreme-leader-experts-say/ar-AA2kkxRv",
+    "clean_url": "https://www.msn.com/en-us/news/other/irgc-vies-for-control-of-iran-through-puppet-supreme-leader-experts-say/ar-AA2kkxRv",
+    "image": "http://www.bing.com/th?id=ONUT.NGb0Oack2KgNKP6LsmXlPw&pid=News",
+    "timestamp": 1798207576.0
+  },
+  {
     "id": "325d67600a",
     "title_fa": "اظهارات ترامپ درباره منوط بودن توافق هسته‌ای عربستان به پیوستن به توافق ابراهیم",
     "title_en": "Whose side is Saudi Arabia on?",
@@ -214,6 +374,25 @@
     "timestamp": 1798202340.0
   },
   {
+    "id": "1b45fc35d1",
+    "title_fa": "تهدید ترامپ به نابودی کامل ایران در شب کریسمس",
+    "title_en": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+    "summary": [
+      "دونالد ترامپ هشدار داد در صورت عدم همکاری، ایران «زمان زیادی پایدار نخواهد ماند».",
+      "رئیس‌جمهور آمریکا مدعی نابودی نیروی دریایی و هوایی ایران و کنترل آمریکا بر نفت ایران و تنگه هرمز شد.",
+      "این سخنان پس از دیدار ترامپ با گادی ایزنکوت، نخست‌وزیر جدید اسرائیل مطرح شد."
+    ],
+    "impact": "تشدید بی‌سابقه تهدیدات نظامی مستقیم و مطرح شدن ادعای تسلط بر تنگه هرمز و منابع نفتی ایران.",
+    "tag": "نظامی",
+    "urgency": 9,
+    "sentiment": -0.85,
+    "source": "Yahoo",
+    "url": "https://www.yahoo.com/news/us/articles/trump-again-threatens-iran-war-201252953.html",
+    "clean_url": "https://www.yahoo.com/news/us/articles/trump-again-threatens-iran-war-201252953.html",
+    "image": "http://www.bing.com/th?id=ONUT.ANhzJngzEHS43FY8gGK4xQ&pid=News",
+    "timestamp": 1798200720.0
+  },
+  {
     "id": "7b1d3b2c00",
     "title_fa": "شرط اولیانوف برای بازگشت بازرسان آژانس: ارائه تضمین از سوی آمریکا و اسرائیل",
     "title_en": "Ulyanov: IAEA Inspectors Can Return to Iran Only After US, Israel Provide Guarantees",
@@ -284,6 +463,24 @@
     "timestamp": 1798196400.0
   },
   {
+    "id": "12f5042d61",
+    "title_fa": "حمله به نفتکش در سواحل عربستان سعودی",
+    "title_en": "Iran live updates: Tanker hit off Saudi coast, UKMTO says",
+    "summary": [
+      "وقوع حمله به یک نفتکش در سواحل عربستان و ایجاد آتش‌سوزی در آن طبق گزارش UKMTO.",
+      "مهر و مهار آتش‌سوزی رخ‌داده در عرشه کشتی و خاموش شدن کامل آن."
+    ],
+    "impact": "افزایش ریسک امنیتی در خطوط کشتیرانی منطقه‌ای و تهدید ترانزیت انرژی.",
+    "tag": "نظامی",
+    "urgency": 8,
+    "sentiment": -0.6,
+    "source": "ABC News on MSN",
+    "url": "https://www.msn.com/en-us/news/other/iran-live-updates-tanker-hit-off-saudi-coast-ukmto-says/ar-AA2k1Cg5",
+    "clean_url": "https://www.msn.com/en-us/news/other/iran-live-updates-tanker-hit-off-saudi-coast-ukmto-says/ar-AA2k1Cg5",
+    "image": "http://www.bing.com/th?id=ONUT.KRy-6FEOid54zElVEvQ1Ow&pid=News",
+    "timestamp": 1798196159.0
+  },
+  {
     "id": "a2f78d608b",
     "title_fa": "هشدار درباره احتمال آغاز درگیری بزرگتر توسط ایران در پی صفر شدن صادرات نفت",
     "title_en": "Trump’s Iran blockade cut Tehran’s oil exports to zero. A former Israeli official warns a bigger fight may come next.",
@@ -302,6 +499,24 @@
     "timestamp": 1798194639.0
   },
   {
+    "id": "20c28fd176",
+    "title_fa": "کشته شدن رهبر جمهوری اسلامی در حمله مشترک آمریکا و اسرائیل",
+    "title_en": "Iran’s supreme leader dead following major attack by U.S., Israel",
+    "summary": [
+      "تایید رسمی کشته شدن علی خامنه‌ای در پی حمله سنگین و مشترک ایالات متحده و اسرائیل از سوی رسانه‌های دولتی ایران.",
+      "اعلام دونالد ترامپ مبنی بر فراهم شدن بزرگ‌ترین شانس ایرانیان برای بازپس‌گیری کشور و هشدار درباره ادامه بمباران‌های سنگین."
+    ],
+    "impact": "ایجاد خلاء قدرت بی‌سابقه و احتمال وقوع بی‌ثباتی عمیق و تغییر رژیم در ایران.",
+    "tag": "نظامی",
+    "urgency": 10,
+    "sentiment": -0.9,
+    "source": "Spectrum News",
+    "url": "https://spectrumlocalnews.com/us/snplus/international/2026/02/28/israel-launches-attack-on-iran-s-capital-with-u-s--help-as-tensions-high-over-nuclear-talks",
+    "clean_url": "https://spectrumlocalnews.com/us/snplus/international/2026/02/28/israel-launches-attack-on-iran-s-capital-with-u-s--help-as-tensions-high-over-nuclear-talks",
+    "image": "http://www.bing.com/th?id=ONUT.3EF-ZsqxFzfkf_uwuB7RoA&pid=News",
+    "timestamp": 1798192560.0
+  },
+  {
     "id": "5de8327de0",
     "title_fa": "ابراز تردید ترامپ درباره موضع جان مک‌انتی در قبال ایران",
     "title_en": "Trump says he likes John McEntee but questions potential 2028 GOP hopeful's position on Iran - ABC News",
@@ -317,6 +532,24 @@
     "clean_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWGlzWDFkdWZRN28tRkw2SnYwRkY4OHFPYXdmZ2x5RkM4RTlQVktXNTNiQzJuelRpTUZoNTRWVG4ycXVVODkxWGlQc3RpNXNfMDlVWU01aFhTUnRkM3BOVzNjcjA3M0xqLW43MTFoOERvRmREU2w4ellKTGFOQ1hZUFI1RUlxaG05aG5SRkpKTmk3cE1YbVVYQ2NVRVDSAaIBQVVfeXFMUEk1VzZtQXFzN2JMMS01aGpfYXdwLW13TERnVUp3SWRBQmhOeEY2N3BEOHBoM3VxZFdCMWJJNW5oNHI3YnZZdDY0Rk1lWUZORWNheU5RWXUtYllCbWxKQ0dfQjlLbXVmdDZjbGRQbVg2X09Nb2tQajNhOEFTS2ExNHc5OFp6V2pFOS1IYndRU0l5QXlUbjJSY3I4LWVkcUg1Q2lB",
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1798190595.0
+  },
+  {
+    "id": "554f4b8c5e",
+    "title_fa": "بحران کارگران مهاجر در خاورمیانه در پی حملات متقابل",
+    "title_en": "MENA: Migrant workers left stranded, wounded and at risk across region as Iran retaliates against US-Israeli strikes",
+    "summary": [
+      "سرگردانی، مجروح شدن و قرار گرفتن کارگران مهاجر در معرض خطر در سراسر منطقه خاورمیانه.",
+      "تأثیر مستقیم حملات تلافی‌جویانه ایران در پاسخ به ضربات نظامی آمریکا و اسرائیل بر نیروهای کار خارجی."
+    ],
+    "impact": "تشارید و تشدید بحران انسانی برای نیروی کار آسیب‌پذیر در مناطق جنگی.",
+    "tag": "حقوق بشر",
+    "urgency": 7,
+    "sentiment": -0.7,
+    "source": "Business & Human Rights Resource Centre",
+    "url": "https://www.business-humanrights.org/en/latest-news/mena-migrant-workers-left-stranded-wounded-and-at-risk-across-region-as-iran-retaliates-against-us-israeli-strikes/",
+    "clean_url": "https://www.business-humanrights.org/en/latest-news/mena-migrant-workers-left-stranded-wounded-and-at-risk-across-region-as-iran-retaliates-against-us-israeli-strikes",
+    "image": "http://www.bing.com/th?id=ONUT.gxX87hv5amcRvp8HqHfDvg&pid=News",
+    "timestamp": 1798180020.0
   },
   {
     "id": "89e9a4fe6e",
@@ -5125,233 +5358,5 @@
     "clean_url": "https://www.yahoo.com/news/politics/articles/trump-vows-stay-course-iran-201620775.html",
     "image": "http://www.bing.com/th?id=ONUT.0oV12J5O38urwGVWSYq8_w&pid=News",
     "timestamp": 1796904960.0
-  },
-  {
-    "id": "a9d06eb547",
-    "title_fa": "افشای ایمیل‌های محرمانه درباره نقش حمله به برج ۲۲ در تصعید درگیری آمریکا و ایران",
-    "title_en": "Leaked Emails Show How Democratic Hawks Laid the 'Tripwire' for Trump's Iran War",
-    "summary": [
-      "حمله پهپادی شبه‌نظامیان مورد حمایت ایران در ژانویه ۲۰۲۴ به پایگاه برج ۲۲، منجر به کشته شدن سه سرباز آمریکایی شد.",
-      "ایمیل‌های افشاشده نشان می‌دهند که چگونه گام‌های سیاسی و نظامی قبلی، تله‌ای برای کشانده شدن آمریکا به جنگ مستقیم با ایران ایجاد کرده است."
-    ],
-    "impact": "آشکار شدن بسترهای تاریخی و امنیتی کشیده شدن واشنگتن و تهران به سمت درگیری مستقیم نظامی.",
-    "tag": "نظامی",
-    "urgency": 8,
-    "sentiment": -0.7,
-    "source": "Yahoo",
-    "url": "https://www.yahoo.com/news/politics/articles/leaked-emails-show-democratic-hawks-160040557.html",
-    "clean_url": "https://www.yahoo.com/news/politics/articles/leaked-emails-show-democratic-hawks-160040557.html",
-    "image": "https://s.yimg.com/lo/mysterio/api/02969612d935b473fec513e42a9383263277d9679210f8b1b6c51bcb1a3960b1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freason_com_245%2F8d97f6b742c5cd9e4117cbaa46a1768d.jpg",
-    "timestamp": 1796889660.0
-  },
-  {
-    "id": "348a65482b",
-    "title_fa": "احتمال برکناری وزیر دفاع ترامپ پیش از استیضاح توسط دمکرات‌ها",
-    "title_en": "Hegseth is Trump’s most fanatical loyalist – and biggest failure",
-    "summary": [
-      "گزارش‌ها از احتمال قربانی شدن پیت هگست توسط ترامپ برای جلوگیری از مانور قدرت دمکرات‌ها در کنگره خبر می‌دهند.",
-      "دمکرات‌ها در کنگره جدید قصد دارند وزیر دفاع را استیضاح کنند؛ اقدامی که ترامپ ممکن است با اخراج پیش‌دستانه او مانع آن شود."
-    ],
-    "impact": "تزلزل در مدیریت ارشد پنتاگون و تشدید نبرد سیاسی میان ترامپ و کنگره.",
-    "tag": "سیاسی",
-    "urgency": 5,
-    "sentiment": -0.6,
-    "source": "inews.co.uk",
-    "url": "https://inews.co.uk/news/world/hegseth-trumps-fanatical-loyalist-biggest-failure-4961216",
-    "clean_url": "https://inews.co.uk/news/world/hegseth-trumps-fanatical-loyalist-biggest-failure-4961216",
-    "image": "https://www.bing.com/th?id=ONUT.IkU3EjOz0mfiI_srlj6ggQ",
-    "timestamp": 1796884672.653505
-  },
-  {
-    "id": "8c79d0cccf",
-    "title_fa": "هشدار فرمانده ارشد آمریکایی به تیم ترامپ پیرامون طرح جنگی پیشنهادی اسرائیل",
-    "title_en": "Top US commander warned Trump aides of 'Israeli-touted' Iran war plan",
-    "summary": [
-      "به گزارش روزنامه اسرائیل هیوم، یک فرمانده ارشد ارتش آمریکا به مشاوران و دستیاران ترامپ در خصوص طرح جنگی ترویج‌شده از سوی اسرائیل هشدار داده است."
-    ],
-    "impact": "احتیاط بدنه ارشد نظامی ایالات متحده در ورود به برنامه‌های عملیاتی پیشنهادی اسرائیل",
-    "tag": "نظامی-استراتژیک",
-    "urgency": 7,
-    "sentiment": -0.2,
-    "source": "Israel Hayom",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMZmlNeFQ0RUhOTW9oeXo2dTlIZm5lb1JYLVRkS1cxZUhESTJYakZjd2xKX3hUSXBZZzBMQU9PMzB2ZWtLb2pqdnEtMUVQR0cyS3JRMHM4MmVHUWx2SE5IcHE3cmViWmJCalFCMTdiejEyWXZYcFdTZF9xVElSUQ?oc=5",
-    "clean_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMZmlNeFQ0RUhOTW9oeXo2dTlIZm5lb1JYLVRkS1cxZUhESTJYakZjd2xKX3hUSXBZZzBMQU9PMzB2ZWtLb2pqdnEtMUVQR0cyS3JRMHM4MmVHUWx2SE5IcHE3cmViWmJCalFCMTdiejEyWXZYcFdTZF9xVElSUQ",
-    "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796883719.0
-  },
-  {
-    "id": "4ad5efc491",
-    "title_fa": "چالش خطوط هوایی ایران میان سایه جنگ، تحریم‌ها و ناوگان فرسوده",
-    "title_en": "Iran's airlines caught between war, sanctions and an aging fleet",
-    "summary": [
-      "شرکت‌های هواپیمایی ایران به طور هم‌زمان تحت فشار تهدیدات ناشی از جنگ و تحریم‌های بین‌المللی قرار گرفته‌اند.",
-      "فرسودگی ناوگان هوایی بحران عملیاتی و زیرساختی خطوط هوایی کشور را تشدید کرده است."
-    ],
-    "impact": "افزایش ریسک‌های عملیاتی و اختلال در زیرساخت‌های حمل‌ونقل هوایی ایران تحت فشار تحریم و شرایط جنگی.",
-    "tag": "تحریم",
-    "urgency": 5,
-    "sentiment": -0.6,
-    "source": "Amwaj.media",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjlIU19LNzFNdTRtTVRQUHY3NXBJQWd6TW5EN2dtQVRFMElzU3lOdEgwazJVMlhpWklKdlhwNXEyaVpqbWZYTXFTaG4zckZTSGE2NzV3NlJtWWphdUtjZnBrcE9tNk90cW9fVFJWSXprTDJfSTA2d085dXh0VUgyTTY2TU9feG1mbEpSSFdUUzFWTEw1aGdVUXRoM0xWdw?oc=5&hl=en-CA&gl=CA&ceid=CA:en",
-    "clean_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjlIU19LNzFNdTRtTVRQUHY3NXBJQWd6TW5EN2dtQVRFMElzU3lOdEgwazJVMlhpWklKdlhwNXEyaVpqbWZYTXFTaG4zckZTSGE2NzV3NlJtWWphdUtjZnBrcE9tNk90cW9fVFJWSXprTDJfSTA2d085dXh0VUgyTTY2TU9feG1mbEpSSFdUUzFWTEw1aGdVUXRoM0xWdw",
-    "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796875346.0
-  },
-  {
-    "id": "0f438e8688",
-    "title_fa": "مخالفت ترامپ با فراخوان‌ها برای خروج نیروهای آمریکایی از درگیری با ایران",
-    "title_en": "Trump rejects calls to take troops out of Iran conflict",
-    "summary": [
-      "به گزارش د هیل، دونالد ترامپ درخواست‌ها مبنی بر خارج کردن نیروهای نظامی آمریکا از صحنه مناقشه با ایران را رد کرده است."
-    ],
-    "impact": "تثبیت استقرار و ادامه دخالت مستقیم نظامی آمریکا در بحران",
-    "tag": "نظامی",
-    "urgency": 7,
-    "sentiment": -0.2,
-    "source": "The Hill",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaHk3bVh0U1k4dVNqa2U4X20tTS1WTElVZXgybHJweVRHM2huX3VndFdhMkstVVhrbGdGMkJ6bHR0SEM3aXk2UFNjM0V1d2FDMmx0RVVhLThZYVdXVHkySTU3YS14a1hZbElwSFQwa095NWo1enhOb1F1U21SWWFiclhmY0d5Uk9MbGhFQzVFRXBTQdIBlwFBVV95cUxOZDQzckducmVJTjVUY3VFRWIzbjNQdFpWRWZOS0EtTElqWloyMFA2X1hjMGVsYnJocHVwTUoybFpyakxrNEpyRmlKVkJIZDNKZm80NkttUDJrYlN4eHZNazM5ZFRFVTl3OG5CUzhNUHB1cUxMblJfU1dlWmF6akhNZFktV3c1cERjZnhvZFE5eG9ualNXVU40?oc=5",
-    "clean_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaHk3bVh0U1k4dVNqa2U4X20tTS1WTElVZXgybHJweVRHM2huX3VndFdhMkstVVhrbGdGMkJ6bHR0SEM3aXk2UFNjM0V1d2FDMmx0RVVhLThZYVdXVHkySTU3YS14a1hZbElwSFQwa095NWo1enhOb1F1U21SWWFiclhmY0d5Uk9MbGhFQzVFRXBTQdIBlwFBVV95cUxOZDQzckducmVJTjVUY3VFRWIzbjNQdFpWRWZOS0EtTElqWloyMFA2X1hjMGVsYnJocHVwTUoybFpyakxrNEpyRmlKVkJIZDNKZm80NkttUDJrYlN4eHZNazM5ZFRFVTl3OG5CUzhNUHB1cUxMblJfU1dlWmF6akhNZFktV3c1cERjZnhvZFE5eG9ualNXVU40",
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796874600.0
-  },
-  {
-    "id": "c7d37b5e68",
-    "title_fa": "ترامپ: خروج نیروهای آمریکایی به دلیل منع دستیابی ایران به سلاح هسته‌ای متوقف شد",
-    "title_en": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
-    "summary": [
-      "دونالد ترامپ اعلام کرد بازگشت سربازان آمریکایی به میهن امکان‌پذیر نیست، زیرا ایران تحت هیچ شرایطی نباید به سلاح هسته‌ای دست یابد."
-    ],
-    "impact": "تثبیت و تداوم حضور سنگین نظامی ایالات متحده در منطقه برای مهار هسته‌ای ایران.",
-    "tag": "نظامی",
-    "urgency": 8,
-    "sentiment": -0.5,
-    "source": "CNBC",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zYnM3WDBNei1QcUVhc3g1QUlPOVFZcmc1UGxEN0hadFVTQlFBbWUzSkdNanpHVHpkSWczZG95T1YtS1gwX3hmZTRHZlc4VFZfaHpxUU5Yc3d3SGxraFkzYU5fbU9IQ3BqMUtpV21n0gFzQVVfeXFMT05jTE9TT1JmcTc0SWxOWEI5X05EajNVRXNDTUlTWEM1cGRteGQ0VU5xRWZSSWdqOEc1YUVmMW1DQ2FDbU41S2tCTC1hU0x5REJweVVRS09HbGFFZHJpMmEwUE5UaTB5Yk1OWTdTU05ZMGtWMA?oc=5&hl=en-CA&gl=CA&ceid=CA:en",
-    "clean_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zYnM3WDBNei1QcUVhc3g1QUlPOVFZcmc1UGxEN0hadFVTQlFBbWUzSkdNanpHVHpkSWczZG95T1YtS1gwX3hmZTRHZlc4VFZfaHpxUU5Yc3d3SGxraFkzYU5fbU9IQ3BqMUtpV21n0gFzQVVfeXFMT05jTE9TT1JmcTc0SWxOWEI5X05EajNVRXNDTUlTWEM1cGRteGQ0VU5xRWZSSWdqOEc1YUVmMW1DQ2FDbU41S2tCTC1hU0x5REJweVVRS09HbGFFZHJpMmEwUE5UaTB5Yk1OWTdTU05ZMGtWMA",
-    "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796872860.0
-  },
-  {
-    "id": "d6737b9cb7",
-    "title_fa": "ارزیابی متناقض اسرائیل و فرماندهی سنتکام از پیامد سقوط احتمالی حکومت ایران",
-    "title_en": "Israel predicted Iran’s regime would fall, CENTCOM chief warned of a more extreme regime",
-    "summary": [
-      "به گزارش وای‌نت‌نیوز، اسرائیل پیش‌بینی کرده بود که حکومت ایران سقوط خواهد کرد.",
-      "فرمانده سنتکام متقابلاً هشدار داده بود که پیامد این رخداد می‌تواند روی کار آمدن حکومتی به مراتب افراطی‌تر باشد."
-    ],
-    "impact": "آشکار شدن اختلاف دیدگاه‌های استراتژیک میان تل‌آویو و فرماندهی نظامی آمریکا در برآورد وضعیت آینده ایران",
-    "tag": "اطلاعاتی-امنیتی",
-    "urgency": 7,
-    "sentiment": -0.3,
-    "source": "Ynetnews",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5jZnVuSGFGdkp5eG1CcFhqVDUyTC1JTkFkMGd2OEVQcENqSXFPYzd1b1NZYTFSWEZYR0lIVGhoR05Mb09qVXFUa3p1VDlpLV9qM1VhdjhrYw?oc=5&hl=en-CA&gl=CA&ceid=CA:en",
-    "clean_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5jZnVuSGFGdkp5eG1CcFhqVDUyTC1JTkFkMGd2OEVQcENqSXFPYzd1b1NZYTFSWEZYR0lIVGhoR05Mb09qVXFUa3p1VDlpLV9qM1VhdjhrYw",
-    "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796871083.0
-  },
-  {
-    "id": "096fa5b37c",
-    "title_fa": "فلج شدن سیستم درمانی ایران تحت فشار جنگ اقتصادی و محاصره آمریکا",
-    "title_en": "The U.S.’s Economic War Is Driving a Medical Care Crisis in Iran",
-    "summary": [
-      "سیستم پزشکی ایران که پیش‌تر از برترین‌های خاورمیانه بود، تحت تأثیر تحریم‌ها، محاصره و درگیری با آمریکا و اسرائیل دچار بحران عمیق شده است."
-    ],
-    "impact": "تخریب زیرساخت‌های بهداشتی ایران و کمبود شدید خدمات درمانی حیاتی.",
-    "tag": "بحران انسانی",
-    "urgency": 7,
-    "sentiment": -0.8,
-    "source": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
-    "clean_url": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
-    "image": "http://www.bing.com/th?id=ONUT.NzAeq1jhI5DAQHChR2olfg&pid=News",
-    "timestamp": 1796850060.0
-  },
-  {
-    "id": "fb1884879d",
-    "title_fa": "واکنش تند ترامپ به تلاش دموکرات‌ها برای قطع بودجه جنگ با ایران",
-    "title_en": "Trump fumes at Democrats over demand to quit war in Iran as shutdown looms: 'We're winning'",
-    "summary": [
-      "طبق گزارش دیلی‌میل، دونالد ترامپ تلاش دموکرات‌ها برای استفاده از لایحه تعطیلی دولت جهت قطع بودجه درگیری با ایران را به شدت رد کرد.",
-      "ترامپ در شبکه اجتماعی تروث سوشال به مخالفان تاخت و مدعی شد «ما در حال پیروزی هستیم»."
-    ],
-    "impact": "افزایش تنش‌های سیاسی داخلی در واشنگتن پیرامون تأمین مالی تداوم عملیات نظامی",
-    "tag": "سیاسی-نظامی",
-    "urgency": 7,
-    "sentiment": -0.3,
-    "source": "Daily Mail on MSN",
-    "url": "https://www.msn.com/en-ae/news/other/trump-fumes-at-democrats-over-demand-to-quit-war-in-iran-as-shutdown-looms-were-winning/ar-AA2jews9",
-    "clean_url": "https://www.msn.com/en-ae/news/other/trump-fumes-at-democrats-over-demand-to-quit-war-in-iran-as-shutdown-looms-were-winning/ar-AA2jews9",
-    "image": "http://www.bing.com/th?id=ONUT.eBWu7ypKE6QAUzgtNu06kA&pid=News",
-    "timestamp": 1796846121.0
-  },
-  {
-    "id": "75e8a7f928",
-    "title_fa": "پیش‌بینی انقباض ۲۵ درصدی اقتصاد ایران و اعمال تحریم‌های جدید نفتی",
-    "title_en": "Donald Trump took a sledgehammer to Iran's economy, and now his Treasury chief expects it to shrink by 25% in a year",
-    "summary": [
-      "وزیر خزانه‌داری آمریکا وضعیت اقتصاد ایران را رکود شدید خواند و از احتمال کاهش ۲۵ درصدی GDP طی یک سال خبر داد.",
-      "آمریکا شبکه جهانی متهم به قاچاق نفت ایران را تحریم کرد و از حساب‌کشی ۱۰۰ روزه از تهران سخن گفت."
-    ],
-    "impact": "تعمیق فروپاشی اقتصادی ایران و مسدودتر شدن راه‌های دور زدن تحریم‌ها.",
-    "tag": "تحریم",
-    "urgency": 8,
-    "sentiment": -0.9,
-    "source": "National Security Journal",
-    "url": "https://www.msn.com/en-us/money/economy/donald-trump-took-a-sledgehammer-to-iran-s-economy-and-now-his-treasury-chief-expects-it-to-shrink-by-25-in-a-year/ar-AA2jcDiP",
-    "clean_url": "https://www.msn.com/en-us/money/economy/donald-trump-took-a-sledgehammer-to-iran-s-economy-and-now-his-treasury-chief-expects-it-to-shrink-by-25-in-a-year/ar-AA2jcDiP",
-    "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA24JPJ5.img?w=768&h=432&m=6",
-    "timestamp": 1796832256.0
-  },
-  {
-    "id": "173055e5ba",
-    "title_fa": "فشار جنگ ترامپ بر اقتصاد ایران",
-    "title_en": "How Trump’s War Is Squeezing Iran’s Economy",
-    "summary": [
-      "گزارش بلومبرگ درباره ابعاد و نحوه تشدید فشارهای اقتصادی بر ایران در پی اقدامات و جنگ ترامپ."
-    ],
-    "impact": "ارزیابی‌ها نشان‌دهنده تعمیق چالش‌های اقتصادی ایران تحت تاثیر مستقیم اقدامات جنگی دونالد ترامپ است.",
-    "tag": "اقتصادی / تحریم",
-    "urgency": 5,
-    "sentiment": -0.5,
-    "source": "Bloomberg.com",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNVpNWFlIZkFvODlUTnpyaEdIbFltS1l2ZlN4NXZhZjRHZjhONjJRVHlNTWwzbUZYUmVsWFFzWXhUbE9SYk5JemtKb2ZObE5neGJyN0tERW1ZeXd0QWE0R1RtYTE0OHZSOTg1M1pUQnhNMWZqZURqUzRhZ0o5akhGaVREQ1hpdmpfR0I5VjV2R0l4cmhoSHh1YzVqZzZ0T2lBUXRaVmdHa29Mb1VmSFJBQzlDZmdvRFhjclFuRGdHZm8?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "clean_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNVpNWFlIZkFvODlUTnpyaEdIbFltS1l2ZlN4NXZhZjRHZjhONjJRVHlNTWwzbUZYUmVsWFFzWXhUbE9SYk5JemtKb2ZObE5neGJyN0tERW1ZeXd0QWE0R1RtYTE0OHZSOTg1M1pUQnhNMWZqZURqUzRhZ0o5akhGaVREQ1hpdmpfR0I5VjV2R0l4cmhoSHh1YzVqZzZ0T2lBUXRaVmdHa29Mb1VmSFJBQzlDZmdvRFhjclFuRGdHZm8",
-    "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796830200.0
-  },
-  {
-    "id": "074bb78272",
-    "title_fa": "تعطیلی سراسری در ایران؛ تعمیق بحران انرژی و تحریم‌ها در فضای بن‌بست جنگی",
-    "title_en": "Iran orders nationwide shutdown to save energy, curb flu cases as U.S. sanctions bite with war in stalemate",
-    "summary": [
-      "دولت ایران برای مدیریت بحران انرژی و کنترل شیوع آنفولانزا، دستور به تعطیلی سراسری در کشور داده است.",
-      "این تصمیم در شرایطی اتخاذ شده که سنگینی فشار تحریم‌های آمریکا و بن‌بست در وضعیت جنگی، زیرساخت‌های کشور را تحت فشار شدید قرار داده است."
-    ],
-    "impact": "فلج شدن فعالیت‌های اقتصادی و اداری در اثر ناترازی انرژی، نشان‌دهنده تعمیق آسیب‌پذیری‌های داخلی ایران تحت فشار تحریم‌هاست.",
-    "tag": "اقتصاد",
-    "urgency": 7,
-    "sentiment": -0.7,
-    "source": "CBS News",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU29ONnA5czhfVmNZamFxRmg2TDVPZXBiclNZNTZkUWhTOVN5TU42MnlpdHBQSlpvRk5PeXM1UUZJMjVwQV9fVVBoclRRREx3MHFVX2tYYlVhMUVXVHdvM2dzdFZEWUI2VnBlbDlCV1hxY3FrUGZhODdpV09KTklVSmNjSVk1RTU0cS1ia1VVcjkyZw?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "clean_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU29ONnA5czhfVmNZamFxRmg2TDVPZXBiclNZNTZkUWhTOVN5TU42MnlpdHBQSlpvRk5PeXM1UUZJMjVwQV9fVVBoclRRREx3MHFVX2tYYlVhMUVXVHdvM2dzdFZEWUI2VnBlbDlCV1hxY3FrUGZhODdpV09KTklVSmNjSVk1RTU0cS1ia1VVcjkyZw",
-    "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796829300.0
-  },
-  {
-    "id": "c9d2461cd3",
-    "title_fa": "احتمال نخست‌وزیری گادی آیزنکوت در اسرائیل و تغییرات آتی",
-    "title_en": "Gadi Eisenkot is about to become Israel’s prime minister. What will (and won’t) change?",
-    "summary": [
-      "بررسی پایگاه خبری واکس درباره احتمال انتصاب گادی آیزنکوت به عنوان نخست‌وزیر جدید اسرائیل و متغیرهای سیاسی جدید."
-    ],
-    "impact": "تغییر احتمالی در ساختار رهبری اسرائیل می‌تواند رویکردها و سیاست‌های میدانی و دیپلماتیک تل‌آویو را دستخوش تحول کند.",
-    "tag": "سیاسی / بین‌الملل",
-    "urgency": 5,
-    "sentiment": 0.0,
-    "source": "Vox",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMjZIMnRsU2ExR3RuSUhnQzVWSWpNajNRTmhhakZGeWRCSnduakZBSUdnZm5Ta0lOVlg5bllDOXh6LS1qT2pNRWwtakRueHhZSTIzMVFtc3U4c2xCT2NNRUtxNDFmLXBndzRibXRwYlI3MmFTTzM5TUpubGFVdUFRQVYwQTR2SWlCd2x5bTY0VDI?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "clean_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMjZIMnRsU2ExR3RuSUhnQzVWSWpNajNRTmhhakZGeWRCSnduakZBSUdnZm5Ta0lOVlg5bllDOXh6LS1qT2pNRWwtakRueHhZSTIzMVFtc3U4c2xCT2NNRUtxNDFmLXBndzRibXRwYlI3MmFTTzM5TUpubGFVdUFRQVYwQTR2SWlCd2x5bTY0VDI",
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1796829300.0
   }
 ]
