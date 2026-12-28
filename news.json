@@ -1,5 +1,59 @@
 [
   {
+    "id": "d0c88323f6",
+    "title_fa": "سردار سپاه: ایران از جنگ آمریکا و اسرائیل قوی‌تر بیرون آمده است",
+    "title_en": "Iran Emerges Stronger from US-Israeli War: IRGC General",
+    "summary": [
+      "تأکید یکی از فرماندهان سپاه بر قدرتمندتر شدن موقعیت ایران در جریان مواجهه با آمریکا و اسرائیل",
+      "نمایش اقتدار و بازدارندگی کلامی نیروهای مسلح در برابر تحرکات منطقه‌ای"
+    ],
+    "impact": "تقویت روایت بازدارندگی و روحیه‌بخشی به جبهه داخلی و منطقه‌ای.",
+    "tag": "نظامی",
+    "urgency": 5,
+    "sentiment": 0.1,
+    "source": "Tasnim",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWUdtdmNzelZSU0JOdlV1LWtyaURaWnZGTTNxd1REUEgzT2JwTnk0dnJuaDFwcF9YNjl0M1NtU3hnbkdpWnAyWWtTWERaZzJrWE1JcEdpYkgwdWN2RnZraGw4ZnF3djFIRW1NZng2Umt6X2QwWXZyNjZzRU1KUkxCODVUVnpFUXFmTld5NURkbGZSdkpkYlhpMmZVaFhFUzE2ZDR5eExibWZLanPSAbABQVVfeXFMT2cxUzd4MWtYWHBqMVZYcloxRWhNSWY1bE9RcXc2dGNmckhGOUZpSHBUNHpQbERvXzQwQlhTVlA0d1gyc2pTSVNsS2ZtVU43VENxOHY0dW5ZOE1Ubl9pQjUxMzB0UzlmclA1U0w5dEFoeWNDQXNucUJQSFRqU01DNHVka3RJYTFMYy1GekpUWm5FYURvM0l2WXNEN2lmMElsT1ZfbXBhazhMdWkwaWg4cm0?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "clean_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWUdtdmNzelZSU0JOdlV1LWtyaURaWnZGTTNxd1REUEgzT2JwTnk0dnJuaDFwcF9YNjl0M1NtU3hnbkdpWnAyWWtTWERaZzJrWE1JcEdpYkgwdWN2RnZraGw4ZnF3djFIRW1NZng2Umt6X2QwWXZyNjZzRU1KUkxCODVUVnpFUXFmTld5NURkbGZSdkpkYlhpMmZVaFhFUzE2ZDR5eExibWZLanPSAbABQVVfeXFMT2cxUzd4MWtYWHBqMVZYcloxRWhNSWY1bE9RcXc2dGNmckhGOUZpSHBUNHpQbERvXzQwQlhTVlA0d1gyc2pTSVNsS2ZtVU43VENxOHY0dW5ZOE1Ubl9pQjUxMzB0UzlmclA1U0w5dEFoeWNDQXNucUJQSFRqU01DNHVka3RJYTFMYy1GekpUWm5FYURvM0l2WXNEN2lmMElsT1ZfbXBhazhMdWkwaWg4cm0",
+    "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798444004.0
+  },
+  {
+    "id": "08db30a134",
+    "title_fa": "دستور ترامپ برای حمله دقیق ارتش آمریکا به کوبا",
+    "title_en": "US launched precision strike against Cuba, Trump says",
+    "summary": [
+      "دونالد ترامپ اعلام کرد ارتش آمریکا و فرماندهی جنوبی این کشور حمله‌ای دقیق علیه کوبا انجام داده‌اند.",
+      "رئیس‌جمهور آمریکا تأکید کرد این حمله مستقیماً با دستور او صورت گرفته و خبر آن را در «تروث سوسیال» منتشر کرده است."
+    ],
+    "impact": "ورود مستقیم نظامی آمریکا به درگیری با کوبا موجب بروز بحران شدید امنیتی و افزایش بی‌سابقه تنش‌ها در منطقه کارائیب می‌شود.",
+    "tag": "نظامی",
+    "urgency": 10,
+    "sentiment": -0.85,
+    "source": "TASS Russian News Agency",
+    "url": "https://tass.com/world/2241879",
+    "clean_url": "https://tass.com/world/2241879",
+    "image": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261228/1497507.jpg",
+    "timestamp": 1798442400.0
+  },
+  {
+    "id": "4e9a18c67a",
+    "title_fa": "مطالعه محرمانه: نیروی هوایی آمریکا آماده جنگ با ایران نبود",
+    "title_en": "Report: Secret study says Air Force wasn't ready for Iran war, risks China conflict",
+    "summary": [
+      "بر اساس یک گزارش محرمانه، نیروی هوایی ایالات متحده آمادگی لازم برای ورود به درگیری و جنگ با ایران را نداشته است.",
+      "این مطالعه هشدار می‌دهد که این عدم آمادگی، مخاطرات بروز درگیری با چین را نیز افزایش می‌دهد."
+    ],
+    "impact": "افشای ضعف آمادگی راهبردی و چالش‌های نیروی هوایی آمریکا در تقابل احتمالی با ایران و چین.",
+    "tag": "نظامی",
+    "urgency": 7,
+    "sentiment": -0.5,
+    "source": "WPDE",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVDFUbXd1TTE2NFpMejJzdVFxLV91dWN3bjBDZjFxYXlxR2p4OVhDY2xZd0ozNEZyYW95enkwWi1iTUVPZGVjejh1R1p6MWJkdEhlZXRlTkZhZGlzaV9RWmVrRy02NUdOMGxSWDZ3WEk3UUxIRzlKN3J0cFNaVGxnWVpxZWZsZ25TUk5ZODNTSV9KNm9xUFE5R1Q2aTdxWEhmd2R6d1VUUVFTaTNVemNBelZ4MnhVUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "clean_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVDFUbXd1TTE2NFpMejJzdVFxLV91dWN3bjBDZjFxYXlxR2p4OVhDY2xZd0ozNEZyYW95enkwWi1iTUVPZGVjejh1R1p6MWJkdEhlZXRlTkZhZGlzaV9RWmVrRy02NUdOMGxSWDZ3WEk3UUxIRzlKN3J0cFNaVGxnWVpxZWZsZ25TUk5ZODNTSV9KNm9xUFE5R1Q2aTdxWEhmd2R6d1VUUVFTaTNVemNBelZ4MnhVUQ",
+    "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798434140.0
+  },
+  {
     "id": "30bc3a1c90",
     "title_fa": "انتقاد نماینده دمکرات از هزینه‌های نظامی ترامپ با استناد به آیزنهاور",
     "title_en": "Every dollar we spend on bombs: McGovern turns Republican president's words against Trump",
@@ -157,6 +211,24 @@
     "clean_url": "https://www.msn.com/en-gb/news/other/nostradamus-2027-predictions-persia-to-occupy-trebizond-verse-tied-to-iran-war-and-france-s-election/ar-AA2kpFjx",
     "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1798387649.4763784
+  },
+  {
+    "id": "c81c17b1fc",
+    "title_fa": "گزارش محرمانه رند: آسیب‌پذیری آمریکا در برابر چین پس از هرج‌ومرج در جنگ ایران",
+    "title_en": "Secret Air Force study finds US vulnerable to a China war and unprepared for Trump’s Iran foray: report",
+    "summary": [
+      "بر اساس مطالعه محرمانه اندیشکده رند برای نیروی هوایی آمریکا، واشنگتن پس از اختلالات مشاهده‌شده در درگیری با ایران، در برابر جنگ احتمالی با چین آسیب‌پذیر است.",
+      "برخلاف ادعای دونالد ترامپ و پیت هگست (وزیر دفاع) مبنی بر موفقیت‌آمیز بودن جنگ ایران، گزارش رند نشان می‌دهد نیروی هوایی در ۴۰ روز نخست جنگ در شناسایی اهداف و برنامه‌های پشتیبانی دچار مشکل جدی بوده است."
+    ],
+    "impact": "افشای ضعف‌های ساختاری و عملیاتی ارتش آمریکا در نبرد ایران، توان رزم این کشور در درگیری‌های بزرگ‌مقیاس نظیر نبرد با چین را با چالش مواجه کرده است.",
+    "tag": "نظامی",
+    "urgency": 8,
+    "sentiment": -0.6,
+    "source": "Yahoo",
+    "url": "https://www.yahoo.com/news/politics/articles/secret-air-force-study-finds-181933502.html",
+    "clean_url": "https://www.yahoo.com/news/politics/articles/secret-air-force-study-finds-181933502.html",
+    "image": "http://www.bing.com/th?id=ONUT.AXNCjobf8NF_e3HhZmxiig&pid=News",
+    "timestamp": 1798387200.0
   },
   {
     "id": "92fb1f0f20",
@@ -5285,75 +5357,5 @@
     "clean_url": "https://www.msn.com/en-xl/money/general/iran-how-war-and-poverty-are-militarizing-classrooms/ar-AA2jGIqx",
     "image": "http://www.bing.com/th?id=ONUT.zEzsZj-9X_1jATj3pNNaYA&pid=News",
     "timestamp": 1797402660.0
-  },
-  {
-    "id": "9a157ce4be",
-    "title_fa": "نزدیک شدن محاصره اقتصادی ترامپ به ضرب‌الاجل؛ اتمام درآمد نفتی ایران در دسامبر",
-    "title_en": "Trump’s Iran blockade nears crucial deadline as Tehran scrambles to keep regime afloat",
-    "summary": [
-      "پایان یافتن درآمد نفتی ایران در ماه دسامبر طبق ارزیابی کارشناسان.",
-      "احتمال ادامه حیات مالی حکومت تا اوج‌گیری فشارهای اقتصادی در بهار، با اتکا به میلیاردها دلار دارایی امانی در خارج."
-    ],
-    "impact": "تشدید بحران مالی و فشار بی‌سابقه اقتصادی بر تهران با نزدیک شدن به موعد نهایی محاصره.",
-    "tag": "تحریم",
-    "urgency": 8,
-    "sentiment": -0.7,
-    "source": "Fox News on MSN",
-    "url": "https://www.msn.com/en-us/news/other/trump-s-iran-blockade-nears-crucial-deadline-as-tehran-scrambles-to-keep-regime-afloat/ar-AA2jGFXx",
-    "clean_url": "https://www.msn.com/en-us/news/other/trump-s-iran-blockade-nears-crucial-deadline-as-tehran-scrambles-to-keep-regime-afloat/ar-AA2jGFXx",
-    "image": "http://www.bing.com/th?id=ONUT.rgJKedr3W4u3wZ8Gjkxz2g&pid=News",
-    "timestamp": 1797401748.0
-  },
-  {
-    "id": "fa6af4930d",
-    "title_fa": "هشدار کارشناس امنیتی درباره احتمال ازسرگیری حملات اسرائیل علیه ایران",
-    "title_en": "Israel likely to resume Iran attacks under Eisenkot, security expert warns",
-    "summary": [
-      "به گزارش نشنال، یک کارشناس امنیتی هشدار داده است که احتمال دارد اسرائیل حملات خود علیه ایران را تحت فرماندهی آیزنکوت از سر بگیرد."
-    ],
-    "impact": "احتمال تشدید تنش‌های نظامی مستقیم میان اسرائیل و ایران.",
-    "tag": "نظامی",
-    "urgency": 8,
-    "sentiment": -0.6,
-    "source": "The National",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOS29yS0w0MS1EZWJIOEhXckV5aDUtY2t3Mzllc2dzRjNMYnhuZFBPYVpFM2YtYVdMRHoxaVNvMURxT19LWUdhQ3Z1UUkxUGNKRVJleUNlRVpFZ3dKRmJta3R0STZOUllNTm81b0lwWEdjNVBEdEZBaHZlVkIyRFAyT1NveFRjSnlieEV5cnJTS184eWJmUnhNLXFwVXRLeVAyQjdHOHkzdDFuVDhPelVBS0FTOS1BVzM5dHU3Z3oxTUY0dy1iMnc?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "clean_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOS29yS0w0MS1EZWJIOEhXckV5aDUtY2t3Mzllc2dzRjNMYnhuZFBPYVpFM2YtYVdMRHoxaVNvMURxT19LWUdhQ3Z1UUkxUGNKRVJleUNlRVpFZ3dKRmJta3R0STZOUllNTm81b0lwWEdjNVBEdEZBaHZlVkIyRFAyT1NveFRjSnlieEV5cnJTS184eWJmUnhNLXFwVXRLeVAyQjdHOHkzdDFuVDhPelVBS0FTOS1BVzM5dHU3Z3oxTUY0dy1iMnc",
-    "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797401648.0
-  },
-  {
-    "id": "817855eeba",
-    "title_fa": "بررسی چشم‌انداز دولت جدید گادی آیزنکوت در انتخابات ۲۰۲۶ اسرائیل",
-    "title_en": "Israel’s 2026 Election: What to Know About Gadi Eisenkot’s New Government",
-    "summary": [
-      "کمیته یهودیان آمریکا به بررسی زوایای انتخابات ۲۰۲۶ اسرائیل و تشکیل دولت جدید به رهبری گادی آیزنکوت پرداخته است."
-    ],
-    "impact": "امکان بازآرایی ائتلاف‌های سیاسی و تغییرات ساختاری در هرم قدرت اسرائیل پس از انتخابات.",
-    "tag": "سیاسی و بین‌الملل",
-    "urgency": 5,
-    "sentiment": 0.0,
-    "source": "American Jewish Committee",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdE1nWU5HOVo3NW52dF9tZVdOY2xDREM4bGNBZEw1ZmFjSUh6SEZzSFRWS1lQT19rWl92Ump6NEN5MUJSb1ZhVm1HdDN4STBxMUxWTlotdXo1b24yOUw1clVMNDRYTGlUYVNiOVVTcWM3T3dTakpGNEVNM1VKZy1ZRFlseTJKblVIQjRZN2RpRk5mMV85TmZGbDFsUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "clean_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdE1nWU5HOVo3NW52dF9tZVdOY2xDREM4bGNBZEw1ZmFjSUh6SEZzSFRWS1lQT19rWl92Ump6NEN5MUJSb1ZhVm1HdDN4STBxMUxWTlotdXo1b24yOUw1clVMNDRYTGlUYVNiOVVTcWM3T3dTakpGNEVNM1VKZy1ZRFlseTJKblVIQjRZN2RpRk5mMV85TmZGbDFsUQ",
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797400496.0
-  },
-  {
-    "id": "2e39087d74",
-    "title_fa": "بحران انرژی و کمبود برق در ایران هم‌زمان با آغاز فصل سرما",
-    "title_en": "Rich in Gas but Short on Power, a Battered Iran Faces a Winter Crisis",
-    "summary": [
-      "نیویورک تایمز گزارش داده است که ایران با وجود داشتن منابع غنی گاز، با کمبود شدید انرژی مواجه است.",
-      "بر اساس این گزارش، دهه‌ها سرمایه‌گذاری ناکافی، اشتباهات سیاستی و اثرات جنگ این بحران زمستانی را تشدید کرده است."
-    ],
-    "impact": "تشدید قطعی‌های برق و گاز در بخش‌های خانگی و صنعتی و افزایش فشارهای معیشتی بر جامعه.",
-    "tag": "انرژی و اقتصاد",
-    "urgency": 7,
-    "sentiment": -0.6,
-    "source": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
-    "clean_url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
-    "image": "http://www.bing.com/th?id=ONUT.Mat9XOVPzz3g5EEtm8cUdw&pid=News",
-    "timestamp": 1797368460.0
   }
 ]
