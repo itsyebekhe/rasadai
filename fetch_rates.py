@@ -1,4 +1,6 @@
 import json
+import os
+import tempfile
 import time
 import requests
 from bs4 import BeautifulSoup
@@ -96,8 +98,10 @@ def main():
     rates = fetch_market_rates()
     print("Fetched rates:", rates)
 
-    with open("market.json", "w", encoding="utf-8") as f:
+    fd, tmp = tempfile.mkstemp(dir=".", suffix=".tmp")
+    with os.fdopen(fd, "w", encoding="utf-8") as f:
         json.dump(rates, f, ensure_ascii=False, indent=2)
+    os.replace(tmp, "market.json")
 
     print("Updated market.json successfully.")
 
