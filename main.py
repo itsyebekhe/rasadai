@@ -74,7 +74,9 @@ CONFIG = {
         'gemini-3.7-flash',
         'gemini-3.6-flash',
         'gemini-3.5-flash',
-        'gemini-3.1-pro-preview'
+        'gemini-3.1-pro-preview',
+        'gemini-2.5-flash',
+        'gemini-2.5-flash-lite'
     ],
     'GEMINI_EMBED_MODEL': 'text-embedding-004',
     'MIN_TELEGRAM_URGENCY': 7,
@@ -177,7 +179,7 @@ class IranNewsRadar:
             }
         }
 
-        MAX_ROUNDS = 3
+        MAX_ROUNDS = 5
         for round_idx in range(MAX_ROUNDS):
             for model_name in list(self.active_models):
                 url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={CONFIG['GEMINI_KEY']}"
