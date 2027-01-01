@@ -33,11 +33,13 @@ def fetch_market_rates():
     try:
         resp_tg = session.get("https://t.me/s/dollar_tehran3bze", timeout=15)
         if resp_tg.status_code == 200:
-            text = BeautifulSoup(resp_tg.text, "lxml").get_text(" ")
-            deals = re.findall(r"دلار (?:نــقدی|فردایی) تهران[^0-9]*([0-9,]+)\s*مـعامله شد", text)
-            sells = re.findall(r"دلار (?:نــقدی|فردایی) تهران[^0-9]*([0-9,]+)\s*فروش", text)
+            soup_tg = BeautifulSoup(resp_tg.text, "lxml")
+            msgs = [m.get_text(" ") for m in soup_tg.select(".tgme_widget_message_text")]
+            text = " \n ".join(msgs)
+            deals = re.findall(r"دلار (?:نــقدی|فردایی) تهران.*?([0-9]{2,3},[0-9]{3})\s*مـعامله شد", text, re.S)
+            sells = re.findall(r"دلار (?:نــقدی|فردایی) تهران.*?([0-9]{2,3},[0-9]{3})\s*فروش", text, re.S)
             if not deals and not sells:
-                deals = re.findall(r"([0-9,]+)\s*پایان معاملات", text)
+                deals = re.findall(r"([0-9]{2,3},[0-9]{3})\s*پایان معاملات", text)
             price = (deals or sells or [None])[-1]
             if price:
                 data["usd"] = price
