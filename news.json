@@ -1,5 +1,184 @@
 [
   {
+    "id": "98a4c820b9",
+    "title_fa": "انتقاد از وضعیت ادای کلمات ترامپ در برابر رهبران جهان",
+    "title_en": "'Deteriorating right in front of the camera': Trump's slurred speech alarms critic",
+    "summary": [
+      "یکی از منتقدان مدعی شد ترامپ در جریان سخنرانی روز سه‌شنبه در برابر رهبران جهان دچار لکنت زبان شدید شده است.",
+      "منتقدان وضعیت ظاهری وی در مقابل دوربین را نشان‌دهنده تضعیف شرایط جسمانی او عنوان کرده‌اند."
+    ],
+    "impact": "افزایش حواشی رسانه‌ای و انتقادات سیاسی داخلی در آمریکا پیرامون ترامپ.",
+    "tag": "سیاسی",
+    "urgency": 4,
+    "sentiment": -0.4,
+    "source": "Raw Story on MSN",
+    "url": "https://www.msn.com/en-us/news/other/deteriorating-right-in-front-of-the-camera-trump-s-slurred-speech-alarms-critic/ar-AA2kJsKg?ocid=BingNewsVerp",
+    "clean_url": "https://www.msn.com/en-us/news/other/deteriorating-right-in-front-of-the-camera-trump-s-slurred-speech-alarms-critic/ar-AA2kJsKg",
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798821209.5676653
+  },
+  {
+    "id": "f5fb5c1872",
+    "title_fa": "تغییر استراتژی اسرائیل در چهار جبهه غزه، لبنان، سوریه و ایران",
+    "title_en": "Israel’s shifting strategy across Gaza, Lebanon, Syria, and Iran",
+    "summary": [
+      "اسرائیل استراتژی خود را در قبال چهار جبهه غزه، لبنان، سوریه و ایران تغییر داده است."
+    ],
+    "impact": "احتمال بازتعریف جبهه‌های نبرد و تغییر الگوی تحرکات نظامی اسرائیل در منطقه.",
+    "tag": "نظامی",
+    "urgency": 7,
+    "sentiment": -0.3,
+    "source": "TV7 Israel News",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9SbFpEWkdxSUc3RkNYd3VsSWpGRmVyb0RpLUJYa0N1Ty02aEdubi1LSi1pNmw0WDd3QXROUGpFUTlHSHg0S2lGZzNKWWxHajhrNFA3VTlRTl81dnh5X1MwUlYyX3pkbWs5QjRuOXFoX3dHX1pXRmVn?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "clean_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9SbFpEWkdxSUc3RkNYd3VsSWpGRmVyb0RpLUJYa0N1Ty02aEdubi1LSi1pNmw0WDd3QXROUGpFUTlHSHg0S2lGZzNKWWxHajhrNFA3VTlRTl81dnh5X1MwUlYyX3pkbWs5QjRuOXFoX3dHX1pXRmVn",
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798819559.0
+  },
+  {
+    "id": "652de5c4d1",
+    "title_fa": "خطر برخورد نظامی در دریا؛ پیشنهاد سپاه برای اعزام کاروان نفتکش و واکنش قاطع آمریکا",
+    "title_en": "US intelligence flags Cuba's ties to Iran in drone threat assessment",
+    "summary": [
+      "حدود ۴۳ میلیون بشکه نفت ایران سرگردان است و بحث‌هایی در تهران برای فرستادن کاروان جهت شکستن محاصره دریایی آمریکا مطرح شده است.",
+      "واشنگتن هشدار داده به کشتی‌هایی که قصد شکستن محاصره را داشته باشند شلیک می‌کند؛ پیش‌تر یک هواپیمای آمریکایی کشتی Pacific Archer را از کار انداخته است."
+    ],
+    "impact": "تشدید احتمال تقابل مستقیم نظامی در آب‌های بین‌المللی بر سر محاصره نفتی ایران.",
+    "tag": "نظامی-نفتی",
+    "urgency": 8,
+    "sentiment": -0.6,
+    "source": "Iran International",
+    "url": "https://www.iranintl.com/en/202701018250",
+    "clean_url": "https://www.iranintl.com/en/202701018250",
+    "image": "https://i.iranintl.com/images/rdk9umy0/production/624a6f5e3a870de2cebf0ebf2a176e865eafa90a-961x1280.jpg?rect=28,258,907,680&w=640&h=480&q=90&fit=max&auto=format",
+    "timestamp": 1798817820.0
+  },
+  {
+    "id": "8992fd6a75",
+    "title_fa": "ترامپ: حمله فوری به ایران در دستور کار نیست اما رژیم بدرفتاری می‌کند",
+    "title_en": "Trump says no ‘imminent’ plans to strike Iran but warns regime is ‘misbehaving’ - WBBH",
+    "summary": [
+      "رئیس‌جمهور آمریکا اعلام کرد هیچ برنامه فوری برای حمله نظامی به ایران وجود ندارد.",
+      "ترامپ در عین حال هشدار داد که حکومت ایران همچنان در حال بدرفتاری است."
+    ],
+    "impact": "کاهش موقت احتمال تنش نظامی آنی همراه با حفظ هشدارها و تهدیدات معلق.",
+    "tag": "نظامی",
+    "urgency": 6,
+    "sentiment": -0.4,
+    "source": "Gulf Coast News and Weather",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWWMyQkxOSU5jYUFaQURCaXdRY0dvNWRCeERvbXotblhTc0ZJWktYNWQtZloycmNZak9KVTZPY2VaaWdyNFNlYnNXd0RaZ3p0bVlwcVQzdzNvSFFMSl81bHhTZ1puSExtZGkxaGNfVzVWT0lOT2haQi1nWVpQZFlpNUx1QWpkTXVvNlJrbWxWX0hXQ0M3ZFE?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "clean_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWWMyQkxOSU5jYUFaQURCaXdRY0dvNWRCeERvbXotblhTc0ZJWktYNWQtZloycmNZak9KVTZPY2VaaWdyNFNlYnNXd0RaZ3p0bVlwcVQzdzNvSFFMSl81bHhTZ1puSExtZGkxaGNfVzVWT0lOT2haQi1nWVpQZFlpNUx1QWpkTXVvNlJrbWxWX0hXQ0M3ZFE",
+    "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798810860.0
+  },
+  {
+    "id": "81a233ce0c",
+    "title_fa": "ترامپ: برنامه فوری برای حمله به ایران نداریم؛ آمادگی خلیج فارس برای درگیری",
+    "title_en": "Trump says no ‘imminent’ plans for Iran strikes as Gulf readies for conflict",
+    "summary": [
+      "دونالد ترامپ تأکید کرد که هیچ برنامه فوری برای حمله به ایران وجود ندارد.",
+      "کشورهای حوزه خلیج فارس خود را برای وقوع درگیری محتمل آماده می‌کنند."
+    ],
+    "impact": "کاهش موقت احتمال حمله مستقیم آمریکا هم‌زمان با افزایش آمادگی دفاعی کشورهای خلیج فارس.",
+    "tag": "دیپلماسی",
+    "urgency": 7,
+    "sentiment": -0.2,
+    "source": "The Times",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb0RqSjdTQmluajBfNlRHNG94YzdOYTk4R18tdGdodDhUUm1WaklrUExQU25xOFlJUnFtc2lJeExpZFhrbG9wbUNXVkxxOUhsMFhmWHNoNXVyLU5ERjdLZ2w1eDhGN2R0ank0eDU4aXNwUDF3Rmx1NHIwcnhCWTRCcXdzUDFhR0dQWU5rMTFXN2VKc1NmQ0VOeg?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "clean_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb0RqSjdTQmluajBfNlRHNG94YzdOYTk4R18tdGdodDhUUm1WaklrUExQU25xOFlJUnFtc2lJeExpZFhrbG9wbUNXVkxxOUhsMFhmWHNoNXVyLU5ERjdLZ2w1eDhGN2R0ank0eDU4aXNwUDF3Rmx1NHIwcnhCWTRCcXdzUDFhR0dQWU5rMTFXN2VKc1NmQ0VOeg",
+    "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798810800.0
+  },
+  {
+    "id": "1c06ca5900",
+    "title_fa": "آماده‌باش اسرائیل برای جنگ مجدد با ایران؛ آیزنکوت وعده «تصمیمات سنجیده» داد",
+    "title_en": "Israel braces for possible renewed war with Iran as Eisenkot vows ‘carefully considered decisions’",
+    "summary": [
+      "اسرائیل برای احتمال تجدید جنگ با ایران در حالت آماده‌باش قرار گرفته است.",
+      "گادی آیزنکوت وعده داد که تصمیمات اتخاذشده دقیق و سنجیده خواهد بود."
+    ],
+    "impact": "تشدید ریسک درگیری مستقیم نظامی و افزایش تنش‌های منطقه‌ای میان ایران و اسرائیل.",
+    "tag": "نظامی",
+    "urgency": 9,
+    "sentiment": -0.6,
+    "source": "Ynetnews",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42c2VWcDJZaWJyN0tmUVhmcDJRQW1nc3dZRUNsYm5weU1OcGpJYzMzSmE0cWh0d1prd1dQbEJ5dl9oNGRiaWRjcnhwVnBLZ004dUJPTFFB?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "clean_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42c2VWcDJZaWJyN0tmUVhmcDJRQW1nc3dZRUNsYm5weU1OcGpJYzMzSmE0cWh0d1prd1dQbEJ5dl9oNGRiaWRjcnhwVnBLZ004dUJPTFFB",
+    "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798809900.0
+  },
+  {
+    "id": "5af00a2985",
+    "title_fa": "جهش ۷.۱ درصدی قیمت نفت برنت در پی تصمیمات جدید ترامپ درباره ایران",
+    "title_en": "Iran's Nuclear Claim Is a Headline. The Oil Market's Signal Is in Three Prices",
+    "summary": [
+      "قیمت هر بشکه نفت خام برنت در آخرین روز معاملاتی سال ۲۰۲۶ با افزایش ۷.۱ درصدی به ۹۰.۳۳ دلار رسید.",
+      "این جهش قیمتی پس از انتشار گزارش نیویورک تایمز مبنی بر بررسی گزینه‌های جدید ترامپ در قبال ایران رخ داد."
+    ],
+    "impact": "افزایش ناگهانی قیمت انرژی در بازارهای جهانی تحت تاثیر گمانه‌زنی‌های نظامی و تحریمی.",
+    "tag": "ارز و انرژی",
+    "urgency": 7,
+    "sentiment": -0.3,
+    "source": "ainvest",
+    "url": "https://www.ainvest.com/news/irans-nuclear-claim-is-a-headline-the-oil-markets-signal-is-in-three-prices-2701/",
+    "clean_url": "https://www.ainvest.com/news/irans-nuclear-claim-is-a-headline-the-oil-markets-signal-is-in-three-prices-2701",
+    "image": "https://cdn.ainvest.com/news/visual/visual_components/img_2335ee505d1dca4a-14bcc76212cc.png?width=640&format=webp",
+    "timestamp": 1798806000.0
+  },
+  {
+    "id": "9dbad6d5b9",
+    "title_fa": "محدود شدن فرصت ترامپ برای حمله به ایران هم‌زمان با آغاز به کار کنگره جدید",
+    "title_en": "Why now? Trump's narrowing window to strike Iran and his history of last-minute reversals",
+    "summary": [
+      "با سوگند کنگره جدید و اکثریت دموکرات‌ها در مجلس و سنا، فشارها برای پایان دادن به جنگ افزایش می‌یابد.",
+      "اسرائیل در حالت آماده‌باش بالا قرار دارد و سنتکام تصاویری از استقرار تجهیزات و ناوهای خود منتشر کرده است."
+    ],
+    "impact": "احتمال اتخاذ تصمیمات ضربتی نظامی توسط ترامپ قبل از محدود شدن اختیاراتش توسط کنگره.",
+    "tag": "نظامی",
+    "urgency": 7,
+    "sentiment": -0.4,
+    "source": "ynetnews",
+    "url": "https://www.ynetnews.com/article/h1loqbbg7x",
+    "clean_url": "https://www.ynetnews.com/article/h1loqbbg7x",
+    "image": "http://www.bing.com/th?id=ONUT.m0eZPOJ9CtvRi0A58c3zmQ&pid=News",
+    "timestamp": 1798790340.0
+  },
+  {
+    "id": "3c9b3a2323",
+    "title_fa": "پیامدهای جنگ ۳۹ روزه و قطعی ۸۸ روزه اینترنت بر جامعه ایران در آستانه سال ۲۰۲۷",
+    "title_en": "Iran moved nuclear activities to safer sites after strikes, MP says",
+    "summary": [
+      "پس از جنگ ۳۹ روزه با آمریکا و اسرائیل و قطعی ۸۸ روزه اینترنت، شهروندان با بحران‌های شدید اقتصادی و آسیب‌های روانی مواجه شده‌اند.",
+      "افکار عمومی و جامعه ایران در آستانه سال ۲۰۲۷ دچار خستگی، انزوا و بلاتکلیفی میان شرایط جنگ و صلح است."
+    ],
+    "impact": "تخریب کسب‌وکارهای متکی به اینترنت و ایجاد خستگی عمیق اجتماعی و معیشتی در ایران.",
+    "tag": "اجتماعی",
+    "urgency": 6,
+    "sentiment": -0.8,
+    "source": "Iran International",
+    "url": "https://www.iranintl.com/en/202701010328",
+    "clean_url": "https://www.iranintl.com/en/202701010328",
+    "image": "https://i.iranintl.com/images/rdk9umy0/production/7639160bd6bfd78cd8df230edd1aee6c15d36ee8-768x768.jpg?w=320&h=320&q=90&fit=max&auto=format",
+    "timestamp": 1798789620.0
+  },
+  {
+    "id": "e6ff24744a",
+    "title_fa": "هشدار مشاور سابق ترامپ درباره احتمال پنج‌ساله شدن جنگ با ایران",
+    "title_en": "Trump Gave Himself Four To Six Weeks To Achieve His Mission In Iran. Now His Former Aide Is Asking: What If It Takes Five Years?",
+    "summary": [
+      "دونالد ترامپ در ابتدا بازه ۴ تا ۶ هفته‌ای را برای تحقق اهداف نظامی خود در ایران اعلام کرده بود، اما با گذشت ۱۰ ماه درگیری‌ها همچنان ادامه دارد.",
+      "آنتونی اسکاراموچی هشدار داد که این درگیری ممکن است به یک جنگ فرسایشی طولانی‌مدت یا ۵ ساله تبدیل شود."
+    ],
+    "impact": "افزایش احتمال فرسایشی شدن درگیری‌های نظامی آمریکا و اسرائیل با ایران و خروج از جدول زمانی اولیه ترامپ.",
+    "tag": "نظامی",
+    "urgency": 8,
+    "sentiment": -0.6,
+    "source": "Yahoo",
+    "url": "https://www.yahoo.com/news/politics/articles/trump-gave-himself-four-six-145102831.html",
+    "clean_url": "https://www.yahoo.com/news/politics/articles/trump-gave-himself-four-six-145102831.html",
+    "image": "http://www.bing.com/th?id=ONUT.j1KO_fwNLXqk7KHAESCyGg&pid=News",
+    "timestamp": 1798786260.0
+  },
+  {
     "id": "01c76a5419",
     "title_fa": "گزارش اسرائیل نشنال نیوز از انتظار اسرائیل برای تصمیم ترامپ درباره اقدام علیه ایران",
     "title_en": "Israel awaits Trump’s decision on a possible new strike against Iran",
@@ -15,6 +194,24 @@
     "clean_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xNm1FX1ZWbU50MjcxQzFMdmlLc2ZhcXVIbVBxNnNvaGh6amYzRUJyZ2xyVGFZU29USzN6UThRQUtYamc5aEtSd3QwcE1JVk1LYWVPckx6ZkNfdw",
     "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1798784408.0
+  },
+  {
+    "id": "57a1fafd8f",
+    "title_fa": "میزبانی تهران از قدرت‌های منطقه‌ای در میان گمانه‌زنی‌ها درباره حملات ترامپ",
+    "title_en": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+    "summary": [
+      "وزارت امور خارجه ایران از برگزاری نشستی با حضور مقامات مصر، پاکستان، قطر، عربستان و ترکیه در تهران خبر داد.",
+      "این دیپلماسی منطقه‌ای هم‌زمان با بررسی سناریوهای تجدید حملات توسط ترامپ انجام می‌شود."
+    ],
+    "impact": "تلاش تهران برای فعال‌سازی دیپلماسی منطقه‌ای جهت کاهش ریسک تنش نظامی.",
+    "tag": "دیپلماسی",
+    "urgency": 5,
+    "sentiment": 0.1,
+    "source": "The New York Times",
+    "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+    "clean_url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+    "image": "http://www.bing.com/th?id=ONUT.4pjGWy2IuSpBzIxBiDj9nA&pid=News",
+    "timestamp": 1798784160.0
   },
   {
     "id": "c29c423ee1",
@@ -33,6 +230,42 @@
     "clean_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLVMxM1B0eTh2WkRLb2tSUklSUXFUQzVWZ3hPQjNGNEQzMnJ1UlRlQkR0eE9OTHJGcHJCUTZrMUFTdUhhNkMxa29BOGNoUmJzS0I2TF91b05IOG1obkhUTXgtSGNrNnVWVTllb0U2Y0RVSVB1RTdHM1cwQzlhZE5NRFhPcWdULXpWTVJoZ3FZN29rMEx3cEFiZHJZeTlPSnJYSGFqQ0FnWkE3S3dnVTBTbVVaVlFic2dXaHNleHRKa0Z6U2xoTGRmRFg2OC1Sdzc1R3Jj0gHSAUFVX3lxTE1OdG5sVTk2R2s0M1RaS2RPOTM5akxCX0dJUHNweHN0YjV1c2hOODR4aFdGRko4VjBZRTNxZDNPbUQtRU5hTDNYcDNvZk5peGhfYk9hNDJjZkJtUlFiMFRKbGtKNnl4NUVmWlJsVEFCd3ROZHhvTG1XNHJtMTE2T0h1UkJJZVgxVDRFeF9rWHV4alBVVVRMRUtyUF90aEotWHd0QzJUaWh6RjVSQXNCTi1mWUhxb0xQU3QxSmVJNEpZUHhRWm5lRUdhLTd5Um5kUW9qUQ",
     "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1798782229.0
+  },
+  {
+    "id": "6cd5bb7e93",
+    "title_fa": "ترامپ: حمله فوری به ایران در دستور کار نیست، اما رژیم در حال بدرفتاری است",
+    "title_en": "Trump says no 'imminent' plans to strike Iran but warns regime is 'misbehaving'",
+    "summary": [
+      "دونالد ترامپ اعلام کرد برنامه فوری برای اقدام نظامی مجدد علیه ایران ندارد.",
+      "رئیس‌جمهور آمریکا هشدار داد که از نظر او رژیم ایران در حال «بدرفتاری» است."
+    ],
+    "impact": "کاهش موقت خطر درگیری فوری هم‌زمان با حفظ هشدارها و فشارهای سیاسی علیه ایران.",
+    "tag": "سیاسی-نظامی",
+    "urgency": 6,
+    "sentiment": -0.3,
+    "source": "CNN on MSN",
+    "url": "https://www.msn.com/en-us/news/other/trump-says-no-imminent-plans-to-strike-iran-but-warns-regime-is-misbehaving/ar-AA2kI9Mv",
+    "clean_url": "https://www.msn.com/en-us/news/other/trump-says-no-imminent-plans-to-strike-iran-but-warns-regime-is-misbehaving/ar-AA2kI9Mv",
+    "image": "http://www.bing.com/th?id=ONUT.4DQwFjewK867dhdJBjaVqA&pid=News",
+    "timestamp": 1798781647.0
+  },
+  {
+    "id": "28c9f90f02",
+    "title_fa": "برگزاری نشست ۵ کشور منطقه‌ای در تهران درباره امنیت منطقه‌ای",
+    "title_en": "Iran to host meeting with five regional countries: Why it matters",
+    "summary": [
+      "اسماعیل بقائی اعلام کرد وزرای خارجه عربستان، مصر، ترکیه، قطر و پاکستان اوایل هفته آینده در تهران اجتماع می‌کنند.",
+      "این رایزنی‌ها پس از گفتگوهای امیر قطر با ترامپ و در میان سیگنال‌های متناقض واشنگتن درباره تصعید نظامی صورت می‌گیرد."
+    ],
+    "impact": "ایجاد بستر رایزنی میان ایران و کشورهای عمده منطقه برای مدیریت بحران امنیت منطقه‌ای.",
+    "tag": "دیپلماسی",
+    "urgency": 5,
+    "sentiment": 0.2,
+    "source": "Yahoo",
+    "url": "https://www.yahoo.com/news/politics/articles/iran-host-meeting-five-regional-132002156.html",
+    "clean_url": "https://www.yahoo.com/news/politics/articles/iran-host-meeting-five-regional-132002156.html",
+    "image": "http://www.bing.com/th?id=ONUT.hTWnYx3sLTLKYY88COHfOA&pid=News",
+    "timestamp": 1798780800.0
   },
   {
     "id": "6052db81e8",
@@ -5124,233 +5357,5 @@
     "clean_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNalJZVnJuYXJDN3FiZkpWdWJjckRLUndxbkUwQ1haZzN6a0VxNjBWNGJ3RFQzZmd0RS10V0VOWlozNmFsZHNOU2FROE9BUHFOU1lMa2g4djEtU0VBWDJKWUlKOEJvZ3I5enVOcFFHaDl1cG5RMEVLamQ2NmJoUDhIOWk5SWlKV3R0Z2VpMDJBd0lHbGVYci04VE5qQTc2UUVPZThPdzNweENVaWQzMGlZZFdYSmRhaTBXbVktRmpld0Z6YUXSAcgBQVVfeXFMTmc1cGcyT1NnM09oeUc5U1dWTGJOWU9YT3JKN0FqTHY5Y2ZVYnIxSEhqTlZEWTIwRFowa1Zra0JCOWhxNGoyemg3ajZCS1FUbTVGUHVLMERLT05sYkdMcktiZm9FUlNORWdKZUFFbEhzNkdfOEZfRWZKQl82U3FkcTU0YzNVUElrSXR6Q0Y0Y3pJOGR5Z0FaMk5ScEw0WjhkWC1XdmlZVVdKTFpISndpc1IzU2d1clRNV1hZcUVzejhQbGhtY25IQ2Q",
     "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1798023225.0
-  },
-  {
-    "id": "d6736f92d2",
-    "title_fa": "تغییر احتمالی استراتژی آمریکا و اسرائیل در مواجهه با ایران",
-    "title_en": "Are the US and Israel shifting strategy in the war on Iran?",
-    "summary": [
-      "طرح پرسش در خصوص احتمال بازنگری و تغییر استراتژی ایالات متحده و اسرائیل در تقابل با ایران."
-    ],
-    "impact": "احتمال ارزیابی مجدد و تغییر رویکردهای نظامی یا دیپلماتیک واشنگتن و تل‌آویو علیه ایران.",
-    "tag": "استراتژی",
-    "urgency": 5,
-    "sentiment": -0.1,
-    "source": "Al Jazeera",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOakk1S1lqSXFHbzNiOXY2OGxqbi1yMFlxV3VJNjVITWtlT0djWE1NQlRkMWcxU1NpNEJ1ZXhHSm5NRGtFaDdUbEJTSU1sSHBQdldVYmt5dHl5a2JTenNmTVI0WFc2UDlUdlpTcy1PUzN2MU5jTjA0SGk4bFJSWDFJMkVtRkJILWt5OUJSN1JfWlRnMTF2cnVRQWdycDbSAaIBQVVfeXFMTVBmOWtqaUxJclNVVm95WjdSUmdXSWx1Wld6RFVMeXJvSU5fVGJucWVVX2ZYcUJlRUZvcjhRTDN5eDZkeHkweXlCQV9BdjZsbFpuM0d2WlM4WFlpVVlkOHQta0pnSXdMMDZwLURHeFppQldWaGl6cWhHWVVDbUgza1V0UnBOcnlIMkJEM0tfU1QzWFBFOFZaWmR0S3NwZWZnX0dn?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "clean_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOakk1S1lqSXFHbzNiOXY2OGxqbi1yMFlxV3VJNjVITWtlT0djWE1NQlRkMWcxU1NpNEJ1ZXhHSm5NRGtFaDdUbEJTSU1sSHBQdldVYmt5dHl5a2JTenNmTVI0WFc2UDlUdlpTcy1PUzN2MU5jTjA0SGk4bFJSWDFJMkVtRkJILWt5OUJSN1JfWlRnMTF2cnVRQWdycDbSAaIBQVVfeXFMTVBmOWtqaUxJclNVVm95WjdSUmdXSWx1Wld6RFVMeXJvSU5fVGJucWVVX2ZYcUJlRUZvcjhRTDN5eDZkeHkweXlCQV9BdjZsbFpuM0d2WlM4WFlpVVlkOHQta0pnSXdMMDZwLURHeFppQldWaGl6cWhHWVVDbUgza1V0UnBOcnlIMkJEM0tfU1QzWFBFOFZaWmR0S3NwZWZnX0dn",
-    "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1798020569.0
-  },
-  {
-    "id": "54c2cfa0bf",
-    "title_fa": "چالش‌ها و مسائل کلیدی میان آمریکا و ایران برای دستیابی به توافق صلح",
-    "title_en": "What Issues Do The US And Iran Need to Resolve for Any Peace Deal?",
-    "summary": [
-      "بررسی موضوعات و اختلافات اصلی که واشنگتن و تهران باید برای توافق حل کنند.",
-      "تمرکز بر نیازمندی‌های پایه برای شکل‌گیری هرگونه توافق صلح احتمالی."
-    ],
-    "impact": "میزان امکان‌پذیری و مسیر دستیابی به توافق جامع میان ایران و ایالات متحده.",
-    "tag": "دیپلماسی",
-    "urgency": 4,
-    "sentiment": 0.1,
-    "source": "EnergyNow.com",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOXM1MjUyU1dYUko1cVY3eVNralFFLWdTSEdNZkFadnBrMlY0dFc4LUlSek4wZk1HVTU3ZEZjRXRCOFJSWEFPbnQtRGF0SHB4LU52MXJxRUdhZnVmeXhuUU1fVmVSVWs3YVlTa0hYN2lza0JiSTRzX3ZjR2VBTTNzaVZXZGhnclZyT0M0UFhmdE5KZVpVM09VelA5eUY?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "clean_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOXM1MjUyU1dYUko1cVY3eVNralFFLWdTSEdNZkFadnBrMlY0dFc4LUlSek4wZk1HVTU3ZEZjRXRCOFJSWEFPbnQtRGF0SHB4LU52MXJxRUdhZnVmeXhuUU1fVmVSVWs3YVlTa0hYN2lza0JiSTRzX3ZjR2VBTTNzaVZXZGhnclZyT0M0UFhmdE5KZVpVM09VelA5eUY",
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1798018322.0
-  },
-  {
-    "id": "465be731c9",
-    "title_fa": "افشای طرح حمله به زیرساخت‌های انرژی ایران در جلسه مار-آ-لاگو",
-    "title_en": "Pete Hegseth Slams Tucker Carlson Over Claims About His Wife & Iran War",
-    "summary": [
-      "تاکر کارلسون پیت هگست را به تلاش برای تصویب طرح حمله به زیرساخت‌های انرژی غیرنظامی ایران متهم کرد.",
-      "کارلسون مدعی شد این پیشنهاد شامل حملات ضربتی ظرف ۱۰ روز آینده و پیش از آغاز به‌کار کنگره جدید است."
-    ],
-    "impact": "آشکار شدن گمانه‌زنی‌های جدی درباره حملات قریب‌الوقوع به زیرساخت‌های حیاتی ایران و بروز اختلافات درون‌آمریکایی.",
-    "tag": "نظامی",
-    "urgency": 8,
-    "sentiment": -0.7,
-    "source": "Newsweek",
-    "url": "https://www.newsweek.com/tucker-carlson-accuses-pete-hegseth-of-pushing-for-iran-war-escalation-12858654",
-    "clean_url": "https://www.newsweek.com/tucker-carlson-accuses-pete-hegseth-of-pushing-for-iran-war-escalation-12858654",
-    "image": "http://www.bing.com/th?id=ONUT.3jqxx7bjnm1sTfWc2kOVxg&pid=News",
-    "timestamp": 1798012080.0
-  },
-  {
-    "id": "a72ab72bc5",
-    "title_fa": "ادعای ترامپ درباره اتمام نفت ایران همزمان با گسترش خاموشی‌ها",
-    "title_en": "Iran is Increasing its Energy Rationing Schemes. Trump Claims Tehran Has ‘Another Week of Oil Left.’",
-    "summary": [
-      "دونالد ترامپ پس از دیدار با گادی آیزنکوت مدعی شد ایران تنها برای یک هفته دیگر نفت دارد.",
-      "سخنگوی صنعت برق ایران از خاموشی برنامه‌ریزی‌شده دو ساعته روزانه برای خانوارها در سراسر کشور خبر داد."
-    ],
-    "impact": "تشدید بحران انرژی در داخل ایران و افزایش فشارهای روانی بین‌المللی بر بازار انرژی کشور.",
-    "tag": "انرژی و اقتصاد",
-    "urgency": 7,
-    "sentiment": -0.6,
-    "source": "International Business Times",
-    "url": "https://www.ibtimes.com/trump-iran-oil-power-rationing-energy-crisis-3811253",
-    "clean_url": "https://www.ibtimes.com/trump-iran-oil-power-rationing-energy-crisis-3811253",
-    "image": "http://www.bing.com/th?id=ONUT.bOcYi398r6qwHMFSFm8BcQ&pid=News",
-    "timestamp": 1798009920.0
-  },
-  {
-    "id": "a405f7d7b4",
-    "title_fa": "ادعای کارلسون درباره طرح هگست برای حمله به زیرساخت‌های انرژی ایران و تکذیب آن",
-    "title_en": "Tucker Carlson Takes on Hegseth, Accuses Him Of Pushing For 'Radical Escalation' In Iran. He Denies It.",
-    "summary": [
-      "به گزارش یاهو، تاکر کارلسون مدعی شد پیت هگست در دیدار با گادی آیزنکوت خواستار تشدید اساسی تنش و حمله به زیرساخت‌های انرژی غیرنظامی ایران شده است.",
-      "کارلسون اعلام کرد مارکو روبیو از این طرح حمایت کرده، در حالی که هگست این ادعاها را تکذیب کرده است."
-    ],
-    "impact": "آشکار شدن اختلاف‌نظرها پیرامون راهبرد نظامی علیه ایران در میان چهره‌های کلیدی امنیتی و سیاسی واشینگتن.",
-    "tag": "نظامی",
-    "urgency": 8,
-    "sentiment": -0.4,
-    "source": "Yahoo",
-    "url": "https://www.yahoo.com/news/politics/articles/tucker-carlson-takes-hegseth-accuses-124251246.html",
-    "clean_url": "https://www.yahoo.com/news/politics/articles/tucker-carlson-takes-hegseth-accuses-124251246.html",
-    "image": "http://www.bing.com/th?id=ONUT.NpCviJs2qFJpqVnwtyYs8w&pid=News",
-    "timestamp": 1798000920.0
-  },
-  {
-    "id": "8229aa296f",
-    "title_fa": "توقف موقت گزینه نظامی؛ موضع جدید ترامپ درباره اقدام علیه ایران",
-    "title_en": "Trump says 'no immediate plan' for new military action against Iran",
-    "summary": [
-      "ترامپ بار دیگر تأکید کرد که ایالات متحده در حال حاضر هیچ برنامه فوری برای اقدام نظامی جدید علیه جمهوری اسلامی ندارد."
-    ],
-    "impact": "ایجاد فضای تنفس کوتاه در حوزه نظامی و تمرکز بر سناریوهای مهار اقتصادی.",
-    "tag": "دیپلماسی / نظامی",
-    "urgency": 5,
-    "sentiment": 0.1,
-    "source": "CNBC",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81Nm0yZTBVU09EUE45bGlKLS1vX1REQi1wVDJGTjJRckhzLVE0cndmWGpkanpDUW9wdzM5Q2VrbzZyOGpUQ19FZFhJWkozR1RyTmllZC1OMG1acEp3NlhFNkZLQWNkU2ZzamVWcFAwUS1XRHVuR3k2Q2tn0gF_QVVfeXFMTXNXRzdDY1dfSjJ2MklwalRGcl9FdmkyemRiN3pNNXZIX0M0SFVPTnZqR0hqOXFPTzF2a1ZxSTN3MTU3UG5mOEhNcmxPWTRjbGZNeWJTTlhIR2ZqSk11X2Y0aXdSazZtTHd0cHc5U2tDN2VFaTNSUjVKbDNkTkN6MA?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "clean_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81Nm0yZTBVU09EUE45bGlKLS1vX1REQi1wVDJGTjJRckhzLVE0cndmWGpkanpDUW9wdzM5Q2VrbzZyOGpUQ19FZFhJWkozR1RyTmllZC1OMG1acEp3NlhFNkZLQWNkU2ZzamVWcFAwUS1XRHVuR3k2Q2tn0gF_QVVfeXFMTXNXRzdDY1dfSjJ2MklwalRGcl9FdmkyemRiN3pNNXZIX0M0SFVPTnZqR0hqOXFPTzF2a1ZxSTN3MTU3UG5mOEhNcmxPWTRjbGZNeWJTTlhIR2ZqSk11X2Y0aXdSazZtTHd0cHc5U2tDN2VFaTNSUjVKbDNkTkN6MA",
-    "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797993960.0
-  },
-  {
-    "id": "e85a909f4e",
-    "title_fa": "ترامپ: هیچ برنامه فوری برای اقدام نظامی علیه ایران وجود ندارد",
-    "title_en": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-    "summary": [
-      "دونالد ترامپ پس از دیدار با آیزنکوت اعلام کرد که هیچ برنامه فوری برای اقدام نظامی بیشتر علیه ایران در دست نیست."
-    ],
-    "impact": "کاهش موقت احتمال درگیری نظامی مستقیم و تداوم وضعیت تعلیق در منطقه.",
-    "tag": "دیپلماسی / نظامی",
-    "urgency": 5,
-    "sentiment": 0.1,
-    "source": "BBC",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNX0hHV1h4VzlTNDZ6Zzd1d2tTOU1WZFVXLXdPd2RSd1ZDZ3ZocU5YYzRualloWTlSTDI2OWwwSHcxTkNoZkFqYXNmTk5kSDFYUTVoR3RUakVkLUk?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "clean_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNX0hHV1h4VzlTNDZ6Zzd1d2tTOU1WZFVXLXdPd2RSd1ZDZ3ZocU5YYzRualloWTlSTDI2OWwwSHcxTkNoZkFqYXNmTk5kSDFYUTVoR3RUakVkLUk",
-    "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797992162.0
-  },
-  {
-    "id": "5d10fd36c2",
-    "title_fa": "تأکید ترامپ در کنار آیزنکوت: حملات جدید به ایران در دستور کار فوری نیست",
-    "title_en": "Alongside Israel’s Eisenkot, Trump says ‘no immediate plans’ to renew strikes on Iran",
-    "summary": [
-      "دونالد ترامپ در دیداری مشترک با آیزنکوت، عضو سابق کابینه جنگ اسرائیل، تصریح کرد که طرح فوری برای تجدید حملات علیه ایران ندارد."
-    ],
-    "impact": "تمرکز واشنگتن بر فشارهای شدید اقتصادی به جای مداخله نظامی مستقیم در مقطع فعلی.",
-    "tag": "دیپلماسی / نظامی",
-    "urgency": 5,
-    "sentiment": 0.1,
-    "source": "The Hill",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORk5yZERrdGZoUk9lUUdoaW81OS1vMl9vVFpBSHN5cVhxZlRqVGVnOGdfZS1BZTR1SDVuRzFEbGtUWWd1cVZQYnppYk1TUWVOZjctQjFiLW9RS0NmT0pQSXpvTnNiSEZFbVlxU2hCSHpITmNEdEVpV0J4c0dxYS02LXhJa9IBiAFBVV95cUxNeXdsMnZBYmg2cWI5VjRzUXgybVU0V2pOR1k3SU1WRWhITTdRRzkwbzAyM1FfM0Q0TWVsT1JpNnpKd2hxRlNsdE5JR2ltNnVoRDF2b3JYWkxpSUpTaEJVNGs3M0JGY3NGbl9hdG5YYVozUkVET2dIQTdrcjF3am0wOHdoOHBkejZs?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "clean_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORk5yZERrdGZoUk9lUUdoaW81OS1vMl9vVFpBSHN5cVhxZlRqVGVnOGdfZS1BZTR1SDVuRzFEbGtUWWd1cVZQYnppYk1TUWVOZjctQjFiLW9RS0NmT0pQSXpvTnNiSEZFbVlxU2hCSHpITmNEdEVpV0J4c0dxYS02LXhJa9IBiAFBVV95cUxNeXdsMnZBYmg2cWI5VjRzUXgybVU0V2pOR1k3SU1WRWhITTdRRzkwbzAyM1FfM0Q0TWVsT1JpNnpKd2hxRlNsdE5JR2ltNnVoRDF2b3JYWkxpSUpTaEJVNGs3M0JGY3NGbl9hdG5YYVozUkVET2dIQTdrcjF3am0wOHdoOHBkejZs",
-    "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797988920.0
-  },
-  {
-    "id": "20720fbd72",
-    "title_fa": "صفر شدن صادرات نفت ایران زیر فشار محاصره آمریکا و خطر اشتعال درگیری بزرگتر",
-    "title_en": "Trump just got hit with a new problem: His Iran blockade is working so well that Tehran may start a bigger fight to escape it",
-    "summary": [
-      "صادرات نفتی دریایی ایران در پی محاصره اقتصادی ایالات متحده به صفر رسیده و آخرین درآمدهای محموله‌های قبلی رو به پایان است.",
-      "افنر ویلان، مقام سابق دفاعی اسرائیل تأکید کرد که مازاد مالی ایران تمام شده و دیگر هیچ پولی وارد کشور نمی‌شود."
-    ],
-    "impact": "قطع کامل درآمدهای نفتی می‌تواند ایران را برای خروج از بن‌بست اقتصادی به سمت تلافی نظامی سوق دهد.",
-    "tag": "تحریم / اقتصاد",
-    "urgency": 8,
-    "sentiment": -0.8,
-    "source": "National Security Journal",
-    "url": "https://www.msn.com/en-us/news/other/trump-just-got-hit-with-a-new-problem-his-iran-blockade-is-working-so-well-that-tehran-may-start-a-bigger-fight-to-escape-it/ar-AA2k9R1M",
-    "clean_url": "https://www.msn.com/en-us/news/other/trump-just-got-hit-with-a-new-problem-his-iran-blockade-is-working-so-well-that-tehran-may-start-a-bigger-fight-to-escape-it/ar-AA2k9R1M",
-    "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2hj4TM.img?w=768&h=432&m=6",
-    "timestamp": 1797978819.0
-  },
-  {
-    "id": "346e7dcc88",
-    "title_fa": "نخستین گفتگوهای ترامپ و ایزنکوت درباره ایران، غزه، سوریه و لبنان",
-    "title_en": "Trump, Israel's new PM Eisenkot to hold first talks on Iran, Gaza, Syria and Lebanon",
-    "summary": [
-      "دیدار مار-آ-لاگو در میان تنش‌های شدید بر سر برنامه هسته‌ای ایران و بن‌بست‌های دیپلماتیک منطقه برگزار می‌شود.",
-      "آینده غزه و تحولات سوریه و لبنان از دیگر محورهای کلیدی این نشست است."
-    ],
-    "impact": "بررسی گزینه‌های مشترک آمریکا و اسرائیل برای مواجهه با بحران‌های منطقه‌ای.",
-    "tag": "دیپلماسی",
-    "urgency": 4,
-    "sentiment": -0.1,
-    "source": "Telegraph India",
-    "url": "https://www.telegraphindia.com/world/us-president-donald-trump-israels-new-pm-eisenkot-to-hold-first-talks-on-iran-gaza-syria-and-lebanon/cid/2195612",
-    "clean_url": "https://www.telegraphindia.com/world/us-president-donald-trump-israels-new-pm-eisenkot-to-hold-first-talks-on-iran-gaza-syria-and-lebanon/cid/2195612",
-    "image": "https://assets.telegraphindia.com/telegraph/2026/Dec/22/1797932503_reuters-trumpeisenkot.gif",
-    "timestamp": 1797977520.0
-  },
-  {
-    "id": "a1165d2642",
-    "title_fa": "چرخش استراتژیک ایزنکوت در دیدار با ترامپ: عبور از سرنگونی حکومت ایران و تمرکز بر تهدید هسته‌ای",
-    "title_en": "Eisenkot to Seek New Iran Strategy With Trump, Breaking From Netanyahu",
-    "summary": [
-      "گادی ایزنکوت، نخست‌وزیر اسرائیل، قصد دارد در دیدار با دونالد ترامپ تغییر استراتژی کشورش را اعلام کرده و از تلاش برای سرنگونی رژیم تهران به سمت نابودی کامل تهدید هسته‌ای حرکت کند.",
-      "بر خلاف سیاست بنیامین نتانیاهو مبنی بر فشار نظامی و اقتصادی برای تغییر رژیم، ایزنکوت تاکید دارد که حملات هوایی به تنهایی باعث سرنگونی حکومت ایران نخواهد شد."
-    ],
-    "impact": "تغییر اولویت تل‌آویو از سرنگونی حکومت ایران به مهار و نابودی برنامه هسته‌ای در هماهنگی با مواضع ترامپ.",
-    "tag": "دیپلماسی / هسته‌ای",
-    "urgency": 7,
-    "sentiment": -0.3,
-    "source": "Yahoo",
-    "url": "https://www.yahoo.com/news/politics/articles/eisenkot-seek-iran-strategy-trump-211724973.html",
-    "clean_url": "https://www.yahoo.com/news/politics/articles/eisenkot-seek-iran-strategy-trump-211724973.html",
-    "image": "https://s.yimg.com/lo/mysterio/api/1d8e9531e97310cfc961740a37d1c2c41a4dd24adbca1c13b24f4763eb992c28/lightyear_networkapi/resizefill_w1200;quality_80;format_webp/https://media.zenfs.com/en/newsmax_809/7a4baf9430c0451fa7a8a96ebbcee42a.png",
-    "timestamp": 1797974220.0
-  },
-  {
-    "id": "77dea64dcb",
-    "title_fa": "احضار هگست به سنا توسط دمکرات‌ها برای پاسخگویی درباره جنگ ایران",
-    "title_en": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
-    "summary": [
-      "همزمان با به دست گرفتن کنترل مجلس سنا توسط دمکرات‌ها، پیت هگست برای ادای توضیحات و پاسخگویی در خصوص جنگ ایران احضار شده است."
-    ],
-    "impact": "افزایش چالش‌ها و فشارهای نظارتی در کنگره آمریکا پیرامون اقدامات و تصمیمات مرتبط با جنگ ایران.",
-    "tag": "سیاسی / نظامی",
-    "urgency": 5,
-    "sentiment": -0.4,
-    "source": "Al Jazeera",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeUJWbzhZeHp1ZzRTSGZfTENGdHNXNTU4dTFmeGRmczdQcjlyQ3RHWmhwZV91NlF4cm5WUXJ0VHVnUExVWVZ4a2FZU1RHNjFHcmZoZEdsakttUGoyV0VOVW05TVpkMGVUbkhsYWZudTJ6WlJjVjRvSDdIVWRpdk5VLU9NR1RSV2hRUHJTeFV5M1F5dDcxbjJ3OUJWektwNTFMWWlBdXJ4LTDSAa4BQVVfeXFMTy14czM1ZDJzb3h1X0RRYlhQUGtRUGVDekZoeG82T3RISTdRZTBETmVhUUgzY2tIOG9wTDNzOUJzZ0RnRW1GbjN0Rmg3UVBPSXM2V1lHbDN4RU9MUk1jcEEwMGp6RkhnaHBMcVZXcTR1Yjdma0VONERBVWZrSnJxQVhJT3Z3cnd5R3ZveDI0cjVTY2ZUUlpGeFFEdG9MSUhvZHVmX3NKV3Z5cGhwRWhR?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "clean_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeUJWbzhZeHp1ZzRTSGZfTENGdHNXNTU4dTFmeGRmczdQcjlyQ3RHWmhwZV91NlF4cm5WUXJ0VHVnUExVWVZ4a2FZU1RHNjFHcmZoZEdsakttUGoyV0VOVW05TVpkMGVUbkhsYWZudTJ6WlJjVjRvSDdIVWRpdk5VLU9NR1RSV2hRUHJTeFV5M1F5dDcxbjJ3OUJWektwNTFMWWlBdXJ4LTDSAa4BQVVfeXFMTy14czM1ZDJzb3h1X0RRYlhQUGtRUGVDekZoeG82T3RISTdRZTBETmVhUUgzY2tIOG9wTDNzOUJzZ0RnRW1GbjN0Rmg3UVBPSXM2V1lHbDN4RU9MUk1jcEEwMGp6RkhnaHBMcVZXcTR1Yjdma0VONERBVWZrSnJxQVhJT3Z3cnd5R3ZveDI0cjVTY2ZUUlpGeFFEdG9MSUhvZHVmX3NKV3Z5cGhwRWhR",
-    "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797973200.0
-  },
-  {
-    "id": "817e2006fe",
-    "title_fa": "اتهام ایران به آمریکا در پی حمله پهپادی و کشته شدن ۳ ایرانی در عراق",
-    "title_en": "Iran blames U.S. for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
-    "summary": [
-      "ایران، ایالات متحده را مسئول حمله پهپادی نادر در خاک عراق دانست که طی آن ۳ اتباع ایرانی و ۱ اتباع عراقی جان باختند."
-    ],
-    "impact": "تشدید تنش‌های میدانی و خطر درگیری و تلافی‌جویی در خاک عراق.",
-    "tag": "نظامی",
-    "urgency": 8,
-    "sentiment": -0.8,
-    "source": "PBS",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRmdpQkxDVXh3cWd6a19mTVotNFFneHA0Uzl0R28wMnAzY2xNX1VRVlNMNXpHTDVIM0dLTkFEV1hJZnplMUlXOTNEOUFLQlZNRi1zYmZWT0ozR29mLTh2OU1wQzhJRWhsS2dzb2g2UVF3LXNadi1NQlNpSW1wMmdIR2xBbWFxQWItbm1jcUtPS0FLd0JTOGU3cGViN2dDeG1rV09rZ0RvOW5uQmgyazE1MmZZQTdYLVR0TFE?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "clean_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRmdpQkxDVXh3cWd6a19mTVotNFFneHA0Uzl0R28wMnAzY2xNX1VRVlNMNXpHTDVIM0dLTkFEV1hJZnplMUlXOTNEOUFLQlZNRi1zYmZWT0ozR29mLTh2OU1wQzhJRWhsS2dzb2g2UVF3LXNadi1NQlNpSW1wMmdIR2xBbWFxQWItbm1jcUtPS0FLd0JTOGU3cGViN2dDeG1rV09rZ0RvOW5uQmgyazE1MmZZQTdYLVR0TFE",
-    "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797971656.0
   }
 ]
