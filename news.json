@@ -1,5 +1,22 @@
 [
   {
+    "id": "5930a32b44",
+    "title_fa": "نشنال اینترست: ناتوانی دولت ترامپ در پیوند دادن حملات نظامی به اهداف راهبردی در جنگ ایران",
+    "title_en": "Will Donald Trump resume the Iran war?",
+    "summary": [
+      "بر اساس گزارش نشریه نشنال اینترست، دولت ترامپ همچنان نتوانسته است میان حملات نظامی و تحقق اهداف راهبردی خود در جنگ ایران پیوند برقرار کند."
+    ],
+    "impact": "به ارزیابی منبع، ابهام در کارآمدی گزینه‌های نظامی برای دستیابی به اهداف مدنظر دولت ترامپ ادامه دارد.",
+    "tag": "نظامی و دیپلماسی",
+    "urgency": 5,
+    "sentiment": -0.1,
+    "source": "The National Interest",
+    "url": "https://www.msn.com/en-us/news/other/will-donald-trump-resume-the-iran-war/ar-AA2kGPnK",
+    "clean_url": "https://www.msn.com/en-us/news/other/will-donald-trump-resume-the-iran-war/ar-AA2kGPnK",
+    "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kHIgi.img?w=768&h=432&m=6&x=493&y=120&s=93&d=93",
+    "timestamp": 1798746262.0
+  },
+  {
     "id": "8ecea42375",
     "title_fa": "انتقاد ژنرال پیشین اسرائیلی از عملکرد نتانیاهو و پیامدهای آن برای کشور",
     "title_en": "Netanyahu is gnawing at the very roots of Israel’s existence",
@@ -176,6 +193,25 @@
     "clean_url": "https://www.hngn.com/articles/274284/20261231/trump-weighs-new-iran-strikes-tehran-says-it-ready-war.htm",
     "image": "https://d.hngn.com/en/full/309435/file-hegseth-listens-trump-speaks-mar-lago.jpg?w=830&amp;f=af439488dcb1f60d89d85446431eacf5",
     "timestamp": 1798718820.0
+  },
+  {
+    "id": "3ed3d5164d",
+    "title_fa": "سی‌ان‌ان: بررسی گزینه حملات جدید علیه تأسیسات هسته‌ای ایران توسط ترامپ",
+    "title_en": "Deadly attacks, deadlocked talks, a defiant regime: Why Trump is considering new strikes on Iran",
+    "summary": [
+      "به گزارش سی‌ان‌ان، دونالد ترامپ پس از ماه‌ها درگیری، در حال بررسی حملات هوایی تازه علیه اهدافی در ایران است.",
+      "بر اساس این گزارش، یکی از گزینه‌ها حمله به سایت زیرزمینی موسوم به «کوه کلنگ» (Pickaxe Mountain) است که به ادعای اسرائیل، بخشی از ذخایر اورانیوم غنی‌شده و سانتریفیوژهای پیشرفته در آن قرار دارد.",
+      "سی‌ان‌ان اشاره می‌کند که با وجود فشارهای ناشی از محاصره دریایی و تحریم‌های ایالات متحده، درگیری‌ها به بن‌بست رسیده و ارزیابی‌ها درباره تأثیر حملات احتمالی بر شروع دوباره مذاکرات متفاوت است."
+    ],
+    "impact": "احتمال گسترش تنش‌های نظامی و هدف قرار گرفتن زیرساخت‌های اتمی ادعایی در صورت اتخاذ تصمیم نهایی برای عملیات.",
+    "tag": "نظامی",
+    "urgency": 8,
+    "sentiment": -0.4,
+    "source": "CNN",
+    "url": "https://www.cnn.com/2026/12/31/middleeast/trump-iran-strikes-latam-intl",
+    "clean_url": "https://www.cnn.com/2026/12/31/middleeast/trump-iran-strikes-latam-intl",
+    "image": "http://www.bing.com/th?id=ONUT.f_nLoOBd1Me0hz8w9tHn3A&pid=News",
+    "timestamp": 1798716060.0
   },
   {
     "id": "240b309288",
@@ -5317,40 +5353,5 @@
     "clean_url": "https://www.thehindu.com/opinion/op-ed/a-summit-that-may-recast-west-asian-geopolitics/article71846127.ece",
     "image": "https://www.bing.com/th?id=ONUT.S_V2D5vygaKw9f7gm4Cv-Q",
     "timestamp": 1797965873.432836
-  },
-  {
-    "id": "b8715391ce",
-    "title_fa": "میراث بحرانی ترامپ در ایران و انتقاد از سیاست‌های جنگ‌طلبانه واشنگتن",
-    "title_en": "Democrats are inheriting an absolute mess in Iran",
-    "summary": [
-      "ارزیابی جنگ و سیاست‌های مرتبط با ایران به‌عنوان یک فاجعه سیاسی و استراتژیک برای آمریکا",
-      "تأکید بر لزوم تغییر رژیم برای مهار اتمی و منطقه‌ای ایران در عین نقد جدی ابزارها و روش‌های ترامپ"
-    ],
-    "impact": "تشدید تشکیک و تعارضات سیاسی داخلی آمریکا در مدیریت پرونده نظامی و استراتژیک ایران.",
-    "tag": "سیاسی",
-    "urgency": 5,
-    "sentiment": -0.6,
-    "source": "Los Angeles Times",
-    "url": "https://www.latimes.com/opinion/story/2026-12-22/democrats-are-inheriting-absolute-mess-in-iran",
-    "clean_url": "https://www.latimes.com/opinion/story/2026-12-22/democrats-are-inheriting-absolute-mess-in-iran",
-    "image": "https://www.bing.com/th?id=ONUT.WaIgYq9W8rAXMGj4B6ueRg",
-    "timestamp": 1797965873.432658
-  },
-  {
-    "id": "f9732eacdf",
-    "title_fa": "افشای نقش میلیاردر کلیدی در معاملات تسلیحاتی روسیه و ایران",
-    "title_en": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
-    "summary": [
-      "گزارش نیویورک تایمز درباره نقش یک میلیاردر که در مرکز معاملات و همکاری‌های تسلیحاتی روسیه و ایران قرار دارد."
-    ],
-    "impact": "افزایش نظارت‌ها و تحریم‌های احتمالی بر شبکه‌های مالی و تسلیحاتی مرتبط با تهران و موسکو.",
-    "tag": "نظامی",
-    "urgency": 7,
-    "sentiment": -0.4,
-    "source": "The New York Times",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeXNmbExlOW1ORkFydy1hYW85YW56Wk5aUlRMX1A1MnhWMFU3OUZQMTlicFc3dTNUS3haakVDalU1OXBHWDBwWjJFT184Y3hlcWltQV83ZjduWXBOdHhvQ2tHMmQzLXgzbEUzSWtYMEJBTDBETTJPejBpamFoSXFCOHBtcUhwZFR4OU43cUJZSW51WUlJWjRZV19hUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "clean_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeXNmbExlOW1ORkFydy1hYW85YW56Wk5aUlRMX1A1MnhWMFU3OUZQMTlicFc3dTNUS3haakVDalU1OXBHWDBwWjJFT184Y3hlcWltQV83ZjduWXBOdHhvQ2tHMmQzLXgzbEUzSWtYMEJBTDBETTJPejBpamFoSXFCOHBtcUhwZFR4OU43cUJZSW51WUlJWjRZV19hUQ",
-    "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797964312.0
   }
 ]
