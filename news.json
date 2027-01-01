@@ -1,5 +1,94 @@
 [
   {
+    "id": "01c76a5419",
+    "title_fa": "گزارش اسرائیل نشنال نیوز از انتظار اسرائیل برای تصمیم ترامپ درباره اقدام علیه ایران",
+    "title_en": "Israel awaits Trump’s decision on a possible new strike against Iran",
+    "summary": [
+      "به گزارش رسانه اسرائیل نشنال نیوز، اسرائیل منتظر تصمیم دونالد ترامپ در خصوص انجام یک حمله احتمالی جدید علیه ایران است."
+    ],
+    "impact": "طبق این گزارش، هرگونه اقدام نظامی احتمالی جدید به تصمیم نهایی ترامپ وابسته دانسته شده است.",
+    "tag": "نظامی",
+    "urgency": 5,
+    "sentiment": 0.0,
+    "source": "Israel National News",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xNm1FX1ZWbU50MjcxQzFMdmlLc2ZhcXVIbVBxNnNvaGh6amYzRUJyZ2xyVGFZU29USzN6UThRQUtYamc5aEtSd3QwcE1JVk1LYWVPckx6ZkNfdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "clean_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xNm1FX1ZWbU50MjcxQzFMdmlLc2ZhcXVIbVBxNnNvaGh6amYzRUJyZ2xyVGFZU29USzN6UThRQUtYamc5aEtSd3QwcE1JVk1LYWVPckx6ZkNfdw",
+    "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798784408.0
+  },
+  {
+    "id": "c29c423ee1",
+    "title_fa": "ادعای رسانه‌ای درباره احتمال آمادگی اسرائیل برای ازسرگیری درگیری با ایران",
+    "title_en": "Israel is preparing for a possible resumption of war with Iran in the coming hours, despite Trump's statements – media",
+    "summary": [
+      "بر اساس گزارش خبرگزاری ملی اوکراین (УНН) به نقل از گزارش‌های رسانه‌ای، ادعا شده است که اسرائیل خود را برای احتمال ازسرگیری جنگ با ایران در ساعات آینده آماده می‌کند.",
+      "به نقل از این منبع، این آمادگی ادعایی با وجود اظهارات دونالد ترامپ مطرح شده است."
+    ],
+    "impact": "گزارش رسانه‌ای УНН ادعا می‌کند که علی‌رغم مواضع ترامپ، احتمال بروز دور جدیدی از تنش‌های نظامی میان طرفین در ساعات آتی وجود دارد.",
+    "tag": "نظامی",
+    "urgency": 8,
+    "sentiment": -0.5,
+    "source": "Українські Національні Новини (УНН)",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLVMxM1B0eTh2WkRLb2tSUklSUXFUQzVWZ3hPQjNGNEQzMnJ1UlRlQkR0eE9OTHJGcHJCUTZrMUFTdUhhNkMxa29BOGNoUmJzS0I2TF91b05IOG1obkhUTXgtSGNrNnVWVTllb0U2Y0RVSVB1RTdHM1cwQzlhZE5NRFhPcWdULXpWTVJoZ3FZN29rMEx3cEFiZHJZeTlPSnJYSGFqQ0FnWkE3S3dnVTBTbVVaVlFic2dXaHNleHRKa0Z6U2xoTGRmRFg2OC1Sdzc1R3Jj0gHSAUFVX3lxTE1OdG5sVTk2R2s0M1RaS2RPOTM5akxCX0dJUHNweHN0YjV1c2hOODR4aFdGRko4VjBZRTNxZDNPbUQtRU5hTDNYcDNvZk5peGhfYk9hNDJjZkJtUlFiMFRKbGtKNnl4NUVmWlJsVEFCd3ROZHhvTG1XNHJtMTE2T0h1UkJJZVgxVDRFeF9rWHV4alBVVVRMRUtyUF90aEotWHd0QzJUaWh6RjVSQXNCTi1mWUhxb0xQU3QxSmVJNEpZUHhRWm5lRUdhLTd5Um5kUW9qUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "clean_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLVMxM1B0eTh2WkRLb2tSUklSUXFUQzVWZ3hPQjNGNEQzMnJ1UlRlQkR0eE9OTHJGcHJCUTZrMUFTdUhhNkMxa29BOGNoUmJzS0I2TF91b05IOG1obkhUTXgtSGNrNnVWVTllb0U2Y0RVSVB1RTdHM1cwQzlhZE5NRFhPcWdULXpWTVJoZ3FZN29rMEx3cEFiZHJZeTlPSnJYSGFqQ0FnWkE3S3dnVTBTbVVaVlFic2dXaHNleHRKa0Z6U2xoTGRmRFg2OC1Sdzc1R3Jj0gHSAUFVX3lxTE1OdG5sVTk2R2s0M1RaS2RPOTM5akxCX0dJUHNweHN0YjV1c2hOODR4aFdGRko4VjBZRTNxZDNPbUQtRU5hTDNYcDNvZk5peGhfYk9hNDJjZkJtUlFiMFRKbGtKNnl4NUVmWlJsVEFCd3ROZHhvTG1XNHJtMTE2T0h1UkJJZVgxVDRFeF9rWHV4alBVVVRMRUtyUF90aEotWHd0QzJUaWh6RjVSQXNCTi1mWUhxb0xQU3QxSmVJNEpZUHhRWm5lRUdhLTd5Um5kUW9qUQ",
+    "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798782229.0
+  },
+  {
+    "id": "6052db81e8",
+    "title_fa": "گزارش سی‌ان‌بی‌سی درباره چشم‌انداز یک رویارویی طولانی‌مدت با ایران تا سال ۲۰۲۷",
+    "title_en": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+    "summary": [
+      "شبکه سی‌ان‌بی‌سی دلایل کارشناسان مبنی بر تداوم تنش‌ها و احتمال کشیده شدن تقابل مرتبط با ایران تا سال ۲۰۲۷ را مطرح کرده است.",
+      "بر اساس گزارش این رسانه، تحلیل‌گران نسبت به بروز یک بن‌بست و تنش فرسایشی هشدار می‌دهند."
+    ],
+    "impact": "کارشناسان در گفتگو با سی‌ان‌بی‌سی احتمال می‌دهند بحران و بن‌بست سیاسی-نظامی تا سال ۲۰۲۷ امتداد یابد.",
+    "tag": "بین‌الملل",
+    "urgency": 5,
+    "sentiment": -0.2,
+    "source": "CNBC",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtTjNJdUktRHVYc2Frel9EZjMyby1fdTNubDRVb0taQndlQjdFdmVYM09ZQTdtNVFGcnBnRkVyVXA5VVFsa2VadXljVzUwVF9KMlItSE1seWxsMFJ2WmRLakppYXpQWTE3RDBpM1BNdTF2bU1K0gF6QVVfeXFMUENpa21PdDNrVzBzdF9PdmxCNWJkVXhOXzVEOWZoY29uVW53SDJ5Z0ZYNXM3UC1fRHJPN2lxVzlSWlFkVnZNOEtMLWUzWXc0dDZTWkpBMU1ldWphWEVJY3pXTWRjOTJaVzdidEVUSDFBQzR6dlQ5U25sM3c?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "clean_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtTjNJdUktRHVYc2Frel9EZjMyby1fdTNubDRVb0taQndlQjdFdmVYM09ZQTdtNVFGcnBnRkVyVXA5VVFsa2VadXljVzUwVF9KMlItSE1seWxsMFJ2WmRLakppYXpQWTE3RDBpM1BNdTF2bU1K0gF6QVVfeXFMUENpa21PdDNrVzBzdF9PdmxCNWJkVXhOXzVEOWZoY29uVW53SDJ5Z0ZYNXM3UC1fRHJPN2lxVzlSWlFkVnZNOEtMLWUzWXc0dDZTWkpBMU1ldWphWEVJY3pXTWRjOTJaVzdidEVUSDFBQzR6dlQ5U25sM3c",
+    "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798779661.0
+  },
+  {
+    "id": "db3e0f349f",
+    "title_fa": "گزارش آی۲۴نیوز از اظهارات ترامپ پیرامون حملات احتمالی به ایران",
+    "title_en": "'Nothing imminent... Iran is misbehaving': Trump addresses possible strikes at his New Year's party",
+    "summary": [
+      "به گزارش شبکه خبری آی۲۴نیوز، دونالد ترامپ در جشن سال نو میلادی موضوع حملات احتمالی را مطرح کرده است.",
+      "طبق گزارش این رسانه، ترامپ با بیان اینکه «هیچ‌چیز قریب‌الوقوع نیست»، اظهار داشت که «ایران بدرفتاری می‌کند»."
+    ],
+    "impact": "بر اساس این گزارش، موضع ترامپ حاکی از عدم وجود اقدام نظامی قریب‌الوقوع در مقطع کنونی است.",
+    "tag": "سیاسی - نظامی",
+    "urgency": 5,
+    "sentiment": 0.0,
+    "source": "i24NEWS",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdE9RSEVyY2NEOHZid09VaEQ5VmdFUVo5aTc5VEhidEJ5SEc5aFpQdG9SVmdhc3JqcFl1MDVYUEtEdFR4NzFPek44SVhFbGVObE53QXNleWZrRkVrTzRZdEZrcF9XNVhmN1BoNEZ0WFYzZ3ptSzJfUVdUbXdoUjZScmFyMVNHSEpBTmlrSGphaVB3YnB5Qjg1S0h3V0p4dGllX2dnQ0x3N29UNHFzb2w5V0RPZ2JHMUxjSDJidVRmaXpSYXFadjdWSVkwdWw3NDluX2YzUmpaQi1KMjA?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "clean_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdE9RSEVyY2NEOHZid09VaEQ5VmdFUVo5aTc5VEhidEJ5SEc5aFpQdG9SVmdhc3JqcFl1MDVYUEtEdFR4NzFPek44SVhFbGVObE53QXNleWZrRkVrTzRZdEZrcF9XNVhmN1BoNEZ0WFYzZ3ptSzJfUVdUbXdoUjZScmFyMVNHSEpBTmlrSGphaVB3YnB5Qjg1S0h3V0p4dGllX2dnQ0x3N29UNHFzb2w5V0RPZ2JHMUxjSDJidVRmaXpSYXFadjdWSVkwdWw3NDluX2YzUmpaQi1KMjA",
+    "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798777980.0
+  },
+  {
+    "id": "949ebfb73d",
+    "title_fa": "چالش تاسیسات عمیق هسته‌ای ایران برای قدرتمندترین بمب‌های آمریکا",
+    "title_en": "Iran’s deeply buried nuclear site poses a challenge for biggest U.S. bombs",
+    "summary": [
+      "تاسیسات هسته‌ای ایران که در عمق زمین احداث شده‌اند، چالش بسیار جدی برای بزرگ‌ترین بمب‌های ایالات متحده ایجاد کرده‌اند.",
+      "گزارش واشنگتن‌پست نشان می‌دهد انهدام این مراکز عمیق حتی با قدرتمندترین تسلیحات سنگرشکن آمریکا بسیار دشوار است."
+    ],
+    "impact": "عمق بالای تاسیسات هسته‌ای ایران، کارآمدی و موفقیت هرگونه حمله هوایی احتمالی آمریکا را با ابهامات جدی مواجه می‌کند.",
+    "tag": "نظامی",
+    "urgency": 7,
+    "sentiment": -0.3,
+    "source": "The Washington Post",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMGRoUGhGV1JjTzY5RDBJNmM5b1VzbXVmamNOY0lSNmVyaWdEeUdwS290LXFtLVd2OHJIaWVRcW1jMXN2bENYUlZqUENKeGxpMW5ZUVNDVFBQYUowR08wejFaUHRMbnVvNkdKWHZBYXl3c2tSUmFGbndGLTc3U1NnaGs3TFZkQjZZcExsRGlYbFMxMFQ4WGoweXpFaTYxUmlueVctdzR0b2pBQ3pvbnZPcXI3QTZZczdRbEtjWEhZM3pqY3d5X2psaXJ5RzA0U01S?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "clean_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMGRoUGhGV1JjTzY5RDBJNmM5b1VzbXVmamNOY0lSNmVyaWdEeUdwS290LXFtLVd2OHJIaWVRcW1jMXN2bENYUlZqUENKeGxpMW5ZUVNDVFBQYUowR08wejFaUHRMbnVvNkdKWHZBYXl3c2tSUmFGbndGLTc3U1NnaGs3TFZkQjZZcExsRGlYbFMxMFQ4WGoweXpFaTYxUmlueVctdzR0b2pBQ3pvbnZPcXI3QTZZczdRbEtjWEhZM3pqY3d5X2psaXJ5RzA0U01S",
+    "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+    "timestamp": 1798777973.0
+  },
+  {
     "id": "5930a32b44",
     "title_fa": "نشنال اینترست: ناتوانی دولت ترامپ در پیوند دادن حملات نظامی به اهداف راهبردی در جنگ ایران",
     "title_en": "Will Donald Trump resume the Iran war?",
@@ -15,6 +104,25 @@
     "clean_url": "https://www.msn.com/en-us/news/other/will-donald-trump-resume-the-iran-war/ar-AA2kGPnK",
     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kHIgi.img?w=768&h=432&m=6&x=493&y=120&s=93&d=93",
     "timestamp": 1798746262.0
+  },
+  {
+    "id": "27da3f7a91",
+    "title_fa": "بن‌بست در مذاکرات آمریکا و ایران هم‌زمان با محاصره دریایی و تداوم تنش‌های نظامی",
+    "title_en": "Iran live updates: Trump says 'nothing imminent' on Iran",
+    "summary": [
+      "به گزارش یاهو، مذاکرات میان واشنگتن و تهران علی‌رغم امضای یادداشت تفاهم ژوئن جهت پایان جنگ، همچنان متوقف مانده است.",
+      "ایالات متحده در حال اجرای محاصره دریایی بنادر ایران در خلیج فارس و دریای عمان است، در حالی که ایران مدعی کنترل تنگه هرمز و تداوم حمله به کشتی‌ها است.",
+      "تبادل آتش پراکنده ادامه دارد و هم‌زمان درگیری‌های نیروهای تحت حمایت عربستان با حوثی‌های هم‌پیمان ایران در یمن شدت گرفته است."
+    ],
+    "impact": "تداوم محاصره دریایی و تهدید تردد در تنگه هرمز، امنیت ترانزیت انرژی بین‌المللی را در وضعیت بحرانی نگه داشته است.",
+    "tag": "نظامی",
+    "urgency": 8,
+    "sentiment": -0.6,
+    "source": "Yahoo",
+    "url": "https://www.yahoo.com/news/world/articles/iran-live-updates-bulk-carrier-082128440.html",
+    "clean_url": "https://www.yahoo.com/news/world/articles/iran-live-updates-bulk-carrier-082128440.html",
+    "image": "http://www.bing.com/th?id=ONUT.QsG1AuCfc8H8Kv3JMcOeNQ&pid=News",
+    "timestamp": 1798742760.0
   },
   {
     "id": "8ecea42375",
@@ -157,6 +265,25 @@
     "clean_url": "https://www.foxnews.com/opinion/trump-strikes-iran-securing-strait-hormuz-must-come-first",
     "image": "https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/d819fb9a-aeac-4568-a923-c66160167412/395231df-27c7-4716-a1b2-a3f52ae804b5/1280x720/match/676/380/image.jpg",
     "timestamp": 1798733400.0
+  },
+  {
+    "id": "0df670f862",
+    "title_fa": "ادعای تاکر کارلسون درباره تلاش پیت هگست برای تحریک ترامپ به حمله به ایران",
+    "title_en": "Tucker Carlson Accuses Pete Hegseth of Using Natalie Harp To Push Iran War",
+    "summary": [
+      "به گزارش نیوزویک، تاکر کارلسون ادعا کرده است که پیت هگست، وزیر دفاع، از طریق ناتالی هارپ دستیار ترامپ و با نمایش ویدیوهای جنگی در پی ترغیب دونالد ترامپ به انجام حملات نظامی علیه ایران است.",
+      "کارلسون مدعی شده که هگست در حال دستکاری ترامپ است، هرچند شواهدی برای اثبات ادعای خود ارائه نکرده است.",
+      "دونالد ترامپ در شبکه تروث سوشال به این اظهارات واکنش نشان داده و ادعای تماشای محتوای جنگیِ تحریک‌آمیز را رد کرده است."
+    ],
+    "impact": "تشدید اختلافات علنی میان چهره‌های محافظه‌کار و دولت آمریکا بر سر تصمیم‌گیری‌های احتمالی نظامی در خاورمیانه.",
+    "tag": "سیاسی - نظامی",
+    "urgency": 6,
+    "sentiment": -0.3,
+    "source": "Newsweek",
+    "url": "https://www.newsweek.com/tucker-carlson-accuses-pete-hegseth-of-using-natalie-harp-to-push-iran-war-12902204",
+    "clean_url": "https://www.newsweek.com/tucker-carlson-accuses-pete-hegseth-of-using-natalie-harp-to-push-iran-war-12902204",
+    "image": "http://www.bing.com/th?id=ONUT.EkrVxr_lNyy0HIrpe14HYg&pid=News",
+    "timestamp": 1798729380.0
   },
   {
     "id": "adb2a31c94",
@@ -5225,133 +5352,5 @@
     "clean_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRmdpQkxDVXh3cWd6a19mTVotNFFneHA0Uzl0R28wMnAzY2xNX1VRVlNMNXpHTDVIM0dLTkFEV1hJZnplMUlXOTNEOUFLQlZNRi1zYmZWT0ozR29mLTh2OU1wQzhJRWhsS2dzb2g2UVF3LXNadi1NQlNpSW1wMmdIR2xBbWFxQWItbm1jcUtPS0FLd0JTOGU3cGViN2dDeG1rV09rZ0RvOW5uQmgyazE1MmZZQTdYLVR0TFE",
     "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
     "timestamp": 1797971656.0
-  },
-  {
-    "id": "89bd051a2e",
-    "title_fa": "هشدار تلافی‌جویانه سپاه به آمریکا پس از کشته‌شدن ۴ ایرانی در حمله پهپادی عراق",
-    "title_en": "IRGC says all four killed in Iraq strike were Iranians, vows retaliation",
-    "summary": [
-      "سپاه پاسداران تأیید کرد هر چهار فرد کشته‌شده در حمله پهپادی جنوب عراق شهروند ایران بوده‌اند و ادعا کرد این افراد زائر بوده‌اند؛ این در حالی است که برخی رسانه‌ها آن‌ها را مستشار نظامی معرفی کرده‌اند.",
-      "سپاه با مسئول دانستن ایالات متحده، وعده «پاسخ قاطع و سخت» در چارچوب دفاع مشروع داد و خواستار اخراج سریع نیروهای آمریکایی از عراق شد."
-    ],
-    "impact": "افزایش جدی خطر درگیری مستقیم و اقدامات تلافی‌جویانه میان ایران و نیروهای آمریکایی در خاک عراق.",
-    "tag": "نظامی",
-    "urgency": 8,
-    "sentiment": -0.8,
-    "source": "Iran International",
-    "url": "https://www.iranintl.com/en/202612225534",
-    "clean_url": "https://www.iranintl.com/en/202612225534",
-    "image": "https://i.iranintl.com/images/rdk9umy0/production/87ba32c42c2724ba9a9f4e812ef102ef6b47a56c-768x512.jpg?rect=1,0,767,512&w=640&h=427&q=90&fit=max&auto=format",
-    "timestamp": 1797970680.0
-  },
-  {
-    "id": "b3e988f36e",
-    "title_fa": "دیدار ترامپ با نخست‌وزیر جدید اسرائیل پیرامون مسائل ایران و غزه",
-    "title_en": "Trump, Israel's new leader to test ties in first talks on Iran, Gaza",
-    "summary": [
-      "به گزارش رویترز، دونالد ترامپ روز سه‌شنبه در اقامتگاه مار-آ-لاگو میزبان گادی آیزنکوت، نخست‌وزیر جدید اسرائیل، خواهد بود.",
-      "این نشست نخستین گفت‌وگوی حضوری طرفین برای ارزیابی روابط و بررسی وضعیت منطقه از جمله تحولات ایران و غزه است."
-    ],
-    "impact": "آغاز هماهنگی‌های اولیه میان رهبری جدید اسرائیل و دولت ترامپ درباره پرونده‌های منطقه‌ای.",
-    "tag": "دیپلماسی",
-    "urgency": 5,
-    "sentiment": 0.0,
-    "source": "Reuters",
-    "url": "https://www.msn.com/en-us/news/other/trump-israels-new-leader-to-test-ties-in-first-talks-on-iran-gaza/ar-AA2k94MN",
-    "clean_url": "https://www.msn.com/en-us/news/other/trump-israels-new-leader-to-test-ties-in-first-talks-on-iran-gaza/ar-AA2k94MN",
-    "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k8QTG.img?w=768&h=512&m=6&x=287&y=103&s=503&d=143",
-    "timestamp": 1797970209.0
-  },
-  {
-    "id": "0072d9e3b5",
-    "title_fa": "دیدار ترامپ با نخست‌وزیر جدید اسرائیل با محوریت ایران و غزه",
-    "title_en": "Israeli PM Gadi Eisenkot to meet Trump for first time, with Iran and Gaza on agenda",
-    "summary": [
-      "دونالد ترامپ در مار-آ-لاگو میزبان گادی ایزنکوت، نخست‌وزیر جدید اسرائیل، پس از شکست نتانیاهو در انتخابات بود.",
-      "ترامپ ایزنکوت را فردی «سرخوش‌سیما اما سرسخت» نامید و تمایلی برای حمایت از کمپین اعتراضی نتانیاهو نشان نداد.",
-      "ایزنکوت اولویت اصلی خود را گفتگو درباره راه‌های جلوگیری از دستیابی ایران به سلاح هسته‌ای عنوان کرده است."
-    ],
-    "impact": "بازتعریف روابط واشنگتن و تل‌آویو پس از نتانیاهو و هماهنگی برای فشار بر ایران.",
-    "tag": "دیپلماسی",
-    "urgency": 5,
-    "sentiment": 0.1,
-    "source": "The Irish Times",
-    "url": "https://www.irishtimes.com/world/middle-east/2026/12/22/israels-eisenkot-to-meet-trump-for-first-time-with-iran-and-gaza-on-agenda/",
-    "clean_url": "https://www.irishtimes.com/world/middle-east/2026/12/22/israels-eisenkot-to-meet-trump-for-first-time-with-iran-and-gaza-on-agenda",
-    "image": "https://www.irishtimes.com/resizer/v2/7Q5CQY7AJOZQM75SXVKIOQSGPY.jpg?auth=d6aa6fcbe97cb15ba9c00cf5fed628409f2e23ed218a1f9e09702e418d806597&smart=true&width=1024&height=683",
-    "timestamp": 1797970140.0
-  },
-  {
-    "id": "db3f349b30",
-    "title_fa": "خط و نشان ایران برای پاسخ قاطع به آمریکا در پی کشته‌شدن فرماندهان سپاه در عراق",
-    "title_en": "Iran vows forceful response against US over Iraq strike",
-    "summary": [
-      "هشدار کاظم غریب‌آبادی، معاون وزیر خارجه ایران، به تلافی سخت علیه حمله پهپادی آمریکا در استان ذی‌قار عراق.",
-      "کشته‌شدن ۳ تن از فرماندهان میان‌رده نیروی قدس سپاه پاسداران و یک فرمانده ارشد کتائب حزب‌الله در حمله ۲۱ دسامبر.",
-      "درخواست رسمی ایران از بغداد برای ارجاع موضوع نقض حاکمیت عراق به شورای امنیت سازمان ملل."
-    ],
-    "impact": "افزایش ریسک درگیری مستقیم نظامی و حملات تلافی‌جویانه به مواضع آمریکا در منطقه.",
-    "tag": "نظامی",
-    "urgency": 9,
-    "sentiment": -0.8,
-    "source": "Iran International",
-    "url": "https://www.iranintl.com/en/202612221256",
-    "clean_url": "https://www.iranintl.com/en/202612221256",
-    "image": "https://i.iranintl.com/images/rdk9umy0/production/039ecd8fdee5f5811fae52381e5c1f93c4286a45-1280x853.png?w=576&h=384&q=90&fit=max&auto=format",
-    "timestamp": 1797968040.0
-  },
-  {
-    "id": "10cf9d8aea",
-    "title_fa": "تردید ترامپ درباره پیامدهای «تغییر رژیم» در ایران",
-    "title_en": "Trump casts doubt on prospects for regime change in Iran",
-    "summary": [
-      "ترامپ تاکید کرد سرنگونی جمهوری اسلامی لزوماً فردی معتدل را به قدرت نمی‌رساند و حذف رهبران ارشد می‌تواند خودش نوعی تغییر رژیم محسوب شود.",
-      "وزیر خزانه‌داری آمریکا تعطیلی سراسری در ایران برای کاهش مصرف سوخت را به تمسخر گرفت و توانایی تهران در تامین برق را زیر سوال برد."
-    ],
-    "impact": "تبیین موضع ترامپ پیرامون عدم تمایل به تغییر سنتی رژیم و تداوم فشارهای اقتصادی و روانی.",
-    "tag": "سیاسی",
-    "urgency": 6,
-    "sentiment": -0.4,
-    "source": "Iran International",
-    "url": "https://www.iranintl.com/en/202612225013",
-    "clean_url": "https://www.iranintl.com/en/202612225013",
-    "image": "https://i.iranintl.com/images/rdk9umy0/production/039ecd8fdee5f5811fae52381e5c1f93c4286a45-1280x853.png?w=576&h=384&q=90&fit=max&auto=format",
-    "timestamp": 1797967020.0
-  },
-  {
-    "id": "896a774042",
-    "title_fa": "تحلیلگر چک: جهان در نقطه عطف تاریخی؛ ضربه جنگ خلیج فارس به قیمت انرژی",
-    "title_en": "Czech analyst Bříza: world at a historic turning point, Iran, prices",
-    "summary": [
-      "تحلیلگر چک (بریزا) سال جنگ‌ها را بررسی کرده و جهان را در یک نقطه عطف تاریخی می‌داند.",
-      "جنگ خلیج فارس بیشترین آسیب را از طریق افزایش قیمت گاز، نفت و سایر کالاها به جمهوری چک وارد کرده است."
-    ],
-    "impact": "افزایش جهانی قیمت انرژی و سوخت فشار اقتصادی مستقیمی بر کشورهای اروپایی وارد کرده است.",
-    "tag": "اقتصاد",
-    "urgency": 4,
-    "sentiment": -0.5,
-    "source": "Around Prague",
-    "url": "https://aroundprague.cz/en/news/world/analyst-briza-the-world-is-at-a-historic-turning-point-and-czechia-felt-it-in",
-    "clean_url": "https://aroundprague.cz/en/news/world/analyst-briza-the-world-is-at-a-historic-turning-point-and-czechia-felt-it-in",
-    "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-    "timestamp": 1797965873.4329898
-  },
-  {
-    "id": "e46b707d90",
-    "title_fa": "پایان عصر نتانیاهو و روی کار آمدن دولت ائتلافی آیزنکوت در اسرائیل",
-    "title_en": "A summit that may recast West Asian geopolitics",
-    "summary": [
-      "کسب رای اعتماد کنست توسط ائتلاف اقلیت گادی آیزنکوت و کنار زده شدن نتانیاهو از قدرت",
-      "بررسی تبعات جنگ‌های شدید علیه ایران و محور مقاومت و انزوای بین‌المللی اسرائیل در دوران نتانیاهو"
-    ],
-    "impact": "تغییر ساختار اجرایی در تل‌آویو و پتانسیل بازتعریف معادلات جنگ با ایران و محور مقاومت.",
-    "tag": "سیاسی",
-    "urgency": 7,
-    "sentiment": -0.4,
-    "source": "The Hindu",
-    "url": "https://www.thehindu.com/opinion/op-ed/a-summit-that-may-recast-west-asian-geopolitics/article71846127.ece",
-    "clean_url": "https://www.thehindu.com/opinion/op-ed/a-summit-that-may-recast-west-asian-geopolitics/article71846127.ece",
-    "image": "https://www.bing.com/th?id=ONUT.S_V2D5vygaKw9f7gm4Cv-Q",
-    "timestamp": 1797965873.432836
   }
 ]
