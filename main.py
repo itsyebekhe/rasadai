@@ -775,7 +775,10 @@ class IranNewsRadar:
         )
 
         user_prompt = f"TODAYS EVENTS:\n{news_block}"
-        return self._call_gemini(system_prompt, user_prompt, temperature=0.2)
+        result = self._call_gemini(system_prompt, user_prompt, temperature=0.2)
+        if isinstance(result, dict):
+            result["date"] = now.strftime("%Y-%m-%d %H:%M")
+        return result
 
     def generate_scheduled_bulletin(self):
         tehran_time = self._get_tehran_time()
